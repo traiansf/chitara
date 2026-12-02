@@ -173,3 +173,9 @@ body:has(main) {
   }
   .sidebar.open { transform: translateX(0); }
 }
+
+/* list mini-sites (docs/<lista>/) */
+.lists-links { font-size: 0.95rem; }
+.lists-links a, .list-songs a { color: #1a4d8b; text-decoration: none; }
+.list-songs li { margin: 2px 0; }
+.list-key { color: #888; font-size: 0.85rem; }

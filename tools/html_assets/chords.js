@@ -92,23 +92,50 @@ function shiftFingering(fingering, semitones) {
   return apply(delta) ?? apply(delta < 0 ? delta + 12 : delta - 12);
 }
 
-function fingerFor(rawToken, semitones, originalFingering, table) {
+// majors whose key signature has flats (F, Bb, Eb, Ab) — transpose.py's
+// FLAT_MAJORS; a minor key spells like its relative major
+const FLAT_MAJOR_PITCHES = [5, 10, 3, 8];
+const SHARP_TO_FLAT = { "C#": "Db", "D#": "Eb", "F#": "Gb", "G#": "Ab", "A#": "Bb" };
+
+function usesFlats(key) {
+  // transpose.py's uses_flats: whether chords in the key a chord name
+  // stands for ("F", "Dm", "A") are spelled Bb rather than A# — a flat in
+  // the name itself says so, and so does a flat key signature
+  const m = /^([A-G])([#b]?)(.*)$/.exec(key);
+  if (!m) return false;
+  if (m[2]) return m[2] === "b";
+  const p = CHORDS_DATA.NOTES.indexOf(m[1]);
+  const minor = /^m(?!aj)/.test(m[3]);
+  return FLAT_MAJOR_PITCHES.includes(minor ? (p + 3) % 12 : p);
+}
+
+function spelled(name, flats) {
+  // a transposed (sharp-spelled) name with its root and bass as flats
+  if (!flats) return name;
+  return name.replace(/^([A-G]#)/, (r) => SHARP_TO_FLAT[r])
+             .replace(/\/([A-G]#)/, (_, r) => "/" + SHARP_TO_FLAT[r]);
+}
+
+function fingerFor(rawToken, semitones, originalFingering, table, flats = false) {
   if (semitones === 0) return { name: rawToken, fingering: originalFingering };
   const targetName = transposeName(normalizeToken(rawToken), semitones);
   const exact = lookupFingering(targetName, table);
-  if (exact) return { name: targetName, fingering: exact };
-  return { name: targetName, fingering: shiftFingering(originalFingering, semitones) };
+  const name = spelled(targetName, flats);
+  if (exact) return { name, fingering: exact };
+  return { name, fingering: shiftFingering(originalFingering, semitones) };
 }
 
-function transposedLabel(rawToken, semitones) {
+function transposedLabel(rawToken, semitones, flats = false) {
   if (semitones === 0) return rawToken;
-  return transposeName(normalizeToken(rawToken), semitones);
+  return spelled(transposeName(normalizeToken(rawToken), semitones), flats);
 }
 
-function renderAll(offset) {
+function renderAll(offset, flats = false, shown = offset) {
+  // offset: semitones from the caiet; shown: what the label says (on a
+  // list's mini-site, semitones from the list's key)
   document.querySelectorAll(".ch[data-chord]").forEach((el) => {
     const raw = el.dataset.chord;
-    el.textContent = offset === 0 ? raw : transposedLabel(raw, offset);
+    el.textContent = offset === 0 ? raw : transposedLabel(raw, offset, flats);
   });
   document.querySelectorAll(".fingering[data-chord]").forEach((el) => {
     const raw = el.dataset.chord;
@@ -118,14 +145,14 @@ function renderAll(offset) {
       return;
     }
     const table = CHORDS_DATA.FINGERINGS[el.dataset.instrument];
-    const { name, fingering } = fingerFor(raw, offset, orig, table);
+    const { name, fingering } = fingerFor(raw, offset, orig, table, flats);
     // fingering is null when no fret shape fits (see chords.js
     // shiftFingering) — show the chord name alone rather than "null"
     el.textContent = fingering ? `${name} ${fingering}` : name;
   });
   document.querySelectorAll(".pf").forEach(respaceRow);
   const label = document.querySelector(".offset-label");
-  if (label) label.textContent = offset > 0 ? `+${offset}` : String(offset);
+  if (label) label.textContent = shown > 0 ? `+${shown}` : String(shown);
 }
 
 // --- spațierea acordurilor plutitoare (cântecele cu font proporțional) ---
@@ -174,9 +201,18 @@ function respaceRow(row) {
 
 const OFFSET_STORAGE_PREFIX = "chord-offset:";
 
+// the page's transposition: `offset` is what the buttons add; on a list's
+// mini-site (nav.js's setListTranspose) the song starts `base` semitones
+// from the caiet, in the list's `key`, and is spelled for it
+const transposeState = { offset: 0, base: 0, key: null, first: null, storageKey: null };
+
+function offsetStorageKey() {
+  return transposeState.storageKey || OFFSET_STORAGE_PREFIX + location.pathname;
+}
+
 function loadStoredOffset() {
   try {
-    const raw = localStorage.getItem(OFFSET_STORAGE_PREFIX + location.pathname);
+    const raw = localStorage.getItem(offsetStorageKey());
     const n = raw === null ? 0 : parseInt(raw, 10);
     return Number.isFinite(n) ? n : 0;
   } catch {
@@ -186,7 +222,7 @@ function loadStoredOffset() {
 
 function storeOffset(offset) {
   try {
-    const key = OFFSET_STORAGE_PREFIX + location.pathname;
+    const key = offsetStorageKey();
     if (offset === 0) localStorage.removeItem(key);
     else localStorage.setItem(key, String(offset));
   } catch {
@@ -194,21 +230,49 @@ function storeOffset(offset) {
   }
 }
 
+function currentFlats(total) {
+  // the caiet's own site keeps the engine's sharps; a list spells for its
+  // key, and once moved off it, for the key the song's first chord lands in
+  const st = transposeState;
+  if (!st.key) return false;
+  if (st.offset === 0) return usesFlats(st.key);
+  if (!st.first) return false;
+  return usesFlats(transposeName(normalizeToken(st.first), total));
+}
+
+function renderCurrent() {
+  const st = transposeState;
+  const total = st.base + st.offset;
+  renderAll(total, currentFlats(total), st.offset);
+}
+
+function setListTranspose(slug, song) {
+  // called by nav.js once a list's toc.js says which key this song is in
+  const st = transposeState;
+  st.base = song.offset;
+  st.key = song.key;
+  st.first = song.first;
+  st.storageKey = OFFSET_STORAGE_PREFIX + location.pathname + "?lista=" + slug;
+  st.offset = loadStoredOffset();
+  if (document.querySelector(".transpose-controls")) renderCurrent();
+}
+
 function initTranspose() {
   const controls = document.querySelector(".transpose-controls");
   if (!controls) return;
-  let offset = loadStoredOffset();
-  renderAll(offset); // apply a restored transposition immediately, if any
+  transposeState.offset = loadStoredOffset();
+  renderCurrent(); // apply a restored transposition immediately, if any
   // a font that finishes loading late changes every width respaceRow measured
-  if (document.fonts) document.fonts.ready.then(() => renderAll(offset));
+  if (document.fonts) document.fonts.ready.then(renderCurrent);
   controls.addEventListener("click", (e) => {
     const btn = e.target.closest("button[data-action]");
     if (!btn) return;
-    if (btn.dataset.action === "up") offset += 1;
-    else if (btn.dataset.action === "down") offset -= 1;
-    else offset = 0;
-    storeOffset(offset);
-    renderAll(offset);
+    const st = transposeState;
+    if (btn.dataset.action === "up") st.offset += 1;
+    else if (btn.dataset.action === "down") st.offset -= 1;
+    else st.offset = 0;
+    storeOffset(st.offset);
+    renderCurrent();
   });
 }
 
@@ -336,6 +400,6 @@ if (typeof module !== "undefined") {
   module.exports = {
     normalizeToken, transposeNote, transposeName, splitRootBass,
     lookupFingering, shiftFingering, fingerFor, transposedLabel,
-    buildFingeringSVG,
+    buildFingeringSVG, usesFlats, spelled,
   };
 }

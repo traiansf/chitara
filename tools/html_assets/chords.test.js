@@ -156,3 +156,24 @@ test("buildFingeringSVG sizes the diagram to the instrument's string count", () 
   const ukulele = buildFingeringSVG("2000", 4);
   assert.notEqual(guitar.match(/width="(\d+)"/)[1], ukulele.match(/width="(\d+)"/)[1]);
 });
+
+const { usesFlats, spelled } = module.exports;
+
+test("usesFlats follows transpose.py: flat signatures, relative minors, explicit accidentals", () => {
+  for (const k of ["F", "Bb", "Dm", "Gm", "Cm", "Fm", "Eb", "Ab"]) assert.equal(usesFlats(k), true, k);
+  for (const k of ["C", "G", "D", "A", "E", "Am", "Em", "F#", "C#m", "Bm"]) assert.equal(usesFlats(k), false, k);
+  assert.equal(usesFlats("A#"), false); // a sharp in the name says sharps
+  assert.equal(usesFlats("Fmaj7"), true); // maj is not minor: F major
+});
+
+test("spelled respells root and bass with flats only when asked", () => {
+  assert.equal(spelled("A#m7", true), "Bbm7");
+  assert.equal(spelled("D#/A#", true), "Eb/Bb");
+  assert.equal(spelled("A#m7", false), "A#m7");
+  assert.equal(spelled("Dm", true), "Dm");
+});
+
+test("transposedLabel spells for the key when asked", () => {
+  assert.equal(transposedLabel("C", -2, true), "Bb");
+  assert.equal(transposedLabel("C", -2), "A#");
+});
