@@ -123,6 +123,25 @@ butoane de transpunere a acordurilor) publicat pe GitHub Pages din
 `chords.js`, testat cu `node --test tools/html_assets/chords.test.js`,
 plus `nav.js`/`site.css`), copiată neschimbată în `docs/assets/` la
 fiecare rulare; `docs/` însuși nu se editează manual, la fel ca PDF-ul.
+Cuprinsul din bara laterală nu e scris în fiecare pagină: stă o singură
+dată în `docs/assets/toc.js` (generat de `emit_toc()`), iar `nav.js` îl
+construiește la încărcare. Astfel, un cântec adăugat, scos, mutat sau
+redenumit rescrie doar `toc.js`, pagina lui și linkurile ←/→ ale
+vecinilor, nu tot site-ul.
+
+Listele din `LISTS` (`generate_html.py`: `Caietul-meu.md`,
+`Colindele-mele.md`) au fiecare un minisit, `docs/<numele listei, cu
+litere mici>/`, care conține doar un `index.html` și un `toc.js`
+(`emit_list_toc()`): paginile cântecelor sunt cele din `docs/songs/`,
+deschise cu `?lista=<nume>`. Pe o astfel de pagină, `nav.js` încarcă
+`toc.js`-ul listei și face cuprinsul, ←/→ și linkul acasă după listă,
+iar `chords.js` (`setListTranspose()`) pornește cântecul transpus ca în
+PDF-ul listei, cu bemoli în tonalitățile cu bemoli (`usesFlats()`,
+perechea lui `transpose.uses_flats`); butoanele de transpunere pleacă de
+acolo. Potrivirea titlurilor e aceeași ca la `make_pdf.py --lista`
+(`match_list()`), deci un titlu care lipsește din caiet oprește și
+`make html`. O schimbare la o listă cere și `make html`, nu doar
+regenerarea PDF-ului ei.
 
 Pe site, orice cântec cu măcar un acord inline (`s["converted"]`, testat de
 `has_inline_chords()` din `make_pdf.py`) — inclusiv perechile native

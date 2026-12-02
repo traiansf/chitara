@@ -1797,9 +1797,16 @@ def transpose_song(s, key):
 
 def pick_songs(entries, songs):
     """The songs entries name, in their order, each transposed
-    (transpose_song) to start on its entry's chord. Titles are matched
-    whole, ignoring case; one the caiet doesn't have exactly once, a
-    title listed twice or a chord with no root is an error."""
+    (transpose_song) to start on its entry's chord."""
+    return [transpose_song(s, key) for s, key in match_list(entries, songs)]
+
+
+def match_list(entries, songs):
+    """(song, starting chord) for each of entries, in their order, the
+    song untransposed. Titles are matched whole, ignoring case; one the
+    caiet doesn't have exactly once, a title listed twice or a chord
+    with no root is an error. generate_html.py's list mini-sites use it
+    too."""
     by_title = collections.defaultdict(list)
     for s in songs:
         by_title[unicodedata.normalize("NFC", s["title"]).casefold()].append(s)
@@ -1814,7 +1821,7 @@ def pick_songs(entries, songs):
         elif transpose.root_pitch(key) is None:
             errors.append(f"{title}: [{key}] nu e un acord")
         else:
-            picked.append(transpose_song(hits[0], key))
+            picked.append((hits[0], key))
         seen.add(k)
     if errors:
         sys.exit("lista nu se potrivește cu caietul:\n  " + "\n  ".join(errors))
