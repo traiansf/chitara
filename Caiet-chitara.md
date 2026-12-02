@@ -25705,24 +25705,24 @@ You drive me crazy.
 
 ```text
 [G]  Afară ^ninge [C]liniș[G]tit
-[G]  Și-n casă [C]arde [D]focul,
-/[D]  Iar noi pe [C]lângă [G]mama strânși
-[G]  De mult ui[D7]tarăm [G]jocul./ x2
+[G]  Și-n casă [C]arde [D]focul,  ^
+/Iar noi pe [C]lângă [G]mama strânși
+[G]  De mult ui[D7]tarăm [G]jocul  ^  / x2
 
 [G]  E noapte, ^patul [C]e fă[G]cut,
-[G]  Dar cine [C]să se [D]culce,
-/[D]  Când mama [C]spune [G]de Isus
-[G]  Cu glas du[D7]ios și [G]dulce./ x2
+[G]  Dar cine [C]să se [D]culce,  ^
+/Când mama [C]spune [G]de Isus
+[G]  Cu glas du[D7]ios și [G]dulce  ^  / x2
 
 [G]  Cum s-a năs^cut I[C]sus Cris[G]tos
-[G]  În ieslea [C]cea să[D]racă,
-/[D]  Cum boii [C]peste [G]El suflau
-[G]  Căldură [D7]ca să-i [G]facă./ x2
+[G]  În ieslea [C]cea să[D]racă,  ^
+/Cum boii [C]peste [G]El suflau
+[G]  Căldură [D7]ca să-i [G]facă.  ^  / x2
 
 [G]  Cum au ve^nit la [C]ieslea [G]Lui
-[G]  Păstorii [C]de la [D]stână
-/[D]  Și înge[C]rii din [G]cer cântând
-[G]  Cu flori de [D7]măr în [G]mână./ x2
+[G]  Păstorii [C]de la [D]stână  ^
+/Și înge[C]rii din [G]cer cântând
+[G]  Cu flori de [D7]măr în [G]mână  ^  / x2
 ```
 
 Notă: Măsura 4/4. Ciupitură:
@@ -25789,9 +25789,9 @@ Exemplificată pentru `C`. Versurile sunt prelucrări ale poeziei „Colindător
 [Fm]  De rău și [C7]de pă[Fm]cat
 
 [Fm]  De-atunci în ^orice [Bbm]casă
-[Bbm]  Se-aud co[C#]lindă[C7]tori
-/[C7]  Colinda [Bbm]lor du[Fm]ioasă
-[Fm]  Răsună [C7]până-n [Fm]zori/ x3
+[Bbm]  Se-aud co[C#]lindă[C7]tori  ^
+/Colinda [Bbm]lor du[Fm]ioasă
+[Fm]  Răsună [C7]până-n [Fm]zori  ^  / x3
 ```
 
 Notă: Măsura 4/4. Ciupitură:
@@ -27023,7 +27023,7 @@ cum e datina la [G]noi  ^
 [C]flori [D7]de [G]măr./ x2
 
 /[G]Și la ^anul [D7]om zi[G]ni,
-[C]numai dacă [D7]ni-ți pof[G]ti/  x2
+[C]numai dacă [D7]ni-ți pof[G]ti  ^  /  x2
 
 /[G]Și mai multe ^vom u[D7]ra,
 [C]flori [D7]de [G]măr
