@@ -10,7 +10,7 @@
 - Afară ninge liniștit [C]
 - Aseară pe-nserate [Am]
 - Când fost-a prunc micuț Isus [C]
-- Cel făr' de-nceput [Dm]
+- Cel făr' de-nceput [Gm]
 - Coborât-o coborât [C]
 - Colindăm, colindăm iarna (I)  [C]
 - Dalbu-i dealu [C]
