@@ -23,6 +23,7 @@
 - La căsuța unde-i neaua [C]
 - La poartă la Ștefan-Vodă [Dm]
 - La Viflaim, la Viflaim [C]
+- Lilioară trandafir [C]
 - Noi în seara de Crăciun [Dm]
 - Nouă azi ne-a răsărit [G]
 - Mare iarnă o picatu [C]
