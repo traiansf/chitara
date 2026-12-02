@@ -39,9 +39,9 @@ Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link
 
 **[Partea a III-a — Repertoriu internațional](#partea-a-iii-a--repertoriu-internațional)** (92 cântece)
 
-**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (127 cântece)
+**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (128 cântece)
 
-- [IV.1 — Colinde românești](#iv1--colinde-românești) (67 cântece)
+- [IV.1 — Colinde românești](#iv1--colinde-românești) (68 cântece)
 - [IV.2 — Colinde internaționale](#iv2--colinde-internaționale) (11 cântece)
 - [IV.3 — Cântece de iarnă românești](#iv3--cântece-de-iarnă-românești) (22 cântece)
 - [IV.4 — Cântece de iarnă internaționale](#iv4--cântece-de-iarnă-internaționale) (27 cântece)
@@ -654,6 +654,7 @@ Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link
 - [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă)
 - [La tătă casa-i lumină](#la-tătă-casa-i-lumină)
 - [La Viflaim, la Viflaim](#la-viflaim-la-viflaim)
+- [Lilioară trandafir](#lilioară-trandafir)
 - [Linu-i lin](#linu-i-lin)
 - [Mă luai luai](#mă-luai-luai)
 - [Mare iarnă o picatu](#mare-iarnă-o-picatu)
@@ -26488,36 +26489,36 @@ Exemplificat pentru `A`.
 Intro: `G`
 
 ```text
-[G]Dalbu-i dea^lu [D]de ce-i ^dalbu
-[Am]Dalbu-i dea^lu [G]de ce-i ^dalbu
+[G]  Dalbu-i dea^lu [D]de ce-i ^dalbu
+[Am]  Dalbu-i dea^lu [G]de ce-i ^dalbu
 
 Refren:
 [D]Mări^e Sân[G]tă Mă^rie
 [G]  Mare-i [D]sara ^de Cră[G]ciun.  ^
 
-[G]Da' nu-i dalb ^de [D]dalbe ^flori
-[Am]Ci dălbu^țu-i [G]de mi^ori
+[G]  Da' nu-i dalb ^de [D]dalbe ^flori
+[Am]  Ci dălbu^țu-i [G]de mi^ori
 
-[G]Mână ma^mă [D]cele ^oi
-[Am]Că se ve^de [G]nor de ^ploi
+[G]  Mână ma^mă [D]cele ^oi
+[Am]  Că se ve^de [G]nor de ^ploi
 
-[G]Acela ^nu-i [D]nor de ^ploaie
-[Am]Că-s peți^to[G]rii tăi, ^floare
+[G]  Acela ^nu-i [D]nor de ^ploaie
+[Am]  Că-s peți^to[G]rii tăi, ^floare
 
-[G]Vin la mi^ne [D]cer pă ^tine
-[Am]Vin la mi^ne [G]cer pă ^tine
+[G]  Vin la mi^ne [D]cer pă ^tine
+[Am]  Vin la mi^ne [G]cer pă ^tine
 
-[G]Pă de-a^supra [D]ce mai ^cer
-[Am]Zăstrea ta ^ș-un [G]plug de ^șier
+[G]  Pă de-a^supra [D]ce mai ^cer
+[Am]  Zăstrea ta ^ș-un [G]plug de ^șier
 
-[G]Nouă coți ^de [D]pânză ^moi
+[G]  Nouă coți ^de [D]pânză ^moi
 [Am]Și iambu^ru [G]dintre ^boi
 
-[G]Iamburu-i ^un [D]bou fru^mos
-[Am]De trimăs ^pă [G]holdă-n ^jos
+[G]  Iamburu-i ^un [D]bou fru^mos
+[Am]  De trimăs ^pă [G]holdă-n ^jos
 
-[G]După grâu ^du[D]pă să^cară
-[Am]După flori ^dă [G]primă^vară
+[G]  După grâu ^du[D]pă să^cară
+[Am]  După flori ^dă [G]primă^vară
 
 Outro:
 [G]  Mare-i [D]sara ^de Cră[G]ciun.  ^
@@ -26710,7 +26711,7 @@ Semnele “ ” = lovire de sus în jos; bătăile de jos în sus se accentueaz�
 [Em]Lângă casă-i [D]masă
 [G]Lângă casă-i [D]masă
 [C]Masă gălbi[D]oară
-[C]Lumina de [Em]ceară.
+[C]Lumină de [Em]ceară.
 
 [Em]Și-un pom răsă[D]ditu
 [G]Cu mere de-ar[D]gintu
@@ -26752,23 +26753,23 @@ Refren:
 
 [C]Am plecat să ^colindăm
 [C]Domn, Domn ^să-nălțăm
-[G]Când boierii [C]nu-s acasă
-[G]Domn, Domn [C]să-nălțăm
+/[G]Când boierii [C]nu-s acasă
+[G]Domn, Domn [C]să-nălțăm/ x2
 
 [C]C-au plecat la ^vânătoare
 [C]Domn, Domn ^să-nălțăm
-[G]Să vâneze [C]căprioare
-[G]Domn, Domn [C]să-nălțăm
+/[G]Să vâneze [C]căprioare
+[G]Domn, Domn [C]să-nălțăm/ x2
 
 [C]Căprioare ^n-au vânat
 [C]Domn, Domn ^să-nălțăm
-[G]Și-au vânat un [C]iepuraș
-[G]Domn, Domn [C]să-nălțăm
+/[G]Și-au vânat un [C]iepuraș
+[G]Domn, Domn [C]să-nălțăm/ x2
 
 [C]Să facă din ^blana lui
 [C]Domn, Domn ^să-nălțăm
-[G]Veșmânt frumos [C]Domnului.
-[G]Domn, Domn [C]să-nălțăm
+/[G]Veșmânt frumos [C]Domnului.
+[G]Domn, Domn [C]să-nălțăm/ x2
 ```
 
 #### Drumul magilor
@@ -27543,6 +27544,28 @@ E|--------------------------------------------|
           A
 ```
 
+#### Lilioară trandafir
+
+**tradițional** · Sursa: [WikiSource](https://ro.wikisource.org/wiki/Gazde_mari_nu_mai_dormi%C8%9Bi)
+
+**Chitară:** D xx0232 · A x02220
+
+**Ukulele:** D 2220 · A 2100
+
+```text
+[D]Gazde ^mari nu [A]mai dor[D]miți
+[D]Lili^oară [A]tranda[D]fir
+[D]Că nu-i ^vreme [A]de dor[D]mit,
+
+[D]Da-i vre^me de [A]colin[D]dat
+[D]Lili^oară [A]tranda[D]fir
+[D]Și co^coșii [A]au cân[D]tat
+
+[D]Da-i vre^me de-m[A]podo[D]bit
+[D]Lili^oară [A]tranda[D]fir
+[D]Și Cră^ciunul [A]a so[D]sit
+```
+
 #### Linu-i lin
 
 **Ștefan Hrușcă** · muzica/versuri: tradițional · Sursa: Colinde Karban, p. 37 · Cărticica Karban, p. 88
@@ -27937,28 +27960,28 @@ E|--------3------------------3---------------|
 
 ```text
 /O, [F]brad frumos, [C7]o [F]brad frumos
-[Gm]Cu ceti[C7]na tot [C]ver[F]de!/ x2
+[Gm]  Cu ceti[C7]na tot [C]ver[F]de!/ x2
 
-[F]Tu ești co[A#]pacul [C7]credincios
-[Gm]Ce frunza [C7]nu și-o [F]pierde.
+[F] Tu ești co[A#]pacul [C7]credincios
+[Gm]  Ce frunza [C7]nu și-o [F]pierde.
 O, [F]brad frumos [C7]al [F]lui Hristos
-[Gm]Cu ceti[C7]na tot [C]ver[F]de!
+[Gm]  Cu ceti[C7]na tot [C]ver[F]de!
 
 /O, [F]brad frumos, [C7]o [F]brad frumos
-[Gm]Verdeața [C7]ta îmi [C]pla[F]ce!/  x2
+[Gm]  Verdeața [C7]ta îmi [C]pla[F]ce!/  x2
 
-[F]Oricând o [A#]văd sunt [C7]bucuros
-[Gm]Și vesel [C7]ea mă [F]face.
+[F]  Oricând o [A#]văd sunt [C7]bucuros
+[Gm]  Și vesel [C7]ea mă [F]face.
 O, [F]brad frumos [C7]al [F]lui Hristos
-[Gm]Verdeața [C7]ta îmi [C]pla[F]ce!
+[Gm]  Verdeața [C7]ta îmi [C]pla[F]ce!
 
 /O, [F]brad frumos, [C7]o [F]brad frumos
-[Gm]Cu frunza-ți [C7]neschim[C]ba[F]tă!/ x2
+[Gm]  Cu frunza-ți [C7]neschim[C]ba[F]tă!/ x2
 
-[F]Mă mângâi [A#]când mă [C7]vezi duios
-[Gm]Și mă întă[C7]rești în[F]dată.
+[F]  Mă mângâi [A#]când mă [C7]vezi duios
+[Gm]  Și mă întă[C7]rești în[F]dată.
 O, [F]brad frumos [C7]al [F]lui Hristos
-[Gm]Cu frunza-ți [C7]neschim[C]ba[F]tă!
+[Gm]  Cu frunza-ți [C7]neschim[C]ba[F]tă!
 ```
 
 Notă: Măsura 3/4.
@@ -28129,7 +28152,7 @@ Refren:
 [C]Flori a[G]devă[Am]rate
 [C]Ca și ^vestea [Am]bună
 [G]Ce v-o [E7]colin[Am]dăm  [G]
-[G][C]Dalbe ^și iar [G]dalbe
+[C]Dalbe ^și iar [G]dalbe
 [C]Flori a[G]devă[Am]rate
 [C]Dalbe ^și iar [G]dalbe
 [G]Flori[E7]le de [Am]măr.  ^
@@ -28474,7 +28497,7 @@ Refren:
 
 [C]El vă [G]zice [C]să tră[F]iți
 
-[C]Întru mulți [F]ani [C]feri[F]ciți
+[C]Întru [F]mulți ani [C]feri[F]ciți
 
 [C]Și co[G]linda [C]nu-i mai [F]multă
 
@@ -28508,34 +28531,34 @@ Intro: `A` `Dm` `A` `Dm`
 
 ```text
 [Dm]Asta-i [A]seara seri[Dm]lor
-[A]Cu-nfloritul meri[Dm]lor  ^
+[A]Cu-nflo[A]ritul meri[Dm]lor  ^
 
 [Dm]Cu tre[A]cutul vadu[Dm]lui
-[A]Și gătitul bradu[Dm]lui  ^
+[A]Și gă[A]titul bradu[Dm]lui  ^
 
 [Dm]Cu ci[A]titul stele[Dm]lor
-[A]Și-alungatul rele[Dm]lor  ^
+[A]Și-alun[A]gatul rele[Dm]lor  ^
 
 [Dm]Fă-ți de [A]grijă gazdă [Dm]bună
-[A]Să-mpletești altă cu[Dm]nună  ^
+[A]Să-mple[A]tești altă cu[Dm]nună  ^
 
 [Dm]Din fi[A]ruț de măie[Dm]ran
-[A]Să-ți ajungă înc-un [Dm]an  ^
+[A]Să-ți a[A]jungă înc-un [Dm]an  ^
 
 [Dm]Drumul [A]spre Isus Hris[Dm]tos
-[A]Rămâi gazdă sănă[Dm]tos  ^
+[A]Rămâi [A]gazdă sănă[Dm]tos  ^
 
 [Dm]Rămâi [A]gazdă bun creș[Dm]tin
-[A]Lângă pâine, lângă [Dm]vin  ^
+[A]Lângă [A]pâine, lângă [Dm]vin  ^
 
 [Dm]Și cu [A]tot belșugu-n [Dm]casă
-[A]După firea ta mi[Dm]loasă  ^
+[A]După [A]firea ta mi[Dm]loasă  ^
 
 [Dm]Și cu[A]rat și prime[Dm]nit
-[A]Mulțămim că ne-ai pri[Dm]mit  ^
+[A]Mulță[A]mim că ne-ai pri[Dm]mit  ^
 
 [Dm]Și cu [A]drag ne-ai ospă[Dm]tat
-[A]Din ce Dumnezeu ți-o [Dm]dat  ^
+[A]Din ce [A]Dumnezeu ți-o [Dm]dat  ^
 [Dm]Asta-i [A]seara seri[Dm]lor  ^
 ```
 
@@ -32931,7 +32954,7 @@ Notă: Măsura 4/4, ritm de swing.
 - **Timpuri Noi** — [Mistrețul galben](#mistrețul-galben)
 - **Titus Constantin** — [Munții mei](#munții-mei)
 - **Tradițional** — [Mi-a zis mama că mi-o da](#mi-a-zis-mama-că-mi-o-da), [Ciobănaș cu trei sute de oi](#ciobănaș-cu-trei-sute-de-oi), [Noapte sfântă](#noapte-sfântă), [O, brad frumos!](#o-brad-frumos)
-- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colindița](#colindița), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
+- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colindița](#colindița), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
 - **tradus de la Stephen Foster** — [Suzana](#suzana)
 - **Trini Lopez** — [If I Had a Hammer](#if-i-had-a-hammer)
 - **Unde** — [Tron în Apuseni (Unde)](#tron-în-apuseni-unde), [Cântec în noapte](#cântec-în-noapte)
