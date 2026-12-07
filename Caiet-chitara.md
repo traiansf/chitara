@@ -27522,7 +27522,7 @@ La Vifla[D]im, la Vifla[E]im  ^
 [A]  Și Maicii ^Sale ne ru^găm
 La Vifla[E]im, ^la Vifla[A]im  ^
 
-[A]  Să apere ^de orice ^rău
+[A]  Să ape^re de orice ^rău
 La Vifla[E]im, la Vifla[A]im  ^
 [A]  Pământul ^tot prin Fiul ^Său
 La Vifla[E]im, la Vifla[A]im  ^
@@ -28304,9 +28304,9 @@ Că ne-ați dat adăpostire.
 [D]Pe podele ^de nuiele
 [G]Duc copii-n [D]palme ste[A]le  ^
 [Bm]Să le lase [D]pe la case
-[A]Unde-s gaz[D]dele miloa^se  ^
+[A]Unde-s gazde[D]le miloa^se  ^
 
-[D]Și cu dra^goste creștină
+[D]Și cu drago^ste creștină
 [G]Duc copii-n [D]pumni lumi[A]nă  ^
 [Bm]Drumu-i greu ză[D]pada-i mare
 [A]Vin copii [D]pe căra^re  ^
@@ -28334,10 +28334,12 @@ Că ne-ați dat adăpostire.
 [D]De la poartă ^până-n casă
 [G]Dâre de lu[D]mină la[A]să  ^
 [Bm]Să rămâna-n [D]casă toate
-[A]La mulți ani [D]cu sănăta^te!  ^
+[A]La mulți ani cu [D]sănăta^te!  ^
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi pe ficare acord.
+
+Ciupitură:
 
 ```tab
 E|--------2--------------------2--------------|
@@ -28530,35 +28532,36 @@ E|-------------------------------------------|
 Intro: `A` `Dm` `A` `Dm`
 
 ```text
-[Dm]Asta-i [A]seara seri[Dm]lor
+[Dm]Asta-i [A]seara seri[Dm]lor  ^
 [A]Cu-nflo[A]ritul meri[Dm]lor  ^
 
-[Dm]Cu tre[A]cutul vadu[Dm]lui
+[Dm]Cu tre[A]cutul vadu[Dm]lui  ^
 [A]Și gă[A]titul bradu[Dm]lui  ^
 
-[Dm]Cu ci[A]titul stele[Dm]lor
+[Dm]Cu ci[A]titul stele[Dm]lor  ^
 [A]Și-alun[A]gatul rele[Dm]lor  ^
 
-[Dm]Fă-ți de [A]grijă gazdă [Dm]bună
-[A]Să-mple[A]tești altă cu[Dm]nună  ^
+[Dm]Fă-ți de [A]grijă gazdă [Dm]bu^nă
+[A]Să-mple[A]tești altă cu[Dm]nu^nă
 
-[Dm]Din fi[A]ruț de măie[Dm]ran
+[Dm]Din fi[A]ruț de măie[Dm]ran  ^
 [A]Să-ți a[A]jungă înc-un [Dm]an  ^
 
-[Dm]Drumul [A]spre Isus Hris[Dm]tos
+[Dm]Drumul [A]spre Isus Hris[Dm]tos  ^
 [A]Rămâi [A]gazdă sănă[Dm]tos  ^
 
-[Dm]Rămâi [A]gazdă bun creș[Dm]tin
+[Dm]Rămâi [A]gazdă bun creș[Dm]tin  ^
 [A]Lângă [A]pâine, lângă [Dm]vin  ^
 
-[Dm]Și cu [A]tot belșugu-n [Dm]casă
-[A]După [A]firea ta mi[Dm]loasă  ^
+[Dm]Și cu [A]tot belșugu-n [Dm]ca^să
+[A]După [A]firea ta mi[Dm]loa^să
 
-[Dm]Și cu[A]rat și prime[Dm]nit
+[Dm]Și cu[A]rat și prime[Dm]nit  ^
 [A]Mulță[A]mim că ne-ai pri[Dm]mit  ^
 
-[Dm]Și cu [A]drag ne-ai ospă[Dm]tat
+[Dm]Și cu [A]drag ne-ai ospă[Dm]tat  ^
 [A]Din ce [A]Dumnezeu ți-o [Dm]dat  ^
+
 [Dm]Asta-i [A]seara seri[Dm]lor  ^
 ```
 
@@ -29058,7 +29061,7 @@ E|--------------------------------------------|
 [Am]I se închi[G]nă [E]țări și gloa[Am]te./ x2
 
 [Am]  Că marea ^cu va[C]luri îna^al[G]te
-[Dm]De-a Lui [Am]mână [E]sunt lucra[Am]te
+[Dm]De-a Lui mâ[Am]nă [E]sunt lucra[Am]te
 /[Dm]De El sunt ^fă[G]cuți și mun[C]ții
 [Am]Și brazii [G]mari și [E]mărun[Am]ții./ x2
 
