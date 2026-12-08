@@ -8340,7 +8340,7 @@ măsură 3/4
 
 [D]Vă fie [G]viața [D7]numai lu[G]mină
 [D]Ca în lu[G]mină [D7]să dăinu[G]iți
-[D]Zile se[G]nine [D7]și feri[G]cire
+[D]Pentru cre[G]dința [D7]și mântu[G]ire
 [D]La Mulți [G]Ani [D7]să tră[G]iți!
 [D]La Mulți [G]Ani [D7]feri[G]ciți!
 ```
@@ -26541,8 +26541,8 @@ Refren:
 [G]  Vin la mi^ne [D]cer pă ^tine
 [Am]  Vin la mi^ne [G]cer pă ^tine
 
-[G]  Pă de-a^supra [D]ce mai ^cer
-[Am]  Zăstrea ta ^ș-un [G]plug de ^șier
+[G]  Pă de-asu^pra [D]ce mai ^cer
+[Am]  Zăstrea ^ta ș-un [G]plug de ^șier
 
 [G]  Nouă coți ^de [D]pânză ^moi
 [Am]Și iambu^ru [G]dintre ^boi
@@ -27799,8 +27799,8 @@ Strofe:
 [G]Hop, hop, hop nu ^mă țân[(C)]tire
 [G]Că io nu-s ce [C]par a [D]fire  ^
 
-[G]Că-s Ionu' ^sânt I[(C)]onu'
-[G]Că-s Ionu' [C]sânt [D]Ionu'  ^
+[G]Că-s Ionu' ^Sânt I[(C)]onu'
+[G]Că-s Ionu' [C]Sânt I[D]onu'  ^
 
 [G]Nănașul lui ^Dumne[(C)]zeu
 [G]Nănașul lui [C]Dumne[D]zeu  ^
@@ -28370,7 +28370,7 @@ Că ne-ați dat adăpostire.
 [A]La mulți ani cu [D]sănăta^te!  ^
 ```
 
-Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi pe ficare acord.
+Notă: Măsura 4/4.
 
 Ciupitură:
 
@@ -28391,6 +28391,8 @@ E|--------------------------------------------|
 **Chitară:** E 022100 · A x02220 · B x24442
 
 **Ukulele:** E 4442 · A 2100 · B 4322
+
+Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi pe ficare acord.
 
 ```text
 [E]  Pe stra^da din Vifla^i^im
@@ -28430,7 +28432,7 @@ Ii[E]sus [A]s-a năs[E]cut
 Refren x2
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Ciupitură:
 
 ```tab
 E|----------------------------0---------------------------|
@@ -30638,22 +30640,22 @@ muzica/versuri: D.G. Kiriac/tradițional · Sursa: Colinde Karban, p. 9
 
 ```text
 [G]Moș Cră[D]ciun cu [C]plete [G]dalbe
-[G]A [D]so[G]sit de [D]prin nă[G]meți,
+[G]A [C]so[G]sit de [D]prin nă[G]meți,
 [G]Și a[D]duce [C]daruri [G]multe
-[G]La [D]fe[G]tițe [D]și bă[G]ieți.
+[G]La [C]fe[G]tițe [D]și bă[G]ieți.
 
 Refren:
 [G]Moș Cră[C]ciun, [G]Moș [D]Cră[G]ciun! [D][G]
 
 [G]Din bă[D]trâni se [C]poves[G]tește
-[G]Că-n [D]toți [G]anii [D]negre[G]șit,
+[G]Că-n [C]toți [G]anii [D]negre[G]șit,
 [G]Moș Cră[D]ciun cu [C]drag so[G]sește,
-[G]Ni[D]cio[G]dată [D]n-a lip[G]sit.
+[G]Ni[C]cio[G]dată [D]n-a lip[G]sit.
 
 [G]Moș Cră[D]ciune, [C]Moș Cră[G]ciune
-[G]În[D]co[G]tro vrei [D]s-o a[G]puci?
+[G]În[C]co[G]tro vrei [D]s-o a[G]puci?
 [G]Ți-aș cân[D]ta flo[C]rile [G]dalbe
-[G]Da[D]c-aș [G]ști că [D]nu te [G]duci.
+[G]Da[C]c-aș [G]ști că [D]nu te [G]duci.
 ```
 
 Notă: Măsura 2/4. Bătaie:
