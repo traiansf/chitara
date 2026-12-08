@@ -26447,7 +26447,7 @@ E|--------3-----------------------------------------------|
 [G]Când pe lume [A]ai ve[G]nit
 [G]Semnul crucii [A]ai fă[D]cut  ^
 
-[D]Nicolae ^Arhiereu
+[D]Nicolae Ar^hiereu
 [G]Temător de [A]Dumne[D]zeu  ^
 [G]Miercurea și [A]vine[G]rea
 [G]Niciodată [A]nu mân[D]ca  ^
