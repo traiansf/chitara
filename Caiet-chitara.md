@@ -39,9 +39,9 @@ Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link
 
 **[Partea a III-a — Repertoriu internațional](#partea-a-iii-a--repertoriu-internațional)** (92 cântece)
 
-**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (128 cântece)
+**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (129 cântece)
 
-- [IV.1 — Colinde românești](#iv1--colinde-românești) (68 cântece)
+- [IV.1 — Colinde românești](#iv1--colinde-românești) (69 cântece)
 - [IV.2 — Colinde internaționale](#iv2--colinde-internaționale) (11 cântece)
 - [IV.3 — Cântece de iarnă românești](#iv3--cântece-de-iarnă-românești) (22 cântece)
 - [IV.4 — Cântece de iarnă internaționale](#iv4--cântece-de-iarnă-internaționale) (27 cântece)
@@ -634,6 +634,7 @@ Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link
 - [Colindăm, colindăm iarna (II)](#colindăm-colindăm-iarna-ii)
 - [Colindița](#colindița)
 - [Colindul cerbului](#colindul-cerbului)
+- [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae)
 - [Creștinilor, noi astăzi](#creștinilor-noi-astăzi)
 - [Dalbu-i dealu](#dalbu-i-dealu)
 - [Deschide nană ușile](#deschide-nană-ușile)
@@ -26048,36 +26049,36 @@ Refren:
 **Ukulele:** C 0003 · G7 0212 · F 2010 · G 0232
 
 ```text
-[C]Cerul și pă^mântul, cerul ^și pământul
+/[C]Cerul și pă^mântul/ x2
 [G7]În cân^tec răsu[C]nă  ^
-[C]Îngeri și ^oameni, în^geri și oameni
+/[C]Îngeri și ^oameni/ x2
 [G7]Cântă ^împreu[C]nă.  ^
 
 Refren:
 [F]Hristos se [C]naște [G7]Domnul co^boară  ^
 [G7]Îngerii [F]cântă [C]magii îl a[G]doară
-/[C]Păstorii a^leargă ieslea ^înconjoară
+/[C]Păstorii a^leargă ^ieslea încon^joară
 [G7]Mari minuni se ^întâmpla[C]ră.  ^  / x2
 
-[C]În Vifla^im azi, în ^Viflaim azi
+/[C]În Vifla^im azi/ x2
 [G7]E ma^re minu[C]ne  ^
-[C]Vergură cu^rată, vergu^ră curată
+/[C]Vergură cu^rată,/ x2
 [G7]Fiu năs^cu în lu[C]me.  ^
 
-[C]Din răsă^rit vin, din ^răsărit vin
+/[C]Din răsă^rit vin,/ x2
 [G7]Magi cu ^bucuri[C]e  ^
-[C]Cu dar de ^smirnă, cu ^dar de smirnă
-[G7]Aur și ^tămâ[C]ie.  ^
+/[C]Cu dar de ^smirnă,/ x2
+[G7]Aur ^și tămâ[C]ie.  ^
 
-[C]Din cer cu^vântul, din ^cer cuvântul
+/[C]Din cer cu^vântul/ x2
 [G7]În trup ^se ara[C]tă  ^
-[C]Noaptea din ^lume, noap^tea din lume
+/[C]Noaptea din ^lume/ x2
 [G7]Zi se ^face-nda[C]tă.  ^
 
-[C]Hristos se ^naște, Hris^tos se naște
+/[C]Hristos se ^naște/ x2
 [G7]Veniți la ^închina[C]re  ^
-[C]Cu vesel ^suflet, cu ^vesel suflet
-[G7]Veselă ^cânta[C]re.  ^
+/[C]Cu vesel ^suflet/ x2
+[G7]Vese^lă cânta[C]re.  ^
 ```
 
 #### Cheamă-ți gazdă
@@ -26425,6 +26426,38 @@ D|--------------------------------------------------------|
 A|----------------------------------5---------------------|
 E|--------3-----------------------------------------------|
           | _ | _  |_ |    |_ | _   | |      | | _   | |
+```
+
+#### Colindul Sfântului Nicolae
+
+**tradițional** · Sursa: [tsf](https://www.tabulaturi.ro/acorduri/colinde/colindul-sf-nicolae-6708)
+
+**Chitară:** D xx0232 · G 320003 · A x02220
+
+**Ukulele:** D 2220 · G 0232 · A 2100
+
+```text
+[D]Bucură-te, ^bucură-te,
+[G]Nicolae [A]Mare [D]Sfinte.  ^
+[G]De la Mira [A]Arhie[G]reu
+[G]Temător de [A]Dumne[D]zeu  ^
+
+[D]Îndreptător ^în credință
+[G]Ajutor în [A]sufe[D]rință  ^
+[G]Când pe lume [A]ai ve[G]nit
+[G]Semnul crucii [A]ai fă[D]cut  ^
+
+[D]Nicolae ^Arhiereu
+[G]Temător de [A]Dumne[D]zeu  ^
+[G]Miercurea și [A]vine[G]rea
+[G]Niciodată [A]nu mân[D]ca  ^
+
+[D]Pe bolnavi i-ai ^vindecat
+[G]Pe săraci i-ai [A]aju[D]tat  ^
+[G]Creștinii din [A]acest [G]sat
+[G]Ție s-au în[A]credin[D]țat  ^
+[G]Creștinii din [A]acest [G]sat
+[G]Ție s-au în[A]credin[D]țat...  ^
 ```
 
 #### Creștinilor, noi astăzi
@@ -32957,7 +32990,7 @@ Notă: Măsura 4/4, ritm de swing.
 - **Timpuri Noi** — [Mistrețul galben](#mistrețul-galben)
 - **Titus Constantin** — [Munții mei](#munții-mei)
 - **Tradițional** — [Mi-a zis mama că mi-o da](#mi-a-zis-mama-că-mi-o-da), [Ciobănaș cu trei sute de oi](#ciobănaș-cu-trei-sute-de-oi), [Noapte sfântă](#noapte-sfântă), [O, brad frumos!](#o-brad-frumos)
-- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colindița](#colindița), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
+- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colindița](#colindița), [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
 - **tradus de la Stephen Foster** — [Suzana](#suzana)
 - **Trini Lopez** — [If I Had a Hammer](#if-i-had-a-hammer)
 - **Unde** — [Tron în Apuseni (Unde)](#tron-în-apuseni-unde), [Cântec în noapte](#cântec-în-noapte)
