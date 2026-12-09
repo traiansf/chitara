@@ -28392,7 +28392,7 @@ E|--------------------------------------------|
 
 **Ukulele:** E 4442 · A 2100 · B 4322
 
-Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi pe ficare acord.
+Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi pe fiecare acord.
 
 ```text
 [E]  Pe stra^da din Vifla^i^im
