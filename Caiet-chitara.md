@@ -26210,8 +26210,8 @@ Refren:
 [F]  După ^ce răul vă ^ba^te
 [Bb]  După ^ce răul vă [C]bate  ^
 
-[F]  Vi-ți ^întoarce la drep^ta^te.
-[Bb]  Vi-ți ^întoarce la drep[C]tate.  ^
+[F]  Vi-ți în^toarce la drep^ta^te.
+[Bb]  Vi-ți în^toarce la drep[C]tate.  ^
 
 [Bb]  Raiule ^gradină [F]ver^de
 [C]  Maica ^Sfântă-n tine [F]șede  ^
