@@ -1,0 +1,124 @@
+<!-- Landing page of the site (docs/index.html), inserted by
+     tools/generate_html.py (landing_html). Describes the site and the PDF
+     as a reader sees them, not Caiet-chitara.md. Keep it in sync with
+     README.md (see CLAUDE.md). {{...}} placeholders are filled from the
+     current book; an unknown one stops `make html`. -->
+<p>Un caiet de <b>{{cântece}} de cântece</b> cu acorduri — de cabană, folk
+românesc, repertoriu internațional și colinde — compilat din cinci culegeri
+tipărite și scanate.</p>
+
+<p>🖨️ <a href="Caiet-chitara.pdf"><b>Caiet-chitara.pdf</b></a> — tot caietul
+pentru tipărit, un cântec pe pagină<br>
+🎶 Liste: {{linkuri-liste}} — selecții din caiet, transpuse
+(<a href="#liste">mai jos</a>)<br>
+📦 <a href="https://github.com/traiansf/chitara">github.com/traiansf/chitara</a>
+— sursa caietului și uneltele care fac site-ul și PDF-ul</p>
+
+<h2>Cum se folosește</h2>
+
+<p><b>Cuprinsul</b> stă în stânga (pe ecran îngust, sub butonul
+<b>☰ Cuprins</b>). Câmpul <b>Filtrează…</b> caută în titluri, fără să conteze
+diacriticele sau literele mari: „padure" găsește „Pădure nebună".</p>
+
+<p><b>Pagina unui cântec</b> are, sub titlu, artistul, autorii și sursa;
+sursa duce direct la pagina din culegerea scanată. Jos, săgețile ← → duc la
+cântecul dinainte și la cel de după.</p>
+
+<p><b>Transpunerea:</b> butoanele <b>▼ semiton</b> și <b>▲ semiton</b> mută
+toate acordurile cântecului, inclusiv digitațiile, cu câte un semiton;
+<b>reset</b> îl readuce în tonalitatea din caiet. Navigatorul ține minte
+transpunerea fiecărui cântec până o schimbi.</p>
+
+<p><b>Digitațiile:</b> rândurile <b>Chitară</b> și <b>Ukulele</b> de sub titlu
+dau digitația fiecărui acord din cântec:</p>
+
+<pre>Chitară: Am x02210 · E 022100 · C x32010 · Dm xx0231 · G 320003
+Ukulele: Am 2000 · E 4442 · C 0003 · Dm 2210 · G 0232</pre>
+
+<p>Cifrele sunt tasta apăsată pe fiecare coardă, de la coarda groasă la cea
+subțire; <code>0</code> = coarda liberă, <code>x</code> = coarda nu se cântă.
+Ține mouse-ul deasupra unui acord, în rândurile acestea sau în text, și
+apare diagrama lui pentru chitară și pentru ukulele.</p>
+
+<h2>Cum citești un cântec</h2>
+
+<p>Acordurile stau deasupra versului, pe silaba pe care se schimbă. În
+afară de ele, deasupra versului mai apar:</p>
+
+<table>
+<tr><td><code>/</code></td><td>același acord, lovit din nou: o bătaie în plus, sau o
+vocală ținută pe mai multe lovituri</td></tr>
+<tr><td><code>(G7)</code></td><td>acord opțional: se cântă sau nu, după gust</td></tr>
+<tr><td><code>N.C.</code></td><td>fără acord</td></tr>
+<tr><td><code>riff</code>, <code>Solo</code></td><td>pasaj instrumental</td></tr>
+</table>
+
+<p>În text, <code>R:</code> marchează refrenul, iar <code>||: … :||</code> un
+pasaj care se repetă: de două ori, sau de câte ori scrie după el
+(<code>×3</code>). La unele cântece, intro-ul sau un riff e scris ca
+tabulatură, cu literă monospațiată; pe ecran îngust, tabulatura se
+derulează orizontal.</p>
+
+<p><b>Măsura și bătaia:</b> dacă nu scrie altfel la cântec, măsura e 4/4, iar
+bătaia e cea standard de folk, jos-jos-sus-sus-jos-sus: timpul 1 jos (lovitura
+accentuată, pe care se schimbă de obicei acordul), timpul 2 jos-sus, timpul 3
+sus-jos, timpul 4 sus.</p>
+
+<p><b>Variantele:</b> un cântec care apare în mai multe surse cu acorduri sau
+versuri diferite e păstrat de câte ori e nevoie, numerotat
+<code>(I)</code>, <code>(II)</code>, <code>(III)</code> — {{variante}} de
+astfel de pagini. Se contopesc doar variantele cu aceeași succesiune de
+acorduri, în aceeași tonalitate.</p>
+
+<h2>Ce conține</h2>
+
+{{tabel-părți}}
+
+<p>{{artiști}} de artiști, cu {{atribuite}} de cântece atribuite.</p>
+
+<p>În PDF, fiecare cântec stă pe o singură pagină: fontul se alege cât de
+mare încape, iar cântecele lungi trec pe două coloane.</p>
+
+<h2 id="liste">Liste</h2>
+
+<p>O listă e o selecție din caiet, în ordinea ei, cu fiecare cântec pornit
+într-o anumită tonalitate: cea a acordului dintre paranteze drepte din
+cuprinsul listei. Cuprinsul din stânga și săgețile ← → merg atunci doar prin
+listă, iar butoanele de transpunere pleacă de la tonalitatea listei. Fiecare
+listă are și un PDF, transpus la fel.</p>
+
+{{tabel-liste}}
+
+<h2>Surse</h2>
+
+<p>Caietul nu conține material propriu: e o compilație a cinci culegeri, cu
+sursa și pagina notate la fiecare cântec. Titlurile de mai jos duc la
+culegerile scanate.</p>
+
+<table>
+<tr><td><b><a href="surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf">Cărticică de cântece pentru chitară</a></b> — Eugen Karban, v2.0, <a href="http://www.eugenkarban.de">eugenkarban.de</a></td><td>{{sursa:Cărticica Karban}}</td></tr>
+<tr><td><b><a href="surse/caiet-christian-adventure.pdf">Caiet Christian Adventure</a></b> — red. Adelina Flavia Iancu</td><td>{{sursa:Caiet Christian Adventure}}</td></tr>
+<tr><td><b><a href="surse/Caietrom.pdf">Caiet cabană RO</a></b> — <i>caiet_cantececabana_RO</i>, N. Raluca, C. Dragoș, P. Radu și mulți alții, 1998</td><td>{{sursa:Caiet cabană RO}}</td></tr>
+<tr><td><b><a href="surse/Caieteng.pdf">Caiet cabană EN</a></b> — <i>Caieteng</i>, 1998, aceeași echipă</td><td>{{sursa:Caiet cabană EN}}</td></tr>
+<tr><td><b><a href="surse/Eugen%20Karban%20-%20culegere-de-colinde-si-cantece-de-iarna-100.pdf">Colinde, cântece de Crăciun și de iarnă</a></b> — Eugen Karban, 2008</td><td>{{sursa:Colinde Karban}}</td></tr>
+</table>
+
+<p>Un cântec poate avea mai multe surse, deci numerele de mai sus nu se
+adună la total. Câteva cântece vin din alte locuri (Colinde ASCOR, Madrigal,
+WikiSource, YouTube), notate la fiecare.</p>
+
+<p>La unele cântece, acordurile din culegeri au fost înlocuite, de obicei cu
+variante văzute pe YouTube — de pildă cele cântate de
+<a href="https://www.youtube.com/@cati.visinescu">Cati Vișinescu</a>,
+<a href="https://www.youtube.com/@CarmenSilvania">Carmen Ciocolată</a>,
+<a href="https://www.youtube.com/@AnaTeodora">Ana Teodora</a> și
+<a href="https://www.youtube.com/@casacuprieteni">Sânziana și Dragoș Toma-Dănilă</a>.
+Sursa notată arată de unde vin versurile, nu neapărat acordurile.</p>
+
+<p>Cele două volume ale lui <b>Eugen Karban</b> sunt distribuite de autor ca
+<i>cardware</i>, cu cerința de a-i fi creditate. Transcrierile din ele îi
+aparțin lui și celor care i-au trimis materiale, creditați individual în
+volumele originale.</p>
+
+<p>Drepturile asupra versurilor și muzicii aparțin autorilor și compozitorilor
+respectivi. Acest site e o compilație de uz personal, nu o publicație.</p>

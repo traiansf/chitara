@@ -20,7 +20,7 @@ Cele cinci culegeri, scanate, stau în [`surse/`](surse) — titlurile de mai su
 
 **Acorduri actualizate:** la unele cântece acordurile din culegerile originale au fost înlocuite, de obicei după variante văzute pe YouTube — de pildă cele cântate de [Cati Vișinescu](https://www.youtube.com/@cati.visinescu), [Carmen Ciocolată](https://www.youtube.com/@CarmenSilvania), [Ana Teodora](https://www.youtube.com/@AnaTeodora), [Sânziana și Dragoș Toma-Dănilă](https://www.youtube.com/@casacuprieteni). Sursa și pagina notate la fiecare cântec arată de unde vin versurile, nu neapărat acordurile.
 
-Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link direct; **alte** cântece ale acelorași artiști (necuprinse aici) sunt listate în [addendumul cu linkuri](Caiet-chitara-addendum.md) — 1755 de piese de la 47 de artiști. Acestea apar și în [indexul pe artiști](#index-pe-artiști), marcate cu 🌐 (1356 de piese, după eliminarea variantelor duplicate — linkul duce la varianta cu cele mai multe aprecieri).
+Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link direct; **alte** cântece ale acelorași artiști (necuprinse aici) sunt listate în [addendumul cu linkuri](Caiet-chitara-addendum.md) — 1755 de piese de la 47 de artiști.
 
 ## Cuprins
 

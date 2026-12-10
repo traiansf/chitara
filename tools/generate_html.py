@@ -441,8 +441,7 @@ def content_counts_table(stats):
     return "<table>" + "".join(rows) + "</table>"
 
 
-README_PATH = Path(__file__).resolve().parent.parent / "README.md"
-GITHUB_REPO = "https://github.com/traiansf/chitara"
+LANDING_PATH = Path(__file__).resolve().parent / "acasa.html"
 
 # Source name as written in a song's byline -> scan under surse/. The printed
 # page in the caiet is the 1-based PDF page in all five (checked against the
@@ -472,98 +471,63 @@ def link_sources(meta_html):
     return SOURCE_CITE_RE.sub(sub, meta_html)
 
 
-def rewrite_relative_links(md_text):
-    """Any markdown link whose target isn't already absolute (http(s)/#)
-    points at a repo file or folder that isn't under docs/ (Caiet-chitara.md,
-    the PDF, surse/*) — on the deployed site that 404s, so point it at
-    GitHub instead. Keeps README.md the single source of truth: nothing
-    here needs updating when a source file moves or a new one is added."""
-    def sub(m):
-        target = m.group(1)
-        if re.match(r"^(https?://|#)", target):
-            return m.group(0)
-        kind = "blob" if "." in target.rsplit("/", 1)[-1] else "tree"
-        return f"]({GITHUB_REPO}/{kind}/main/{target})"
-    return re.sub(r"\]\(([^)]+)\)", sub, md_text)
+def source_counts(songs):
+    """How many songs cite each source in their byline (a song citing
+    several counts once for each)."""
+    counts = collections.Counter()
+    for s in songs:
+        m = re.search(r"Sursa: (.*)", s["meta"] or "")
+        if m:
+            counts.update({re.sub(r", p\..*", "", c).strip()
+                           for c in m.group(1).split(" · ")})
+    return counts
 
 
-def markdown_block_to_html(text):
-    """Converts the small subset of GFM README.md actually uses — headers,
-    paragraphs, fenced code blocks, pipe tables — reusing make_pdf.mini_md
-    for inline formatting (bold/italic/code/links) within each block."""
-    lines = text.split("\n")
-    out = []
-    i = 0
-    while i < len(lines):
-        ln = lines[i]
-        if not ln.strip():
-            i += 1
-            continue
-        if ln.startswith("```"):
-            j = i + 1
-            code = []
-            while j < len(lines) and not lines[j].startswith("```"):
-                code.append(lines[j])
-                j += 1
-            out.append(f"<pre>{html.escape(chr(10).join(code), quote=False)}</pre>")
-            i = j + 1
-            continue
-        if ln.startswith("## "):
-            out.append(f"<h2>{make_pdf.mini_md(ln[3:])}</h2>")
-            i += 1
-            continue
-        if ln.lstrip().startswith("|"):
-            j = i
-            rows = []
-            while j < len(lines) and lines[j].lstrip().startswith("|"):
-                rows.append(lines[j])
-                j += 1
-            rows = [r for r in rows if not re.match(r"^\s*\|[\s:|-]+\|\s*$", r)]
-            trs = []
-            for r in rows:
-                cells = [c.strip() for c in r.strip().strip("|").split("|")]
-                trs.append("<tr>" + "".join(f"<td>{make_pdf.mini_md(c)}</td>" for c in cells) + "</tr>")
-            out.append("<table>" + "".join(trs) + "</table>")
-            i = j
-            continue
-        j = i
-        para = []
-        while j < len(lines) and lines[j].strip() and not lines[j].startswith(("```", "## ")) and not lines[j].lstrip().startswith("|"):
-            para.append(lines[j])
-            j += 1
-        out.append(f"<p>{make_pdf.mini_md(' '.join(para))}</p>")
-        i = j
-    return "\n".join(out)
+def list_pdf(slug):
+    """The PDF make_pdf.py --lista builds from a list, published next to
+    docs/ by .github/workflows/pages.yml."""
+    return next(p.with_suffix(".pdf").name for p in LISTS if list_slug(p) == slug)
 
 
-def readme_content_html(stats):
-    """The site's front page is README.md, converted, minus the opening
-    file-links block (those point at raw repo files, not this deployed
-    site — replaced by one link to the repo) — so index.html can never
-    describe the book differently from what README.md says, and the
-    Surse table in particular can never quietly drop a source."""
-    text = README_PATH.read_text(encoding="utf-8")
-    lines = text.split("\n")
-    first_h2 = next(i for i, l in enumerate(lines) if l.startswith("## "))
-    intro_block = "\n".join(lines[1:first_h2]).strip()
-    intro_para = re.split(r"\n\s*\n", intro_block, maxsplit=1)[0]
-    body_md = rewrite_relative_links("\n".join(lines[first_h2:]))
+def lists_table(lists):
+    rows = "".join(
+        f'<tr><td><a href="{slug}/index.html">{html.escape(heading)}</a></td>'
+        f"<td>{len(picked)} de cântece</td>"
+        f'<td>🖨️ <a href="{list_pdf(slug)}">{list_pdf(slug)}</a></td></tr>'
+        for slug, heading, picked in lists)
+    return f"<table>{rows}</table>"
 
-    html_out = (
-        f"<p>{make_pdf.mini_md(intro_para.replace(chr(10), ' '))}</p>\n"
-        f'<p>📦 <a href="{GITHUB_REPO}">'
-        "github.com/traiansf/chitara</a> — codul, caietul în Markdown "
-        "și sursele scanate</p>\n"
-        '<p>🖨️ <a href="Caiet-chitara.pdf">Caiet-chitara.pdf</a> — '
-        "caietul pentru tipărit, un cântec pe pagină</p>\n"
-        + markdown_block_to_html(body_md)
-    )
-    # the "Ce conține" table is the one piece worth keeping generated
-    # rather than converted verbatim — it's the number most likely to go
-    # stale between a song move and the next time someone edits README.md
-    html_out = re.sub(r"<table>.*?</table>", content_counts_table(stats),
-                       html_out, count=1, flags=re.DOTALL)
-    return html_out
+
+def landing_html(songs, stats, lists):
+    """The front page's body: tools/acasa.html, a hand-written description
+    of the site (not of Caiet-chitara.md, which README.md describes), with
+    its {{...}} placeholders filled from the current book, so no count on
+    it can go stale. An unknown placeholder, or a source in SOURCE_PDFS the
+    page doesn't count, stops the build rather than ship a hole."""
+    text = re.sub(r"<!--.*?-->\s*", "", LANDING_PATH.read_text(encoding="utf-8"),
+                  count=1, flags=re.DOTALL)
+    by_source = source_counts(songs)
+    missing = [n for n in SOURCE_PDFS if "{{sursa:" + n + "}}" not in text]
+    assert not missing, f"{LANDING_PATH.name} nu numără sursele: {missing}"
+    values = {
+        "cântece": str(len(songs)),
+        "artiști": str(stats["n_artists"]),
+        "atribuite": str(stats["n_attributed"]),
+        "variante": str(stats["n_variants"]),
+        "tabel-părți": content_counts_table(stats),
+        "tabel-liste": lists_table(lists),
+        "linkuri-liste": " · ".join(
+            f'<a href="{slug}/index.html">{html.escape(heading)}</a>'
+            for slug, heading, _ in lists),
+    }
+    def fill(m):
+        key = m.group(1)
+        if key.startswith("sursa:"):
+            assert key[6:] in by_source, f"{LANDING_PATH.name}: sursă necunoscută {key}"
+            return str(by_source[key[6:]])
+        assert key in values, f"{LANDING_PATH.name}: {{{{{key}}}}} necunoscut"
+        return values[key]
+    return re.sub(r"\{\{([^}]+)\}\}", fill, text).strip()
 
 
 def index_page(songs, filenames, lists):
@@ -579,8 +543,7 @@ def index_page(songs, filenames, lists):
 {render_sidebar(root="")}
 <main>
 <h1>Caiet de cântece pentru chitară</h1>
-{lists_links_html(lists)}
-{readme_content_html(stats)}
+{landing_html(songs, stats, lists)}
 </main>
 <script src="assets/toc.js"></script>
 <script src="assets/nav.js"></script>
@@ -598,12 +561,6 @@ def read_lists(songs):
         heading, entries = make_pdf.read_list(path)
         out.append((list_slug(path), heading, make_pdf.match_list(entries, songs)))
     return out
-
-
-def lists_links_html(lists):
-    links = " · ".join(f'<a href="{slug}/index.html">{html.escape(heading)}</a>'
-                       for slug, heading, _ in lists)
-    return f'<p class="lists-links">Liste: {links}</p>' if links else ""
 
 
 def emit_list_toc(path, slug, heading, picked, filenames):
@@ -634,9 +591,7 @@ def list_index_page(slug, heading, picked, filenames):
         f'<li><a href="../songs/{song_filename(s, filenames)}?lista={slug}">'
         f'{html.escape(s["title"])}</a> <span class="list-key">[{html.escape(key)}]</span></li>'
         for s, key in picked)
-    # built from the list by make_pdf.py --lista and published next to
-    # docs/ by .github/workflows/pages.yml
-    pdf = next(p.with_suffix(".pdf").name for p in LISTS if list_slug(p) == slug)
+    pdf = list_pdf(slug)
     return f"""<!doctype html>
 <html lang="ro"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

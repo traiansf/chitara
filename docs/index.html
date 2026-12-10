@@ -9,37 +9,125 @@
 <nav class="sidebar" data-root=""><input type="search" class="sidebar-filter" placeholder="Filtrează…" aria-label="Filtrează cântecele"></nav>
 <main>
 <h1>Caiet de cântece pentru chitară</h1>
-<p class="lists-links">Liste: <a href="caietul-meu/index.html">Caietul meu</a> · <a href="colindele-mele/index.html">Colinde</a></p>
-<p>Un caiet de <b>659 de cântece</b> cu acorduri — de cabană, folk românesc, repertoriu internațional și colinde — compilat din cinci culegeri tipărite și scanate.</p>
-<p>📦 <a href="https://github.com/traiansf/chitara">github.com/traiansf/chitara</a> — codul, caietul în Markdown și sursele scanate</p>
-<p>🖨️ <a href="Caiet-chitara.pdf">Caiet-chitara.pdf</a> — caietul pentru tipărit, un cântec pe pagină</p>
-<h2>Ce conține</h2>
-<table><tr><td><b>Partea I — Cântece de cabană</b></td><td><b>175</b></td></tr><tr><td class='indent'>I.1 — De munte, de drum și de dor</td><td>104</td></tr><tr><td class='indent'>I.2 — Populare și lăutărești</td><td>18</td></tr><tr><td class='indent'>I.3 — Naționaliste și de dor de țară</td><td>17</td></tr><tr><td class='indent'>I.4 — Studențești și de chef</td><td>36</td></tr><tr><td><b>Partea a II-a — Repertoriu românesc</b></td><td><b>279</b></td></tr><tr><td class='indent'>II.1 — Folk</td><td>200</td></tr><tr><td class='indent'>II.2 — Ne-folk</td><td>70</td></tr><tr><td class='indent'>II.3 — Cântece de copii și de grădiniță</td><td>9</td></tr><tr><td>Partea a III-a — Repertoriu internațional</td><td>92</td></tr><tr><td><b>Partea a IV-a — Colinde și cântece de iarnă</b></td><td><b>129</b></td></tr><tr><td class='indent'>IV.1 — Colinde românești</td><td>69</td></tr><tr><td class='indent'>IV.2 — Colinde internaționale</td><td>11</td></tr><tr><td class='indent'>IV.3 — Cântece de iarnă românești</td><td>22</td></tr><tr><td class='indent'>IV.4 — Cântece de iarnă internaționale</td><td>27</td></tr></table>
-<p>178 de artiști în index, 520 de cântece atribuite. Fiecare cântec poartă digitațiile acordurilor lui, pentru chitară și pentru ukulele:</p>
-<pre>**Chitară:** Am x02210 · E 022100 · C x32010 · Dm xx0231 · G 320003
-**Ukulele:** Am 2000 · E 4442 · C 0003 · Dm 2210 · G 0232</pre>
-<p>Cifrele sunt poziția pe corzi, de la coarda groasă la cea subțire; <code>x</code> = coarda nu se cântă.</p>
-<p>În PDF fiecare cântec stă pe o singură pagină: fontul se alege cât de mare încape, iar cele lungi trec pe două coloane — 654 de cântece la 12pt, 224 pe două coloane.</p>
-<p>Acordurile stau fie pe rândul de deasupra versului, aliniate pe silaba unde se schimbă, fie — la cântecele din Cărticica lui Karban — în text, între paranteze drepte:</p>
-<pre>[Am]Om bun des[E]chide-ne [Am]poarta
-[C]Dă-ne o [G]coajă și [E]nu ne goni</pre>
-<p>Un cântec care apare în mai multe surse cu acorduri sau versuri diferite e păstrat de câte ori e nevoie, numerotat <code>(I)</code>, <code>(II)</code>, <code>(III)</code>, cu variantele una lângă alta — 200 astfel de intrări. Se contopesc doar cele cu aceeași succesiune de acorduri în aceeași tonalitate.</p>
-<h2>Liste</h2>
-<p>O listă e o selecție din caiet, în ordinea dorită, cu fiecare cântec transpus ca să înceapă cu un anumit acord. E un fișier Markdown simplu: un titlu, apoi câte un rând pe cântec, cu titlul lui din caiet și acordul de început între paranteze drepte:</p>
-<pre># Caietul meu
+<p>Un caiet de <b>675 de cântece</b> cu acorduri — de cabană, folk
+românesc, repertoriu internațional și colinde — compilat din cinci culegeri
+tipărite și scanate.</p>
 
-- Alții mama nu mai face [C]
-- Amintire cu haiduci [Am]</pre>
-<p>Fiecare listă are un minisit, cu aceleași pagini de cântec ca site-ul mare, dar cu cuprinsul și navigarea doar prin listă, și cântecele pornite din tonalitatea ei, și un PDF pentru tipărit:</p>
-<table><tr><td>Listă</td><td>Cântece</td><td>Site</td><td>PDF</td></tr><tr><td><a href="https://github.com/traiansf/chitara/blob/main/Caietul-meu.md">Caietul-meu.md</a></td><td>201</td><td><a href="https://traiansf.github.io/chitara/caietul-meu/">caietul-meu</a></td><td><a href="https://traiansf.github.io/chitara/Caietul-meu.pdf">Caietul-meu.pdf</a></td></tr><tr><td><a href="https://github.com/traiansf/chitara/blob/main/Colindele-mele.md">Colindele-mele.md</a></td><td>52</td><td><a href="https://traiansf.github.io/chitara/colindele-mele/">colindele-mele</a></td><td><a href="https://traiansf.github.io/chitara/Colindele-mele.pdf">Colindele-mele.pdf</a></td></tr></table>
-<p>O listă proprie se tipărește cu <code>python3 tools/make_pdf.py --lista Lista-mea.md</code>, care scrie <code>Lista-mea.pdf</code> alături.</p>
-<p>PDF-urile nu sunt în depozit: un workflow GitHub Actions le reconstruiește la fiecare modificare și le publică pe site.</p>
+<p>🖨️ <a href="Caiet-chitara.pdf"><b>Caiet-chitara.pdf</b></a> — tot caietul
+pentru tipărit, un cântec pe pagină<br>
+🎶 Liste: <a href="caietul-meu/index.html">Caietul meu</a> · <a href="colindele-mele/index.html">Colinde</a> — selecții din caiet, transpuse
+(<a href="#liste">mai jos</a>)<br>
+📦 <a href="https://github.com/traiansf/chitara">github.com/traiansf/chitara</a>
+— sursa caietului și uneltele care fac site-ul și PDF-ul</p>
+
+<h2>Cum se folosește</h2>
+
+<p><b>Cuprinsul</b> stă în stânga (pe ecran îngust, sub butonul
+<b>☰ Cuprins</b>). Câmpul <b>Filtrează…</b> caută în titluri, fără să conteze
+diacriticele sau literele mari: „padure" găsește „Pădure nebună".</p>
+
+<p><b>Pagina unui cântec</b> are, sub titlu, artistul, autorii și sursa;
+sursa duce direct la pagina din culegerea scanată. Jos, săgețile ← → duc la
+cântecul dinainte și la cel de după.</p>
+
+<p><b>Transpunerea:</b> butoanele <b>▼ semiton</b> și <b>▲ semiton</b> mută
+toate acordurile cântecului, inclusiv digitațiile, cu câte un semiton;
+<b>reset</b> îl readuce în tonalitatea din caiet. Navigatorul ține minte
+transpunerea fiecărui cântec până o schimbi.</p>
+
+<p><b>Digitațiile:</b> rândurile <b>Chitară</b> și <b>Ukulele</b> de sub titlu
+dau digitația fiecărui acord din cântec:</p>
+
+<pre>Chitară: Am x02210 · E 022100 · C x32010 · Dm xx0231 · G 320003
+Ukulele: Am 2000 · E 4442 · C 0003 · Dm 2210 · G 0232</pre>
+
+<p>Cifrele sunt tasta apăsată pe fiecare coardă, de la coarda groasă la cea
+subțire; <code>0</code> = coarda liberă, <code>x</code> = coarda nu se cântă.
+Ține mouse-ul deasupra unui acord, în rândurile acestea sau în text, și
+apare diagrama lui pentru chitară și pentru ukulele.</p>
+
+<h2>Cum citești un cântec</h2>
+
+<p>Acordurile stau deasupra versului, pe silaba pe care se schimbă. În
+afară de ele, deasupra versului mai apar:</p>
+
+<table>
+<tr><td><code>/</code></td><td>același acord, lovit din nou: o bătaie în plus, sau o
+vocală ținută pe mai multe lovituri</td></tr>
+<tr><td><code>(G7)</code></td><td>acord opțional: se cântă sau nu, după gust</td></tr>
+<tr><td><code>N.C.</code></td><td>fără acord</td></tr>
+<tr><td><code>riff</code>, <code>Solo</code></td><td>pasaj instrumental</td></tr>
+</table>
+
+<p>În text, <code>R:</code> marchează refrenul, iar <code>||: … :||</code> un
+pasaj care se repetă: de două ori, sau de câte ori scrie după el
+(<code>×3</code>). La unele cântece, intro-ul sau un riff e scris ca
+tabulatură, cu literă monospațiată; pe ecran îngust, tabulatura se
+derulează orizontal.</p>
+
+<p><b>Măsura și bătaia:</b> dacă nu scrie altfel la cântec, măsura e 4/4, iar
+bătaia e cea standard de folk, jos-jos-sus-sus-jos-sus: timpul 1 jos (lovitura
+accentuată, pe care se schimbă de obicei acordul), timpul 2 jos-sus, timpul 3
+sus-jos, timpul 4 sus.</p>
+
+<p><b>Variantele:</b> un cântec care apare în mai multe surse cu acorduri sau
+versuri diferite e păstrat de câte ori e nevoie, numerotat
+<code>(I)</code>, <code>(II)</code>, <code>(III)</code> — 68 de
+astfel de pagini. Se contopesc doar variantele cu aceeași succesiune de
+acorduri, în aceeași tonalitate.</p>
+
+<h2>Ce conține</h2>
+
+<table><tr><td><b>Partea I — Cântece de cabană</b></td><td><b>175</b></td></tr><tr><td class='indent'>I.1 — De munte, de drum și de dor</td><td>104</td></tr><tr><td class='indent'>I.2 — Populare și lăutărești</td><td>18</td></tr><tr><td class='indent'>I.3 — Naționaliste și de dor de țară</td><td>17</td></tr><tr><td class='indent'>I.4 — Studențești și de chef</td><td>36</td></tr><tr><td><b>Partea a II-a — Repertoriu românesc</b></td><td><b>279</b></td></tr><tr><td class='indent'>II.1 — Folk</td><td>200</td></tr><tr><td class='indent'>II.2 — Ne-folk</td><td>70</td></tr><tr><td class='indent'>II.3 — Cântece de copii și de grădiniță</td><td>9</td></tr><tr><td>Partea a III-a — Repertoriu internațional</td><td>92</td></tr><tr><td><b>Partea a IV-a — Colinde și cântece de iarnă</b></td><td><b>129</b></td></tr><tr><td class='indent'>IV.1 — Colinde românești</td><td>69</td></tr><tr><td class='indent'>IV.2 — Colinde internaționale</td><td>11</td></tr><tr><td class='indent'>IV.3 — Cântece de iarnă românești</td><td>22</td></tr><tr><td class='indent'>IV.4 — Cântece de iarnă internaționale</td><td>27</td></tr></table>
+
+<p>188 de artiști, cu 525 de cântece atribuite.</p>
+
+<p>În PDF, fiecare cântec stă pe o singură pagină: fontul se alege cât de
+mare încape, iar cântecele lungi trec pe două coloane.</p>
+
+<h2 id="liste">Liste</h2>
+
+<p>O listă e o selecție din caiet, în ordinea ei, cu fiecare cântec pornit
+într-o anumită tonalitate: cea a acordului dintre paranteze drepte din
+cuprinsul listei. Cuprinsul din stânga și săgețile ← → merg atunci doar prin
+listă, iar butoanele de transpunere pleacă de la tonalitatea listei. Fiecare
+listă are și un PDF, transpus la fel.</p>
+
+<table><tr><td><a href="caietul-meu/index.html">Caietul meu</a></td><td>201 de cântece</td><td>🖨️ <a href="Caietul-meu.pdf">Caietul-meu.pdf</a></td></tr><tr><td><a href="colindele-mele/index.html">Colinde</a></td><td>52 de cântece</td><td>🖨️ <a href="Colindele-mele.pdf">Colindele-mele.pdf</a></td></tr></table>
+
 <h2>Surse</h2>
-<p>Caietul nu conține material propriu: e o compilație a cinci culegeri, cu sursa și pagina notate la fiecare cântec. La unele cântece acordurile au fost înlocuite cu variante văzute pe YouTube, așa că sursa notată acoperă versurile, nu neapărat acordurile.</p>
-<p>Culegerile scanate stau în <a href="https://github.com/traiansf/chitara/tree/main/surse"><code>surse/</code></a> — titlurile de mai jos duc direct la ele:</p>
-<table><tr><td>Sursă</td><td>Cântece</td></tr><tr><td><b><a href="https://github.com/traiansf/chitara/blob/main/surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf">Cărticică de cântece pentru chitară</a></b> — Eugen Karban, v2.0, <a href="http://www.eugenkarban.de">eugenkarban.de</a></td><td>244</td></tr><tr><td><b><a href="https://github.com/traiansf/chitara/blob/main/surse/caiet-christian-adventure.pdf">Caiet Christian Adventure</a></b> — red. Adelina Flavia Iancu</td><td>191</td></tr><tr><td><b><a href="https://github.com/traiansf/chitara/blob/main/surse/Caietrom.pdf">Caiet cabană RO</a></b> — <i>caiet_cantececabana_RO</i>, N. Raluca, C. Dragoș, P. Radu și mulți alții, 1998</td><td>178</td></tr><tr><td><b><a href="https://github.com/traiansf/chitara/blob/main/surse/Caieteng.pdf">Caiet cabană EN</a></b> — <i>Caieteng</i>, 1998, aceeași echipă</td><td>76</td></tr><tr><td><b><a href="https://github.com/traiansf/chitara/blob/main/surse/Eugen%20Karban%20-%20culegere-de-colinde-si-cantece-de-iarna-100.pdf">Colinde, cântece de Crăciun și de iarnă</a></b> — Eugen Karban, 2008</td><td>100</td></tr></table>
-<p>Cele două volume ale lui <b>Eugen Karban</b> sunt distribuite de autor ca <i>cardware</i>, cu cerința de a-i fi creditate. Transcrierile din ele îi aparțin lui și celor care i-au trimis materiale, creditați individual în volumele originale.</p>
-<p>Drepturile asupra versurilor și muzicii aparțin autorilor și compozitorilor respectivi. Acest depozit e o compilație de uz personal, nu o publicație.</p>
+
+<p>Caietul nu conține material propriu: e o compilație a cinci culegeri, cu
+sursa și pagina notate la fiecare cântec. Titlurile de mai jos duc la
+culegerile scanate.</p>
+
+<table>
+<tr><td><b><a href="surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf">Cărticică de cântece pentru chitară</a></b> — Eugen Karban, v2.0, <a href="http://www.eugenkarban.de">eugenkarban.de</a></td><td>225</td></tr>
+<tr><td><b><a href="surse/caiet-christian-adventure.pdf">Caiet Christian Adventure</a></b> — red. Adelina Flavia Iancu</td><td>183</td></tr>
+<tr><td><b><a href="surse/Caietrom.pdf">Caiet cabană RO</a></b> — <i>caiet_cantececabana_RO</i>, N. Raluca, C. Dragoș, P. Radu și mulți alții, 1998</td><td>176</td></tr>
+<tr><td><b><a href="surse/Caieteng.pdf">Caiet cabană EN</a></b> — <i>Caieteng</i>, 1998, aceeași echipă</td><td>76</td></tr>
+<tr><td><b><a href="surse/Eugen%20Karban%20-%20culegere-de-colinde-si-cantece-de-iarna-100.pdf">Colinde, cântece de Crăciun și de iarnă</a></b> — Eugen Karban, 2008</td><td>100</td></tr>
+</table>
+
+<p>Un cântec poate avea mai multe surse, deci numerele de mai sus nu se
+adună la total. Câteva cântece vin din alte locuri (Colinde ASCOR, Madrigal,
+WikiSource, YouTube), notate la fiecare.</p>
+
+<p>La unele cântece, acordurile din culegeri au fost înlocuite, de obicei cu
+variante văzute pe YouTube — de pildă cele cântate de
+<a href="https://www.youtube.com/@cati.visinescu">Cati Vișinescu</a>,
+<a href="https://www.youtube.com/@CarmenSilvania">Carmen Ciocolată</a>,
+<a href="https://www.youtube.com/@AnaTeodora">Ana Teodora</a> și
+<a href="https://www.youtube.com/@casacuprieteni">Sânziana și Dragoș Toma-Dănilă</a>.
+Sursa notată arată de unde vin versurile, nu neapărat acordurile.</p>
+
+<p>Cele două volume ale lui <b>Eugen Karban</b> sunt distribuite de autor ca
+<i>cardware</i>, cu cerința de a-i fi creditate. Transcrierile din ele îi
+aparțin lui și celor care i-au trimis materiale, creditați individual în
+volumele originale.</p>
+
+<p>Drepturile asupra versurilor și muzicii aparțin autorilor și compozitorilor
+respectivi. Acest site e o compilație de uz personal, nu o publicație.</p>
 </main>
 <script src="assets/toc.js"></script>
 <script src="assets/nav.js"></script>

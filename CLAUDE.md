@@ -45,7 +45,7 @@ pe site, și se transpune odată cu restul cântecului, atât pe site
 caietului întreg, nota rămâne ca în caiet.
 
 **Identitatea stabilă a unui cântec e `titlu || Sursa, p. N`** — unică pe toate
-cele 688. Cântecele n-au număr de ordine (sunt alfabetice în fiecare
+cele 675. Cântecele n-au număr de ordine (sunt alfabetice în fiecare
 secțiune și titlurile sunt deja unice); ancora e derivată din titlu și se
 poate schimba dacă alt cântec cu titlu identic i-o ia înainte alfabetic
 (rar — doar câteva perechi de titluri identice azi), deci nu construi nimic
@@ -129,6 +129,14 @@ construiește la încărcare. Astfel, un cântec adăugat, scos, mutat sau
 redenumit rescrie doar `toc.js`, pagina lui și linkurile ←/→ ale
 vecinilor, nu tot site-ul.
 
+Pagina de start a site-ului (`docs/index.html`) nu e README-ul convertit:
+textul ei stă în `tools/acasa.html`, un fragment HTML scris pentru cine
+folosește site-ul (cuprinsul, filtrul, transpunerea, digitațiile la hover,
+semnele de deasupra versului, PDF-urile), în care `landing_html()` umple
+locurile `{{…}}` cu numere luate din caietul curent (cântece, părți,
+artiști, variante, liste, cântece pe sursă). Un `{{…}}` necunoscut sau o
+sursă din `SOURCE_PDFS` nenumărată opresc `make html`.
+
 Listele din `LISTS` (`generate_html.py`: `Caietul-meu.md`,
 `Colindele-mele.md`) au fiecare un minisit, `docs/<numele listei, cu
 litere mici>/`, care conține doar un `index.html` și un `toc.js`
@@ -202,7 +210,7 @@ Ce face fiecare grup:
 
 **Nu există suită de teste.** După orice unealtă care rescrie caietul, dovada e:
 
-- **688 de cântece** înainte și după, aceleași chei stabile — nimic pierdut,
+- **675 de cântece** înainte și după, aceleași chei stabile — nimic pierdut,
   nimic duplicat;
 - **corpurile identice caracter cu caracter**, dacă unealta nu trebuia să le
   atingă;
@@ -268,6 +276,17 @@ Ce face fiecare grup:
   Pagina principală a site-ului și minisitul fiecărei liste au câte un
   link către PDF-ul lor; o listă nouă în `LISTS` cere și un pas de
   construire a PDF-ului ei în workflow (plus o regulă în `.gitignore`).
+- **`README.md` și pagina de start a site-ului (`tools/acasa.html`) se
+  țin în pas.** Au cititori diferiți: README descrie caietul pentru cine
+  citește depozitul pe GitHub (Markdown-ul, notația inline `[Am]`),
+  `acasa.html` descrie site-ul și PDF-ul cum le vede cititorul lor
+  (acordurile mereu deasupra versului). Dar ce au în comun — ce conține
+  caietul, listele, sursele, drepturile — trebuie să spună același lucru:
+  o schimbare într-unul cere aceeași schimbare în celălalt. Numerele de pe
+  site se completează singure; cele din README nu, deci după orice
+  adăugare, ștergere sau mutare de cântece actualizează-le în README
+  (cântece, tabelul părților, artiști, variante, cântece pe sursă, cântece
+  pe listă) cu valorile din `docs/index.html` regenerat.
 - **Înainte de orice push, regenerează site-ul (`make html`) și include
   `docs/` în commit.** `docs/` e încă în git și se publică așa cum e,
   deci un push fără regenerare lasă site-ul în urma caietului (PDF-urile

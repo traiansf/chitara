@@ -1,6 +1,6 @@
 # Caiet de cântece pentru chitară
 
-Un caiet de **659 de cântece** cu acorduri — de cabană, folk românesc,
+Un caiet de **675 de cântece** cu acorduri — de cabană, folk românesc,
 repertoriu internațional și colinde — compilat din cinci culegeri tipărite și
 scanate.
 
@@ -21,23 +21,23 @@ din caiet, transpuse, fiecare cu PDF-ul ei (vezi [Liste](#liste))
 
 | Partea | Cântece |
 |---|---|
-| **I — Cântece de cabană** | **173** |
+| **Partea I — Cântece de cabană** | **175** |
 | &nbsp;&nbsp;I.1 — De munte, de drum și de dor | 104 |
 | &nbsp;&nbsp;I.2 — Populare și lăutărești | 18 |
 | &nbsp;&nbsp;I.3 — Naționaliste și de dor de țară | 17 |
-| &nbsp;&nbsp;I.4 — Studențești și de chef | 34 |
-| **II — Repertoriu românesc** | **277** |
-| &nbsp;&nbsp;II.1 — Folk | 199 |
+| &nbsp;&nbsp;I.4 — Studențești și de chef | 36 |
+| **Partea a II-a — Repertoriu românesc** | **279** |
+| &nbsp;&nbsp;II.1 — Folk | 200 |
 | &nbsp;&nbsp;II.2 — Ne-folk | 70 |
-| &nbsp;&nbsp;II.3 — Cântece de copii și de grădiniță | 8 |
-| III — Repertoriu internațional | 94 |
-| **IV — Colinde și cântece de iarnă** | **115** |
-| &nbsp;&nbsp;IV.1 — Colinde românești | 56 |
-| &nbsp;&nbsp;IV.2 — Colinde internaționale | 10 |
+| &nbsp;&nbsp;II.3 — Cântece de copii și de grădiniță | 9 |
+| Partea a III-a — Repertoriu internațional | 92 |
+| **Partea a IV-a — Colinde și cântece de iarnă** | **129** |
+| &nbsp;&nbsp;IV.1 — Colinde românești | 69 |
+| &nbsp;&nbsp;IV.2 — Colinde internaționale | 11 |
 | &nbsp;&nbsp;IV.3 — Cântece de iarnă românești | 22 |
 | &nbsp;&nbsp;IV.4 — Cântece de iarnă internaționale | 27 |
 
-178 de artiști în index, 520 de cântece atribuite. Fiecare cântec poartă
+188 de artiști în index, 525 de cântece atribuite. Fiecare cântec poartă
 digitațiile acordurilor lui, pentru chitară și pentru ukulele:
 
 ```
@@ -49,8 +49,7 @@ Cifrele sunt poziția pe corzi, de la coarda groasă la cea subțire; `x` =
 coarda nu se cântă.
 
 În PDF fiecare cântec stă pe o singură pagină: fontul se alege cât de mare
-încape, iar cele lungi trec pe două coloane — 654 de cântece la 12pt, 224 pe
-două coloane.
+încape, iar cele lungi trec pe două coloane.
 
 Acordurile stau fie pe rândul de deasupra versului, aliniate pe silaba unde se
 schimbă, fie — la cântecele din Cărticica lui Karban — în text, între
@@ -63,7 +62,7 @@ paranteze drepte:
 
 Un cântec care apare în mai multe surse cu acorduri sau versuri diferite e
 păstrat de câte ori e nevoie, numerotat `(I)`, `(II)`, `(III)`, cu variantele
-una lângă alta — 200 astfel de intrări. Se contopesc doar cele cu aceeași
+una lângă alta — 68 astfel de intrări. Se contopesc doar cele cu aceeași
 succesiune de acorduri în aceeași tonalitate.
 
 ## Liste
@@ -104,13 +103,15 @@ sursa și pagina notate la fiecare cântec. La unele cântece acordurile au fost
 versurile, nu neapărat acordurile.
 
 Culegerile scanate stau în [`surse/`](surse) — titlurile de mai jos duc direct
-la ele:
+la ele. Un cântec poate avea mai multe surse, deci numerele nu se adună la
+total; câteva cântece vin din alte locuri (Colinde ASCOR, Madrigal,
+WikiSource, YouTube), notate la fiecare:
 
 | Sursă | Cântece |
 |---|---|
-| **[Cărticică de cântece pentru chitară](surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf)** — Eugen Karban, v2.0, [eugenkarban.de](http://www.eugenkarban.de) | 244 |
-| **[Caiet Christian Adventure](surse/caiet-christian-adventure.pdf)** — red. Adelina Flavia Iancu | 191 |
-| **[Caiet cabană RO](surse/Caietrom.pdf)** — *caiet_cantececabana_RO*, N. Raluca, C. Dragoș, P. Radu și mulți alții, 1998 | 178 |
+| **[Cărticică de cântece pentru chitară](surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf)** — Eugen Karban, v2.0, [eugenkarban.de](http://www.eugenkarban.de) | 225 |
+| **[Caiet Christian Adventure](surse/caiet-christian-adventure.pdf)** — red. Adelina Flavia Iancu | 183 |
+| **[Caiet cabană RO](surse/Caietrom.pdf)** — *caiet_cantececabana_RO*, N. Raluca, C. Dragoș, P. Radu și mulți alții, 1998 | 176 |
 | **[Caiet cabană EN](surse/Caieteng.pdf)** — *Caieteng*, 1998, aceeași echipă | 76 |
 | **[Colinde, cântece de Crăciun și de iarnă](surse/Eugen%20Karban%20-%20culegere-de-colinde-si-cantece-de-iarna-100.pdf)** — Eugen Karban, 2008 | 100 |
 
