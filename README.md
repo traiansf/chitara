@@ -7,12 +7,15 @@ scanate.
 📖 **[Caiet-chitara.md](Caiet-chitara.md)** — caietul, cu cuprins, index pe
 artiști și dicționar de acorduri
 🖨️ **[Caiet-chitara.pdf](https://traiansf.github.io/chitara/Caiet-chitara.pdf)** — același caiet pentru tipărit,
-710 pagini, un cântec pe pagină
+un cântec pe pagină
 🔗 **[Caiet-chitara-addendum.md](Caiet-chitara-addendum.md)** — 1755 de piese
 ale acelorași artiști, cu linkuri către tabulaturi.ro
 🎸 **[traiansf.github.io/chitara](https://traiansf.github.io/chitara/)** —
 același caiet ca site interactiv (o pagină per cântec, cu butoane de
 transpunere a acordurilor)
+🎶 **[Caietul meu](https://traiansf.github.io/chitara/caietul-meu/)** și
+**[Colinde](https://traiansf.github.io/chitara/colindele-mele/)** — selecții
+din caiet, transpuse, fiecare cu PDF-ul ei (vezi [Liste](#liste))
 
 ## Ce conține
 
@@ -62,6 +65,36 @@ Un cântec care apare în mai multe surse cu acorduri sau versuri diferite e
 păstrat de câte ori e nevoie, numerotat `(I)`, `(II)`, `(III)`, cu variantele
 una lângă alta — 200 astfel de intrări. Se contopesc doar cele cu aceeași
 succesiune de acorduri în aceeași tonalitate.
+
+## Liste
+
+O listă e o selecție din caiet, în ordinea dorită, cu fiecare cântec
+transpus ca să înceapă cu un anumit acord. E un fișier Markdown simplu: un
+titlu, apoi câte un rând pe cântec, cu titlul lui din caiet și acordul de
+început între paranteze drepte:
+
+```
+# Caietul meu
+
+- Alții mama nu mai face [C]
+- Amintire cu haiduci [Am]
+```
+
+Fiecare listă are un minisit, cu aceleași pagini de cântec ca site-ul
+mare, dar cu cuprinsul și navigarea doar prin listă, și cântecele pornite
+din tonalitatea ei, și un PDF pentru tipărit:
+
+| Listă | Cântece | Site | PDF |
+|---|---|---|---|
+| [Caietul-meu.md](Caietul-meu.md) | 201 | [caietul-meu](https://traiansf.github.io/chitara/caietul-meu/) | [Caietul-meu.pdf](https://traiansf.github.io/chitara/Caietul-meu.pdf) |
+| [Colindele-mele.md](Colindele-mele.md) | 52 | [colindele-mele](https://traiansf.github.io/chitara/colindele-mele/) | [Colindele-mele.pdf](https://traiansf.github.io/chitara/Colindele-mele.pdf) |
+
+O listă proprie se tipărește cu
+`python3 tools/make_pdf.py --lista Lista-mea.md`, care scrie
+`Lista-mea.pdf` alături.
+
+PDF-urile nu sunt în depozit: un workflow GitHub Actions le reconstruiește
+la fiecare modificare și le publică pe site.
 
 ## Surse
 

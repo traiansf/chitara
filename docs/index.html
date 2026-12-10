@@ -24,6 +24,16 @@
 <pre>[Am]Om bun des[E]chide-ne [Am]poarta
 [C]Dă-ne o [G]coajă și [E]nu ne goni</pre>
 <p>Un cântec care apare în mai multe surse cu acorduri sau versuri diferite e păstrat de câte ori e nevoie, numerotat <code>(I)</code>, <code>(II)</code>, <code>(III)</code>, cu variantele una lângă alta — 200 astfel de intrări. Se contopesc doar cele cu aceeași succesiune de acorduri în aceeași tonalitate.</p>
+<h2>Liste</h2>
+<p>O listă e o selecție din caiet, în ordinea dorită, cu fiecare cântec transpus ca să înceapă cu un anumit acord. E un fișier Markdown simplu: un titlu, apoi câte un rând pe cântec, cu titlul lui din caiet și acordul de început între paranteze drepte:</p>
+<pre># Caietul meu
+
+- Alții mama nu mai face [C]
+- Amintire cu haiduci [Am]</pre>
+<p>Fiecare listă are un minisit, cu aceleași pagini de cântec ca site-ul mare, dar cu cuprinsul și navigarea doar prin listă, și cântecele pornite din tonalitatea ei, și un PDF pentru tipărit:</p>
+<table><tr><td>Listă</td><td>Cântece</td><td>Site</td><td>PDF</td></tr><tr><td><a href="https://github.com/traiansf/chitara/blob/main/Caietul-meu.md">Caietul-meu.md</a></td><td>201</td><td><a href="https://traiansf.github.io/chitara/caietul-meu/">caietul-meu</a></td><td><a href="https://traiansf.github.io/chitara/Caietul-meu.pdf">Caietul-meu.pdf</a></td></tr><tr><td><a href="https://github.com/traiansf/chitara/blob/main/Colindele-mele.md">Colindele-mele.md</a></td><td>52</td><td><a href="https://traiansf.github.io/chitara/colindele-mele/">colindele-mele</a></td><td><a href="https://traiansf.github.io/chitara/Colindele-mele.pdf">Colindele-mele.pdf</a></td></tr></table>
+<p>O listă proprie se tipărește cu <code>python3 tools/make_pdf.py --lista Lista-mea.md</code>, care scrie <code>Lista-mea.pdf</code> alături.</p>
+<p>PDF-urile nu sunt în depozit: un workflow GitHub Actions le reconstruiește la fiecare modificare și le publică pe site.</p>
 <h2>Surse</h2>
 <p>Caietul nu conține material propriu: e o compilație a cinci culegeri, cu sursa și pagina notate la fiecare cântec. La unele cântece acordurile au fost înlocuite cu variante văzute pe YouTube, așa că sursa notată acoperă versurile, nu neapărat acordurile.</p>
 <p>Culegerile scanate stau în <a href="https://github.com/traiansf/chitara/tree/main/surse"><code>surse/</code></a> — titlurile de mai jos duc direct la ele:</p>
