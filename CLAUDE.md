@@ -265,6 +265,9 @@ Ce face fiecare grup:
   `docs/`, la `https://traiansf.github.io/chitara/<nume>.pdf`. Jobul pică
   dacă `make_pdf.py` nu tipărește `problem songs: none` sau tipărește un
   `atenție:`. Local le regenerezi doar ca să le vezi; nu le comite.
+  Pagina principală a site-ului și minisitul fiecărei liste au câte un
+  link către PDF-ul lor; o listă nouă în `LISTS` cere și un pas de
+  construire a PDF-ului ei în workflow (plus o regulă în `.gitignore`).
 - **Înainte de orice push, regenerează site-ul (`make html`) și include
   `docs/` în commit.** `docs/` e încă în git și se publică așa cum e,
   deci un push fără regenerare lasă site-ul în urma caietului (PDF-urile

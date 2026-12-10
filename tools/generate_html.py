@@ -634,6 +634,9 @@ def list_index_page(slug, heading, picked, filenames):
         f'<li><a href="../songs/{song_filename(s, filenames)}?lista={slug}">'
         f'{html.escape(s["title"])}</a> <span class="list-key">[{html.escape(key)}]</span></li>'
         for s, key in picked)
+    # built from the list by make_pdf.py --lista and published next to
+    # docs/ by .github/workflows/pages.yml
+    pdf = next(p.with_suffix(".pdf").name for p in LISTS if list_slug(p) == slug)
     return f"""<!doctype html>
 <html lang="ro"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -648,6 +651,7 @@ def list_index_page(slug, heading, picked, filenames):
 <h1>{html.escape(heading)}</h1>
 <p>{len(picked)} cântece din <a href="../index.html">caiet</a>, fiecare în tonalitatea dintre paranteze
 (acordul cu care începe).</p>
+<p>🖨️ <a href="../{pdf}">{pdf}</a> — lista pentru tipărit, transpusă la fel</p>
 <ol class="list-songs">{items}</ol>
 </main>
 <script src="toc.js"></script>
