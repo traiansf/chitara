@@ -238,7 +238,11 @@ Ce face fiecare grup:
   pluti peste textul de deasupra. Rândurile care nu se rup rămân
   exact ca înainte, iar `prop_height_fn()` socotește la fel.
 - Editarea introducerii sau a oricărui cântec cere regenerarea PDF-ului;
-  introducerea intră în prima pagină a lui.
+  introducerea intră în prima pagină a lui. E scrisă pentru cititorul
+  PDF-ului (acordurile mereu deasupra versului, `^` desenat ca `/`), nu
+  pentru cel al Markdown-ului — notația `[Am]`/`^` se explică în README —
+  și trebuie să încapă pe o pagină. Linkurile din ea sunt adrese complete
+  (`https://…`): `mini_md()` le pierde pe cele relative.
 - `make_pdf.py` ține un cache pe disc (`tools/_pdf_work/song_layout_cache.json`,
   în afara git-ului) cu așezarea în pagină deja calculată a
   fiecărui cântec (`cached_song_page()`), fiindcă acel calcul — nu
