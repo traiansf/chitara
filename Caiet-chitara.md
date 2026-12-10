@@ -26026,16 +26026,16 @@ Refren:
 [Dm]Unde-i Împă^ra[G]tul Au ^între[Am]ba^at
 [Dm]Și I^rod a[G]tuncea [F]mult s-a [G]mâni[Am]at  ^
 
-[Dm]Magii au ^plecat [G]Pe I^rod lă[Am]sâ^ând
+[Dm]Magii au ple^cat [G]Pe I^rod lă[Am]sâ^ând
 [Dm]Steaua ^lumi[G]nând și [F]calea [G]ară[Am]tând  ^
 
-[Dm]Venind la ^Iisus [G]Ei s-au ^bucu[Am]ra^at
+[Dm]Venind la Ii^sus [G]Ei s-au ^bucu[Am]ra^at
 [Dm]Lău^dând pe [G]Domnul [F]și s-au [G]închi[Am]nat  ^
 
 [Dm]Aur au a^dus [G]Smirn-au ^închi[Am]na^at
 [Dm]Și tă^mâie [G]scumpă [F]Celui [G]Preaî[Am]nalt  ^
 
-[Dm]Ingerii ^cântau [G]Păstori ^fluie[Am]ra^au
+[Dm]Ingerii cân^tau [G]Păstori ^fluie[Am]ra^au
 [Dm]Cerul ^și pă[G]mântu-n[F]treg se [G]vese[Am]leau  ^
 
 [Dm]Astăzi toată ^lu[G]mea Se ^bucu[Am]ră^ă
@@ -26891,12 +26891,12 @@ E|---------------------------------------------------|
 ```text
 [Am]Dumne^zeu Prea^sfântul  ^
 [G]Colin^dând pă[Am]mântul  ^
-A [C]vrut să [Dm]nu mai [Am]fie  ^
+[C]A vrut [Dm]să ^nu mai [Am]fie  ^
 [G]Potop ^și ur[Am]gie.  ^
 
 [Am]El fă^cu lu^mină  ^
 [G]Blândă ^și se[Am]nină  ^
-Și [C]își tri[Dm]mise [Am]Fiul  ^
+[C]Și își [Dm]tri^mise [Am]Fiul  ^
 [G]S-alun^ge pus[Am]tiul.  ^
 
 [Am]Fiul ^se-ntru^pează  ^
@@ -26906,7 +26906,7 @@ A [C]vrut să [Dm]nu mai [Am]fie  ^
 
 [Am]Dumne^zeu Prea ^Bunul  ^
 [G]Ne-a tri^mis Cră[Am]ciunul ^
-Cu [C]har și [Dm]bucu[Am]rie  ^
+[C]Cu har [Dm]și ^bucu[Am]rie  ^
 [G]Și a^ici să [Am]fie.  ^
 ```
 
@@ -27933,23 +27933,23 @@ E|--------3------------------3---------------|
 **Ukulele:** Am 2000 · E 4442 · C 0003 · G 0232 · Dm 2210
 
 ```text
-[Am]  Noi în ^seara [E]de Cră[Am]ciun
-[Am]  Noi în ^seara [C]de Cră[G]ciun
+[Am]Noi în sea^ra [E]de Cră[Am]ciun
+[Am]Noi în sea^ra [C]de Cră[G]ciun
 [Dm]Lăudăm ^pe [Am]Cel Prea^bun
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 
-[Am]  Colin^dăm co[E]lind du[Am]ios
-[Am]  Colin^dăm co[C]lind du[G]ios
+[Am]Colindăm ^co[E]lind du[Am]ios
+[Am]Colindăm ^co[C]lind du[G]ios
 [Dm]Domnu^lui Ii[Am]sus Hris^tos.
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 
-[Am]  Noi um^blăm să [E]împli[Am]nim
-[Am]  Noi umb^lăm să [C]împli[G]nim
+[Am]Noi umblăm ^să [E]împli[Am]nim
+[Am]Noi umblăm ^să [C]împli[G]nim
 [Dm]Obi^ceiul [Am]din bă^trâni.
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 
-[Am]  Obi^cei de [E]colin[Am]dat,
-[Am]  Obi^cei de [C]colin[Am]dat,
+[Am]Obicei ^de [E]colin[Am]dat,
+[Am]Obicei ^de [C]colin[Am]dat,
 [Dm]Pe la ^case [Am]de u^rat.
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
@@ -28904,7 +28904,7 @@ E|------------------------------------------------------------------------------
 [C]  Aco^lo când ^au a[F]juns
 [F]Steaua [C]lor li [Dm]s-a as^cuns
 Și le-a [Dm]fost a [C]se plim[Dm]ba
-[C]Prin o^raș a [Dm]între^ba
+[C]Prin ora^aș a [Dm]între^ba
 
 [Dm]  Unde ^s-a năs^cut zi[C]când
 [C]Un crai [Gm]mare [Dm]de cu^rând
@@ -28914,7 +28914,7 @@ E|------------------------------------------------------------------------------
 [C]  Și cu ^toți s-au ^bucu[F]rat
 [F]Pe Hris[C]tos da[Dm]c-au a^flat
 Cu da[Dm]ruri s-au [C]închi[Dm]nat
-[C]Ca la ^un ma[Dm]re-mpă^rat.
+[C]Ca la u^un ma[Dm]re-mpă^rat.
 ```
 
 #### Trei păstori
@@ -29047,35 +29047,35 @@ E|--------------------------------------------|
 **Ukulele:** Am 2000 · C 0003 · G 0232
 
 ```text
-[Am]După ^dealul ^cel mai [C]mare
-[C]Vele[G]rim și ^Veler, [Am]Doamne
-[Am]Răsă^rit-a ^mândrul [C]soare
-[C]Vele[G]rim și ^Veler, ^Doam[Am]ne
+[Am] După ^dealul ^cel mai [C]mare
+Vele[G]rim și ^Veler, [Am]Doamne
+Răsă^rit-a ^mândrul [C]soare
+Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am]Mândru ^soare ^nu e[C]ra
-[C]Vele[G]rim și ^Veler, [Am]Doamne
-[Am]Ci e^ra o ^mânăs[C]tire
-[C]Vele[G]rim și ^Veler, ^Doam[Am]ne
+[Am] Mândru ^soare ^nu e[C]ra
+Vele[G]rim și ^Veler, [Am]Doamne
+Ci e^ra o ^mânăs[C]tire
+Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am]Cu pă^reții ^de-ală[C]mâie
-[C]Vele[G]rim și ^Veler, [Am]Doamne
-[Am]Și cu ^ușa ^de tă[C]mâie
-[C]Vele[G]rim și ^Veler, ^Doam[Am]ne
+[Am] Cu pă^reții ^de-ală[C]mâie
+Vele[G]rim și ^Veler, [Am]Doamne
+Și cu ^ușa ^de tă[C]mâie
+Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am]Dar în^tr-însa ^cine [C]șade
-[C]Vele[G]rim și ^Veler, [Am]Doamne
-[Am]Moș Cră^ciun cu ^Moș A[C]jun
-[C]Vele[G]rim și ^Veler, ^Doam[Am]ne
+[Am] Dar în^tr-însa ^cine [C]șade
+Vele[G]rim și ^Veler, [Am]Doamne
+Moș Cră^ciun cu ^Moș A[C]jun
+Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am]Cu bar^ba de ^ibri[C]șin
-[C]Vele[G]rim și ^Veler, [Am]Doamne
-[Am]Și mus^tăți^le de [C]fân
-[C]Vele[G]rim și ^Veler, ^Doam[Am]ne
+[Am] Cu bar^ba de ^ibri[C]șin
+Vele[G]rim și ^Veler, [Am]Doamne
+Și mus^tăți^le de [C]fân
+Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am]Ce ne-a^duce ^Moș Cră[C]ciun
-[C]Vele[G]rim și ^Veler, [Am]Doamne
-[Am]Tot ce ^e fru^mos și [C]bun
-[C]Vele[G]rim și ^Veler, ^Doam[Am]ne
+[Am] Ce ne-a^duce ^Moș Cră[C]ciun
+Vele[G]rim și ^Veler, [Am]Doamne
+Tot ce ^e fru^mos și [C]bun
+Vele[G]rim și ^Veler, ^Doam[Am]ne
 ```
 
 #### Veniți cu toții
@@ -29087,22 +29087,22 @@ E|--------------------------------------------|
 **Ukulele:** Am 2000 · C 0003 · G 0232 · Dm 2210 · E 4442
 
 ```text
-[Am]  Veniți cu ^toții [C]dimpreu^u[G]nă
+[Am]  Veniți cu ^toții [C]dimpreu[G]nă
 [Dm]Să ne fa[Am]cem [E]voie bu[Am]nă
 /[Dm]Să ne bu^cu[G]răm de Dom[C]nul
 [Am]Și să stri[G]găm [E]cu tot o[Am]mul./ x2
 
-[Am]  Că ne e ^Domn și [C]mântui^in[G]ță
+[Am]  Că ne e ^Domn și [C]mântuin[G]ță
 [Dm]Și să stri[Am]găm [E]cu credin[Am]ță
 /[Dm]Lui din ho^ta[G]rele toa[C]te
 [Am]I se închi[G]nă [E]țări și gloa[Am]te./ x2
 
-[Am]  Că marea ^cu va[C]luri îna^al[G]te
+[Am]  Că marea ^cu va[C]luri înal[G]te
 [Dm]De-a Lui mâ[Am]nă [E]sunt lucra[Am]te
 /[Dm]De El sunt ^fă[G]cuți și mun[C]ții
 [Am]Și brazii [G]mari și [E]mărun[Am]ții./ x2
 
-[Am]  El a fă^cut [C]  tot pămâ^ân[G]tul
+[Am]  El a fă^cut [C]tot pămân[G]tul
 [Dm]Singur nu[Am]mai [E]cu Cuvân[Am]tul
 /[Dm]Și nouă ^ne [G]este Dom[C]nul.
 [Am]Împărat [G]pes[E]te tot o[Am]mul./ x2
