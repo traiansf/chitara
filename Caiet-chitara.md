@@ -1,26 +1,28 @@
 # Caiet de cântece pentru chitară
 
-*Compilat din cinci culegeri de cântece — ultima încorporată pe 4 septembrie 2026.*
+*Compilat din cinci culegeri de cântece — ultima încorporată pe 4 septembrie 2026. Același caiet e și pe [traiansf.github.io/chitara](https://traiansf.github.io/chitara/), cu butoane de transpunere și cu digitația fiecărui acord la trecerea mouse-ului peste el; tot acolo sunt și [PDF-ul la zi](https://traiansf.github.io/chitara/Caiet-chitara.pdf) și listele de cântece transpuse.*
 
 **Surse:**
 
-- **Caiet cabană RO** — [*caiet_cantececabana_RO*](surse/Caietrom.pdf) (1998, versuri@barcaciu.ro)
-- **Caiet cabană EN** — [*Caieteng*](surse/Caieteng.pdf) (1998, aceeași echipă)
-- **Caiet Christian Adventure** — [culegerea](surse/caiet-christian-adventure.pdf), red. Adelina Flavia Iancu
-- **Cărticica Karban** — [*Cărticică de cântece pentru chitară*](surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf), Eugen Karban (v2.0, eugenkarban.de)
-- **Colinde Karban** — [*Colinde, cântece de Crăciun și de iarnă*](surse/Eugen%20Karban%20-%20culegere-de-colinde-si-cantece-de-iarna-100.pdf), Eugen Karban (2008)
+- **Caiet cabană RO** — [*caiet_cantececabana_RO*](https://traiansf.github.io/chitara/surse/Caietrom.pdf) (1998, versuri@barcaciu.ro)
+- **Caiet cabană EN** — [*Caieteng*](https://traiansf.github.io/chitara/surse/Caieteng.pdf) (1998, aceeași echipă)
+- **Caiet Christian Adventure** — [culegerea](https://traiansf.github.io/chitara/surse/caiet-christian-adventure.pdf), red. Adelina Flavia Iancu
+- **Cărticica Karban** — [*Cărticică de cântece pentru chitară*](https://traiansf.github.io/chitara/surse/Eugen%20Karban%20-%20carticica-de-cantece-pentru-chitara-200.pdf), Eugen Karban (v2.0, eugenkarban.de)
+- **Colinde Karban** — [*Colinde, cântece de Crăciun și de iarnă*](https://traiansf.github.io/chitara/surse/Eugen%20Karban%20-%20culegere-de-colinde-si-cantece-de-iarna-100.pdf), Eugen Karban (2008)
 
-Cele cinci culegeri, scanate, stau în [`surse/`](surse) — titlurile de mai sus duc direct la ele.
+Titlurile de mai sus duc la culegerile scanate. Sub titlul fiecărui cântec sunt notate artistul, autorii, sursa și pagina din ea.
 
-**Cum citești acordurile:** fiecare cântec e într-un bloc monospațiat; acordurile sunt scrise pe rândul de deasupra versului, aliniate deasupra silabei pe care se schimbă acordul, sau — la unele cântece — inline, în text între paranteze drepte (`[Am]Om bun`). `R:` = refren; strofele sunt numerotate ca în caietele originale. Vezi și [anexa cu digitațiile acordurilor](#anexă-dicționar-de-acorduri).
+**Cum citești un cântec:** acordurile stau pe rândul de deasupra versului, deasupra silabei pe care se schimbă. Sub titlu sunt digitațiile tuturor acordurilor din cântec, pentru chitară și pentru ukulele: în `Am x02210`, cifrele sunt tasta apăsată pe fiecare coardă, de la coarda groasă la cea subțire, `0` e coarda liberă, iar `x` o coardă care nu se cântă. Toate digitațiile sunt adunate și în [anexa de la sfârșit](#anexă-dicționar-de-acorduri), după [indexul pe artiști](#index-pe-artiști). Un cântec lung trece pe două coloane: se citește întâi coloana din stânga.
 
-**Semnul `^` în notația inline** marchează un acord identic cu cel imediat anterior, lovit din nou fără silabă nouă (o bătaie în plus) sau prelungind o vocală pe mai multe lovituri (`[Dm]Dia^a^na^`, în loc de `[Dm]Dia[Dm]a[Dm]na[Dm]`) — mai lizibil decât repetarea acordului. Nu se confundă cu `/` de pe rândul de acorduri de deasupra versului, care are alt sens: o digitație alternativă a acordului precedent.
+**Semnele de deasupra versului:** `/` — același acord, lovit din nou (o bătaie în plus, sau o vocală ținută pe mai multe lovituri); `(G7)` — acord opțional, se cântă sau nu, după gust; `N.C.` — fără acord; `riff`, `Solo` — pasaj instrumental. În text, `R:` marchează refrenul, iar `||: … :||` un pasaj care se repetă: de două ori, sau de câte ori scrie după el (`×3`). La unele cântece, intro-ul sau un riff e scris ca tabulatură.
 
 **Măsura și bătaia:** dacă nu sunt menționate explicit la un cântec, se presupune măsura 4/4 și bătaia standard de folk: jos-jos-sus-sus-jos-sus (JJSSJS) — timpul 1 jos (lovitura accentuată, pe care se schimbă de obicei acordul), timpul 2 împărțit jos-sus, timpul 3 împărțit sus-jos, timpul 4 sus (o mișcare rapidă ce leagă natural măsura de următoarea). E aceeași bătaie cunoscută internațional ca „D DU UDU” (jos-jos-sus-sus-jos-sus), una dintre cele mai răspândite bătăi din muzica pop și acustică — vezi [explicația în engleză](https://bmusician.com/blog/guitar-strumming-patterns-for-beginners/) (pagina n-are ancore; caută „Pattern 4 – Down-Down-Up-Up-Down-Up”, în secțiunea *Basic Guitar Strumming Patterns Every Beginner Should Learn First* — aceeași bătaie apare mai jos și sub numele *the Island Strum*).
 
+**Variantele:** un cântec care apare în mai multe surse cu acorduri sau versuri diferite e păstrat de câte ori e nevoie, numerotat (I), (II), (III), cu variantele una după alta.
+
 **Acorduri actualizate:** la unele cântece acordurile din culegerile originale au fost înlocuite, de obicei după variante văzute pe YouTube — de pildă cele cântate de [Cati Vișinescu](https://www.youtube.com/@cati.visinescu), [Carmen Ciocolată](https://www.youtube.com/@CarmenSilvania), [Ana Teodora](https://www.youtube.com/@AnaTeodora), [Sânziana și Dragoș Toma-Dănilă](https://www.youtube.com/@casacuprieteni). Sursa și pagina notate la fiecare cântec arată de unde vin versurile, nu neapărat acordurile.
 
-Cântecele artiștilor din acest caiet care există și pe tabulaturi.ro au link direct; **alte** cântece ale acelorași artiști (necuprinse aici) sunt listate în [addendumul cu linkuri](Caiet-chitara-addendum.md) — 1755 de piese de la 47 de artiști.
+Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagina lor de acolo; **alte** cântece ale acelorași artiști (necuprinse aici) sunt listate în [addendumul cu linkuri](https://github.com/traiansf/chitara/blob/main/Caiet-chitara-addendum.md) — 1755 de piese de la 47 de artiști.
 
 ## Cuprins
 
