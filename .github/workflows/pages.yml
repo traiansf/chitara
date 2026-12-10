@@ -1,0 +1,77 @@
+# Builds the PDFs and publishes them on GitHub Pages next to the site in
+# docs/. The PDFs are not committed: they only live in the Pages deploy.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python packages
+        run: pip install pymupdf==1.28.2
+
+      - name: Fonts (DejaVu Sans, Iosevka Fixed 34.9.0)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-dejavu-core fontconfig
+          mkdir -p ~/.local/share/fonts/iosevka
+          curl -sSfL -o /tmp/iosevka.zip \
+            https://github.com/be5invis/Iosevka/releases/download/v34.9.0/PkgTTF-IosevkaFixed-34.9.0.zip
+          unzip -q -o /tmp/iosevka.zip -d ~/.local/share/fonts/iosevka
+          fc-cache -f
+          fc-match "Iosevka Fixed" | grep -i iosevka
+
+      - name: Layout cache
+        uses: actions/cache@v4
+        with:
+          path: tools/_pdf_work/*.json
+          key: pdf-layout-${{ github.run_id }}
+          restore-keys: pdf-layout-
+
+      - name: Caiet-chitara.pdf
+        run: |
+          make pdf 2>&1 | tee /tmp/pdf.log
+          grep -q "problem songs: none" /tmp/pdf.log
+          ! grep -q "atenție:" /tmp/pdf.log
+
+      - name: Caietul-meu.pdf, Colindele-mele.pdf
+        run: make al-meu colindele
+
+      - name: Assemble site
+        run: |
+          cp -r docs _site
+          cp Caiet-chitara.pdf Caietul-meu.pdf Colindele-mele.pdf _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

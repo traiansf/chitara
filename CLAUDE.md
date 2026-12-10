@@ -118,9 +118,9 @@ rularea. Fără `--out`, PDF-ul ia numele listei.
 
 `generate_html.py` citește caietul cu parserul din `make_pdf.py` și
 generează integral `docs/` — un site static (o pagină per cântec, cu
-butoane de transpunere a acordurilor) publicat pe GitHub Pages din
-`main` /docs. Sursa lui vie e `tools/html_assets/` (motorul JS
-`chords.js`, testat cu `node --test tools/html_assets/chords.test.js`,
+butoane de transpunere a acordurilor) publicat pe GitHub Pages de
+workflow-ul `.github/workflows/pages.yml` (vezi „PDF-urile" mai jos).
+Sursa lui vie e `tools/html_assets/` (motorul JS `chords.js`, testat cu `node --test tools/html_assets/chords.test.js`,
 plus `nav.js`/`site.css`), copiată neschimbată în `docs/assets/` la
 fiecare rulare; `docs/` însuși nu se editează manual, la fel ca PDF-ul.
 Cuprinsul din bara laterală nu e scris în fiecare pagină: stă o singură
@@ -256,16 +256,19 @@ Ce face fiecare grup:
   trece de `--check` nedetectat. Ambele unelte sunt idempotente și rulează
   pe tot caietul, deci e sigur să le rulezi mereu, chiar și când nu ești
   sigur ce cântece s-au schimbat.
-- **Înainte de orice push, regenerează PDF-ul (`make pdf`) și site-ul
-  (`make html`) și include-le în commit.** `docs/` se publică pe GitHub Pages
-  direct din `main`, deci un push fără regenerare lasă site-ul și PDF-ul în
-  urma caietului.
-- **Înainte de orice commit la `Caietul-meu.md` sau la `Caiet-chitara.md`,
-  verifică dacă `Caietul-meu.pdf` mai e la zi și regenerează-l la nevoie**
-  (`python3 tools/make_pdf.py --lista Caietul-meu.md --out Caietul-meu.pdf`) —
-  fiindcă e generat dintr-o listă (vezi `--lista` mai sus), o schimbare fie
-  în lista însăși, fie în cântecele pe care le transpune din
-  `Caiet-chitara.md`, poate lăsa PDF-ul în urma sursei lui.
+- **PDF-urile (`Caiet-chitara.pdf`, `Caietul-meu.pdf`, `Colindele-mele.pdf`)
+  nu sunt în git** (`.gitignore`): PDF-ul nu se stochează ca diferență, și
+  câte o copie nouă la fiecare commit umflase istoria la ~450 MB. La fiecare
+  push pe `main`, `.github/workflows/pages.yml` le construiește (`make pdf`,
+  `make al-meu`, `make colindele`, cu Iosevka Fixed 34.9.0 și pymupdf
+  fixate la versiunile de pe mașina locală) și le publică pe Pages lângă
+  `docs/`, la `https://traiansf.github.io/chitara/<nume>.pdf`. Jobul pică
+  dacă `make_pdf.py` nu tipărește `problem songs: none` sau tipărește un
+  `atenție:`. Local le regenerezi doar ca să le vezi; nu le comite.
+- **Înainte de orice push, regenerează site-ul (`make html`) și include
+  `docs/` în commit.** `docs/` e încă în git și se publică așa cum e,
+  deci un push fără regenerare lasă site-ul în urma caietului (PDF-urile
+  se refac singure).
 - Acordurile apar în două notații: pe rândul de deasupra versului, aliniate pe
   silabă, sau în text între paranteze drepte (`[Am]Om bun`) la cântecele lui
   Karban. Uneltele trebuie să le trateze pe amândouă.

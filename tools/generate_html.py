@@ -552,8 +552,10 @@ def readme_content_html(stats):
     html_out = (
         f"<p>{make_pdf.mini_md(intro_para.replace(chr(10), ' '))}</p>\n"
         f'<p>📦 <a href="{GITHUB_REPO}">'
-        "github.com/traiansf/chitara</a> — codul, caietul complet "
-        "(.md/.pdf) și sursele scanate</p>\n"
+        "github.com/traiansf/chitara</a> — codul, caietul în Markdown "
+        "și sursele scanate</p>\n"
+        '<p>🖨️ <a href="Caiet-chitara.pdf">Caiet-chitara.pdf</a> — '
+        "caietul pentru tipărit, un cântec pe pagină</p>\n"
         + markdown_block_to_html(body_md)
     )
     # the "Ce conține" table is the one piece worth keeping generated
