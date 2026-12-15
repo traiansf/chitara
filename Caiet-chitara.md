@@ -29055,7 +29055,7 @@ E|------------------------------------------------------------------------------
 [C]  Aco^lo când ^au a[F]juns
 [F]Steaua [C]lor li [Dm]s-a as^cuns
 Și le-a [Dm]fost a [C]se plim[Dm]ba
-[C]Prin o^raș a [Dm]între^ba
+[C]Prin ora^aș a [Dm]între^ba
 
 [Dm]  Unde ^s-a năs^cut zi[C]când
 [C]Un crai [Gm]mare [Dm]de cu^rând
@@ -29065,7 +29065,7 @@ E|------------------------------------------------------------------------------
 [C]  Și cu ^toți s-au ^bucu[F]rat
 [F]Pe Hris[C]tos da[Dm]c-au a^flat
 Cu da[Dm]ruri s-au [C]închi[Dm]nat
-[C]Ca la ^un ma[Dm]re-mpă^rat.
+[C]Ca la u^un ma[Dm]re-mpă^rat.
 ```
 
 #### Trei păstori
