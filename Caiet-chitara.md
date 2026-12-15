@@ -27007,12 +27007,12 @@ E|---------------------------------------------------|
 ```text
 [Am]Dumne^zeu Prea^sfântul  ^
 [G]Colin^dând pă[Am]mântul  ^
-A [C]vrut să [Dm]nu mai [Am]fie  ^
+[C]A vrut [Dm]să ^nu mai [Am]fie  ^
 [G]Potop ^și ur[Am]gie.  ^
 
 [Am]El fă^cu lu^mină  ^
 [G]Blândă ^și se[Am]nină  ^
-Și [C]își tri[Dm]mise [Am]Fiul  ^
+[C]Și își [Dm]tri^mise [Am]Fiul  ^
 [G]S-alun^ge pus[Am]tiul.  ^
 
 [Am]Fiul ^se-ntru^pează  ^
@@ -27022,7 +27022,7 @@ A [C]vrut să [Dm]nu mai [Am]fie  ^
 
 [Am]Dumne^zeu Prea ^Bunul  ^
 [G]Ne-a tri^mis Cră[Am]ciunul ^
-Cu [C]har și [Dm]bucu[Am]rie  ^
+[C]Cu har [Dm]și ^bucu[Am]rie  ^
 [G]Și a^ici să [Am]fie.  ^
 ```
 
