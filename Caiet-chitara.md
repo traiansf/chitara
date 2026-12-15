@@ -28053,23 +28053,23 @@ E|--------3------------------3---------------|
 **Ukulele:** Am 2000 · E 4442 · C 0003 · G 0232 · Dm 2210
 
 ```text
-[Am]  Noi în ^seara [E]de Cră[Am]ciun
-[Am]  Noi în ^seara [C]de Cră[G]ciun
+[Am]Noi în sea^ra [E]de Cră[Am]ciun
+[Am]Noi în sea^ra [C]de Cră[G]ciun
 [Dm]Lăudăm ^pe [Am]Cel Prea^bun
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 
-[Am]  Colin^dăm co[E]lind du[Am]ios
-[Am]  Colin^dăm co[C]lind du[G]ios
+[Am]Colindăm ^co[E]lind du[Am]ios
+[Am]Colindăm ^co[C]lind du[G]ios
 [Dm]Domnu^lui Ii[Am]sus Hris^tos.
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 
-[Am]  Noi um^blăm să [E]împli[Am]nim
-[Am]  Noi umb^lăm să [C]împli[G]nim
+[Am]Noi umblăm ^să [E]împli[Am]nim
+[Am]Noi umblăm ^să [C]împli[G]nim
 [Dm]Obi^ceiul [Am]din bă^trâni.
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 
-[Am]  Obi^cei de [E]colin[Am]dat,
-[Am]  Obi^cei de [C]colin[Am]dat,
+[Am]Obicei ^de [E]colin[Am]dat,
+[Am]Obicei ^de [C]colin[Am]dat,
 [Dm]Pe la ^case [Am]de u^rat.
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
 [C]Bun ești, [G]Doamne, [Am]bun.  ^
