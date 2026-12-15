@@ -124,9 +124,15 @@ pre {
 }
 .chord-tooltip[hidden] { display: none; }
 .chord-tooltip svg { display: block; }
-.transpose-controls { margin: 10px 0; display: flex; gap: 8px; align-items: center; }
+.song-controls {
+  position: sticky; top: 0; z-index: 8;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+  margin: 10px 0 16px; padding: 8px 0;
+  background: #fdfdfb; border-bottom: 1px solid #d5c7ae;
+}
+.transpose-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .transpose-controls button {
-  font-size: 1rem; padding: 4px 10px; cursor: pointer;
+  font-size: 1rem; min-height: 44px; padding: 4px 10px; cursor: pointer;
 }
 .offset-label { min-width: 2ch; text-align: center; font-weight: bold; }
 .song-nav { margin-top: 24px; display: flex; justify-content: space-between; }
@@ -134,15 +140,12 @@ pre {
 .chorus { border-left: 3px solid #a45b35; background: #f7f0e5; padding: 10px 12px; margin: 14px 0; }
 .chorus-label { color: #7a3b1e; font: bold 0.8rem sans-serif; margin-bottom: 6px; }
 .chorus pre { margin: 0; }
-.has-autoscroll main { padding-bottom: 130px; }
 .autoscroll-controls {
-  position: fixed; bottom: 12px; left: 276px; right: 16px; z-index: 8;
-  width: fit-content; max-width: calc(100% - 292px); margin: 0 auto;
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
-  padding: 10px 12px; border: 1px solid #d5c7ae; border-radius: 10px;
-  background: #fdfdfb; box-shadow: 0 2px 12px #0002; font-size: 0.85rem;
+  max-width: 100%; font-size: 0.85rem;
 }
 .autoscroll-controls[hidden] { display: none; }
+.autoscroll-speed-controls { display: flex; align-items: center; gap: 8px; }
 .autoscroll-toggle { min-width: 180px; min-height: 44px; cursor: pointer; font-size: 0.95rem; }
 .autoscroll-toggle[aria-pressed="true"] { background: #f0e6d2; border-color: #7a3b1e; }
 .autoscroll-controls input { width: 120px; min-height: 32px; accent-color: #7a3b1e; }
@@ -178,7 +181,7 @@ body:has(main) {
 .sidebar { position: sticky; top: 0; height: 100vh; width: 260px; flex: none; }
 
 @media (max-width: 800px) {
-  .autoscroll-controls { left: 8px; right: 8px; max-width: calc(100% - 16px); bottom: max(8px, env(safe-area-inset-bottom)); gap: 6px; }
+  .song-controls { top: 44px; }
   .autoscroll-toggle { min-width: 160px; }
   .autoscroll-controls input { width: 100px; }
   body:has(main) { display: block; }
@@ -196,8 +199,7 @@ body:has(main) {
 }
 
 @media print {
-  .autoscroll-controls { display: none; }
-  .has-autoscroll main { padding-bottom: 0; }
+  .song-controls { display: none; }
 }
 
 /* list mini-sites (docs/<lista>/) */

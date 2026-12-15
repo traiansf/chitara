@@ -391,22 +391,26 @@ def song_page(s, filenames, prev_s, next_s, songs):
 <h1>{html.escape(s["title"])}</h1>
 {f'<div class="meta">{link_sources(make_pdf.mini_md(s["meta"]))}</div>' if s["meta"] else ""}
 {fingerings}
+<div class="song-controls">
 <div class="transpose-controls">
 <button type="button" data-action="down">▼ semiton</button>
 <span class="offset-label">0</span>
 <button type="button" data-action="up">▲ semiton</button>
 <button type="button" data-action="reset">reset</button>
 </div>
-{body}
-<div class="song-nav">{" ".join(nav_links)}</div>
 <div class="autoscroll-controls" role="group" aria-label="Derulare automată" hidden>
 <button type="button" class="autoscroll-toggle" aria-pressed="false">▶ Derulare automată</button>
+<div class="autoscroll-speed-controls">
 <label for="autoscroll-speed">Viteză</label>
 <input id="autoscroll-speed" type="range" min="1" max="100" step="1" value="20"
        aria-describedby="autoscroll-speed-value">
 <output id="autoscroll-speed-value" for="autoscroll-speed">20 px/s</output>
+</div>
 <span class="autoscroll-status" role="status"></span>
 </div>
+</div>
+{body}
+<div class="song-nav">{" ".join(nav_links)}</div>
 </main>
 <script src="../assets/chords-data.js"></script>
 <script src="../assets/chords.js"></script>

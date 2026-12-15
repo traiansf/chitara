@@ -81,6 +81,5 @@
     window.addEventListener("resize", stop);
     showSpeed();
     controls.hidden = false;
-    document.body.classList.add("has-autoscroll");
   });
 }());

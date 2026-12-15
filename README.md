@@ -112,9 +112,11 @@ fără delimitări între strofe și refren rămân ca în sursă până la stan
 Toate repetările sunt generate numai în HTML; Markdown-ul și PDF-ul păstrează
 forma compactă.
 
-Pe fiecare pagină de cântec, **Derulare automată** pornește sau pune pe pauză
-derularea. Viteza (1–100 px/s) se salvează în browser separat pentru fiecare
-cântec, fiind aceeași în toate listele. Nu pornește singură la redeschidere
+Pe fiecare pagină de cântec, **Derulare automată** stă lângă butoanele de
+transpunere, sau sub ele pe ecrane înguste, înaintea versurilor. Controalele
+rămân accesibile în partea de sus în timpul derulării. Butonul pornește sau
+pune pe pauză derularea. Viteza (1–100 px/s) se salvează în browser separat
+pentru fiecare cântec, fiind aceeași în toate listele. Nu pornește singură la redeschidere
 și se oprește la finalul paginii, la derulare manuală sau când schimbi fila.
 
 Verificări: `python -m unittest discover -s tools -p test_html_refrains.py`
