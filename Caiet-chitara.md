@@ -41,9 +41,9 @@ Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagin
 
 **[Partea a III-a — Repertoriu internațional](#partea-a-iii-a--repertoriu-internațional)** (92 cântece)
 
-**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (129 cântece)
+**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (132 cântece)
 
-- [IV.1 — Colinde românești](#iv1--colinde-românești) (69 cântece)
+- [IV.1 — Colinde românești](#iv1--colinde-românești) (72 cântece)
 - [IV.2 — Colinde internaționale](#iv2--colinde-internaționale) (11 cântece)
 - [IV.3 — Cântece de iarnă românești](#iv3--cântece-de-iarnă-românești) (22 cântece)
 - [IV.4 — Cântece de iarnă internaționale](#iv4--cântece-de-iarnă-internaționale) (27 cântece)
@@ -626,6 +626,7 @@ Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagin
 - [Aseară pe-nserate](#aseară-pe-nserate)
 - [Asta-i fata cea frumoasă](#asta-i-fata-cea-frumoasă)
 - [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos)
+- [Blândul Păstor](#blândul-păstor)
 - [Când fost-a prunc micuț Isus](#când-fost-a-prunc-micuț-isus)
 - [Ce-ați văzut păstori](#ce-ați-văzut-păstori)
 - [Cel făr' de-nceput](#cel-făr-de-nceput)
@@ -634,6 +635,7 @@ Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagin
 - [Coborât-o coborât](#coborât-o-coborât)
 - [Colindăm, colindăm iarna (I)](#colindăm-colindăm-iarna-i)
 - [Colindăm, colindăm iarna (II)](#colindăm-colindăm-iarna-ii)
+- [Colinde, colinde](#colinde-colinde)
 - [Colindița](#colindița)
 - [Colindul cerbului](#colindul-cerbului)
 - [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae)
@@ -680,6 +682,7 @@ Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagin
 - [Steaua sus răsare (I)](#steaua-sus-răsare-i)
 - [Steaua sus răsare (II)](#steaua-sus-răsare-ii)
 - [Sus boieri nu mai dormiți](#sus-boieri-nu-mai-dormiți)
+- [Sus la poarta Raiului](#sus-la-poarta-raiului)
 - [Sus sus sus pe lângă lună](#sus-sus-sus-pe-lângă-lună)
 - [Trei crai (I)](#trei-crai-i)
 - [Trei crai (II)](#trei-crai-ii)
@@ -25903,6 +25906,73 @@ Refren:
 Outro: refren
 ```
 
+#### Blândul Păstor
+
+***tradițional*** · versuri: Traian Dorz · Sursa: [WikiSource](https://ro.wikisource.org/wiki/Bl%C3%A2ndul_P%C4%83stor) · [tabulaturi.ro](https://www.tabulaturi.ro/acorduri/colinde/pastorul-bland-1206)
+
+**Chitară:** F 133211 · C x32010 · C7 x32310 · A# x13331
+
+**Ukulele:** F 2010 · C 0003 · C7 0001 · A# 3211
+
+Intro: `F`
+
+```text
+Odată [F]L-am văzut tre[C]când
+Cu turma [C7]pe Păstorul [F]Blând.
+/Mergea cu [A#]turma la iz[F]vor,
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+Pe-o oaie [F]ce căzuse [C]jos,
+A ridi[C7]cat-o El fru[F]mos;
+/Și-a dus-o-n [A#]brațe iubi[F]tor
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+Pe alta [F]care la pă[C]mânt
+Zăcea cu [C7]piciorușul [F]frânt,
+/El o le[A#]ga mângâie[F]tor
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+El le-a iu[F]bit cu dor nes[C]pus
+Și viața [C7]pentru oi și-a [F]pus,
+/Și pentru [A#]mântuirea [F]lor,
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+Iar mai târ[F]ziu L-am întâl[C]nit,
+Cu spini e[C7]ra împodo[F]bit
+/Într-o mul[A#]țime de po[F]por
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+Când L-am vă[F]zut, L-am între[C]bat,
+Cine sunt [C7]cei ce Te-au scui[F]pat?
+/Atunci a [A#]suspinat u[F]șor
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+Și Mi-a răs[F]puns duios și [C]lin,
+Cei ce Mi-au [C7]pus cununi de [F]spini
+/Sunt oi[A#]le ce le-am fost [F]lor
+Un Blând Păs[C]tor, un Blând Păs[F]tor./ x2
+
+Iar cei ce [F]Mă batjoco[C]resc
+Și cei ce [C7]crucea-Mi pregă[F]tesc,
+/Sunt cei la [A#]care iubi[F]tor
+Le-am fost păs[C]tor,le-am fost păs[F]tor./ x2
+
+Iar cei ce [F]Mă lovesc tur[C]bați,
+Sunt oi[C7]le care pe [F]braț
+/Le-am dus la [A#]câmp și la iz[F]vor
+Ca un păs[C]tor, ca un păs[F]tor./ x2
+
+Tăcu și [F]ochii lui se[C]nini,
+De lacrimi [C7]limpezi erau [F]plini,
+/Plângea de [A#]mila oi[F]lor
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+
+Și-atunci [F]oile au ve[C]nit,
+Pe cruce [C7]sus L-au răstig[F]nit;
+/Iar El plân[A#]gea de mila [F]lor
+Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
+```
+
 #### Când fost-a prunc micuț Isus
 
 **Ștefan Hrușcă** · muzica/versuri: tradițional · Sursa: Colinde Karban, p. 22
@@ -26339,6 +26409,37 @@ G|-------------------------------------------|
 D|-------------------------------------------|
 A|--------3----------------------------------|
 E|-------------------------------------------|
+```
+
+#### Colinde, colinde
+
+**tradițional** · versuri Mihai Eminescu · Sursa: [WikiSource](https://ro.wikisource.org/wiki/Colinde,_colinde!) · [tabulaturi.ro](https://www.tabulaturi.ro/acorduri/colinde/colinde-colinde-1215)
+
+**Chitară:** C x32010 · G 320003 · F 133211
+
+**Ukulele:** C 0003 · G 0232 · F 2010
+
+Notă: Măsura 3/4.
+
+```text
+Co[C]linde, co^linde,
+E [G]vremea colinde[C]lor,
+Căci [C]ghiața se'n^tinde
+A[G]semeni oglinde[C]lor
+/Și [C]tremură [F]brazii
+Miș[G]când rămu[C]relele,
+Căci [C]noaptea de ^azi-i
+Când [G]scânteie stele[C]le./ x2
+
+Se [C]bucur' co^piii,
+Co[G]piii și fete[C]le,
+De [C]dragul Ma^riei
+Își [G]piaptănă plete[C]le...
+
+/De [C]dragul Ma[F]riei
+Ș-a [G]Mântui[C]torului
+Lu[C]cește pe ^ceruri
+O [G]stea călătoru[C]lui./ x2
 ```
 
 #### Colindița
@@ -28757,6 +28858,37 @@ E|--------0-------------------------0----------------------|
 ```
 
 Exemplificată pentru primul vers. În original, capo în poziția 1.
+
+#### Sus la poarta Raiului
+
+**tradițional** · aranjament: Emil Monția · Sursa: [tabulaturi.ro](https://www.tabulaturi.ro/acorduri/colinde/sus-la-poarta-raiului-de-emil-montia-8564)
+
+**Chitară:** C x32010 · G7 320001 · G 320003
+
+**Ukulele:** C 0003 · G7 0212 · G 0232
+
+Notă: În original e din La
+
+```text
+[C]Sus la poarta [G7]Raiului, [C]poarta Raiu[G7]lui
+[C]Paște turma [G7]Tatălui, [C]turma Tată[G7]lui
+
+Refren:
+[C]Linu-i lin și iară [G7]lin, bate vântul frunza [C]lin
+[G]Lin și [G7]iară [C]lin
+
+[C]Dar la turma [G7]cine sta, [C]cine, cine [G7]sta
+[C]Sta chiar Maica [G7]Precista, [C]Maica Precis[G7]ta
+
+[C]Lângă ea un [G7]legănel, [C]da, un legă[G7]nel
+[C]Cu un copi[G7]laș în el, [C]copilaș în [G7]el
+
+[C]Copilașul [G7]când plângea, [C]puiul când plân[G7]gea
+[C]Maica Sfântă-l [G7]legăna, [C]Maica-l legă[G7]na
+
+[C]Copilașul [G7]când dormea, [C]puiul când dor[G7]mea
+[C]Maica Sfântă [G7]lin cânta, [C]Maica lin cân[G7]ta
+```
 
 #### Sus sus sus pe lângă lună
 
@@ -32994,7 +33126,8 @@ Notă: Măsura 4/4, ritm de swing.
 - **Timpuri Noi** — [Mistrețul galben](#mistrețul-galben)
 - **Titus Constantin** — [Munții mei](#munții-mei)
 - **Tradițional** — [Mi-a zis mama că mi-o da](#mi-a-zis-mama-că-mi-o-da), [Ciobănaș cu trei sute de oi](#ciobănaș-cu-trei-sute-de-oi), [Noapte sfântă](#noapte-sfântă), [O, brad frumos!](#o-brad-frumos)
-- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colindița](#colindița), [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
+- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colinde, colinde](#colinde-colinde), [Colindița](#colindița), [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Sus la poarta Raiului](#sus-la-poarta-raiului), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
+- ***tradițional** — [Blândul Păstor](#blândul-păstor)
 - **tradus de la Stephen Foster** — [Suzana](#suzana)
 - **Trini Lopez** — [If I Had a Hammer](#if-i-had-a-hammer)
 - **Unde** — [Tron în Apuseni (Unde)](#tron-în-apuseni-unde), [Cântec în noapte](#cântec-în-noapte)

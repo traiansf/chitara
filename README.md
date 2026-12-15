@@ -1,6 +1,6 @@
 # Caiet de cântece pentru chitară
 
-Un caiet de **675 de cântece** cu acorduri — de cabană, folk românesc,
+Un caiet de **678 de cântece** cu acorduri — de cabană, folk românesc,
 repertoriu internațional și colinde — compilat din cinci culegeri tipărite și
 scanate.
 
@@ -31,13 +31,13 @@ din caiet, transpuse, fiecare cu PDF-ul ei (vezi [Liste](#liste))
 | &nbsp;&nbsp;II.2 — Ne-folk | 70 |
 | &nbsp;&nbsp;II.3 — Cântece de copii și de grădiniță | 9 |
 | Partea a III-a — Repertoriu internațional | 92 |
-| **Partea a IV-a — Colinde și cântece de iarnă** | **129** |
-| &nbsp;&nbsp;IV.1 — Colinde românești | 69 |
+| **Partea a IV-a — Colinde și cântece de iarnă** | **132** |
+| &nbsp;&nbsp;IV.1 — Colinde românești | 72 |
 | &nbsp;&nbsp;IV.2 — Colinde internaționale | 11 |
 | &nbsp;&nbsp;IV.3 — Cântece de iarnă românești | 22 |
 | &nbsp;&nbsp;IV.4 — Cântece de iarnă internaționale | 27 |
 
-188 de artiști în index, 525 de cântece atribuite. Fiecare cântec poartă
+189 de artiști în index, 528 de cântece atribuite. Fiecare cântec poartă
 digitațiile acordurilor lui, pentru chitară și pentru ukulele:
 
 ```
@@ -86,7 +86,7 @@ din tonalitatea ei, și un PDF pentru tipărit:
 | Listă | Cântece | Site | PDF |
 |---|---|---|---|
 | [Caietul-meu.md](Caietul-meu.md) | 201 | [caietul-meu](https://traiansf.github.io/chitara/caietul-meu/) | [Caietul-meu.pdf](https://traiansf.github.io/chitara/Caietul-meu.pdf) |
-| [Colindele-mele.md](Colindele-mele.md) | 52 | [colindele-mele](https://traiansf.github.io/chitara/colindele-mele/) | [Colindele-mele.pdf](https://traiansf.github.io/chitara/Colindele-mele.pdf) |
+| [Colindele-mele.md](Colindele-mele.md) | 54 | [colindele-mele](https://traiansf.github.io/chitara/colindele-mele/) | [Colindele-mele.pdf](https://traiansf.github.io/chitara/Colindele-mele.pdf) |
 
 O listă proprie se tipărește cu
 `python3 tools/make_pdf.py --lista Lista-mea.md`, care scrie
