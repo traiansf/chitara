@@ -16,6 +16,7 @@
       if (Number.isFinite(saved) && saved >= 1 && saved <= 100) speed = Math.round(saved);
     } catch (_) { /* The controls also work with browser storage disabled. */ }
     let running = false, frame = null, lastTime = null, position = 0, lastWritten = 0;
+    let accumulated = 0, step = 0;
 
     const showSpeed = () => {
       slider.value = String(speed);
@@ -31,16 +32,34 @@
       toggle.setAttribute("aria-pressed", "false");
     };
     const bottom = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const rowStep = () => {
+      // Floating chords share one padded row with the lyric; native chords
+      // and lyrics occupy two separate lines. Ignore wrapping so a long
+      // verse does not cause a larger jump on a narrow screen.
+      const row = song.querySelector(".song-body .pf, .song-body .ln.has-float") ||
+        song.querySelector(".song-body .ln, .song-body .pf-plain") || song;
+      const style = window.getComputedStyle(row);
+      const lineHeight = parseFloat(style.lineHeight) || parseFloat(style.fontSize) * 1.35;
+      return row.matches(".pf, .ln.has-float")
+        ? lineHeight + parseFloat(style.paddingTop) + parseFloat(style.paddingBottom)
+        : lineHeight * 2;
+    };
     const tick = (time) => {
       if (!running) return;
       // Stop if the reader moves the scrollbar manually between frames.
       if (Math.abs(window.scrollY - lastWritten) > 2) { stop(); return; }
-      if (lastTime !== null) position += speed * Math.min(time - lastTime, 100) / 1000;
+      if (lastTime !== null) accumulated += speed * Math.min(time - lastTime, 100) / 1000;
       lastTime = time;
-      position = Math.min(position, bottom());
-      window.scrollTo({ top: position, left: window.scrollX, behavior: "instant" });
-      lastWritten = window.scrollY;
-      if (position >= bottom()) { stop(); return; }
+      const distance = Math.min(step, Math.max(0, bottom() - position));
+      // Keep the page still until a whole chord/lyric row is due. Preserve
+      // the remainder and fractional target so rounding cannot cause drift.
+      if (accumulated + 1e-6 >= distance) {
+        accumulated = Math.max(0, accumulated - distance);
+        position += distance;
+        window.scrollTo({ top: position, left: window.scrollX, behavior: "instant" });
+        lastWritten = window.scrollY;
+        if (position >= bottom()) { stop(); return; }
+      }
       frame = requestAnimationFrame(tick);
     };
     toggle.addEventListener("click", () => {
@@ -48,6 +67,8 @@
       if (window.scrollY >= bottom()) return;
       running = true;
       position = lastWritten = window.scrollY;
+      accumulated = 0;
+      step = rowStep();
       lastTime = null;
       toggle.textContent = "⏸ Pauză";
       toggle.setAttribute("aria-pressed", "true");

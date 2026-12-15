@@ -115,9 +115,12 @@ forma compactă.
 Pe fiecare pagină de cântec, **Derulare automată** stă lângă butoanele de
 transpunere, sau sub ele pe ecrane înguste, înaintea versurilor. Controalele
 rămân accesibile în partea de sus în timpul derulării. Butonul pornește sau
-pune pe pauză derularea. Viteza (1–100 px/s) se salvează în browser separat
-pentru fiecare cântec, fiind aceeași în toate listele. Nu pornește singură la redeschidere
-și se oprește la finalul paginii, la derulare manuală sau când schimbi fila.
+pune pe pauză derularea. Pagina avansează în salturi de câte un rând de vers
+cu acordurile lui și stă nemișcată între salturi. Viteza medie (1–100 px/s)
+determină pauza dintre salturi și se salvează în browser separat pentru
+fiecare cântec, fiind aceeași în toate listele. Nu pornește singură la
+redeschidere și se oprește la finalul paginii, la derulare manuală sau când
+schimbi fila.
 
 Verificări: `python -m unittest discover -s tools -p test_html_refrains.py`
 și `node --test tools/html_assets/chords.test.js tools/html_assets/autoscroll.test.js`.
