@@ -26170,6 +26170,7 @@ Să-mpletească rujile
 Pân-or face de-o cunună
       G                  C
 Și la poartă-n stâlp s-o pună.
+
 Refren:
        G         C
 C-or veni corindători
@@ -26179,6 +26180,7 @@ F   C      G    C
 C-or veni corindători
 F   C      G    C
 În ajun de sărbători.
+
         C
 Să-ți horească, să-ți menească
 G                   C
@@ -26187,6 +26189,7 @@ De ce-i rău să te ferească
 La ce-i bun să te îndemne
 G                  C
 Pune gazdă foc sub lemne.
+
      C
 Să vedem cum ni-i primire
 G               C
@@ -26195,6 +26198,7 @@ La o sfântă pomenire
 Ce-i lăsată peste lume
 G              C
 De la Viflaim anume.
+
       C
 Să rostească, să vestească
 G              C
@@ -26203,6 +26207,7 @@ Nașterea împărătească
 Din porunca cerului
 G               C
 Jos în ieslea gerului.
+
           C
 Cheamă-ți gazdă slujile
 G                 C
@@ -26365,12 +26370,14 @@ Sculati, sculati gazde mari
 Sculati voi romani plugari
    F       G     C     C
 În noaptea de Crăciun.
+
 Ca va vin colindatori
    F    G     C  G
 În sara de Crăciun,
 Noaptea pe la cantatori
    F       G     C     C
 În noaptea de Crăciun.
+
 Refren:
 C         C         F  C
 Corindăm, corindăm, iarna
@@ -26380,12 +26387,14 @@ C         C         F  C
 Corindăm, corindăm, iarna
 F          G   C      C
 Cu colinde românești.
+
 Drumu-i greu si-am obosit
    F    G     C  G
 În sara de Crăciun,
 De departe am venit
    F       G     C     C
 În noaptea de Crăciun.
+
 Refren
 Si corinda nu-i mai multa
    F    G     C  G
@@ -26393,6 +26402,7 @@ Si corinda nu-i mai multa
 Sa traiasca cine-o asculta
    F       G     C     C
 În noaptea de Crăciun.
+
 Refren 2X
 C         C
 Corindăm, corindăm,
@@ -26926,6 +26936,7 @@ C                 Am
 Către seară magii au trecut
 Dm            G
 Și prin inima mea.
+
 C                 Am
 Cu destinul lumii desfrunzit
 Dm              G
@@ -26934,6 +26945,7 @@ C                   Am
 Ei sunt magii de la răsărit
 Dm                G
 Și sunt veșnic pe drum.
+
 C                Am
 Prin mine atinse de acești
 Dm            G
@@ -26942,6 +26954,7 @@ C                   Am
 Se prefac în cete îngerești
 Dm              G
 Pentru singurul Domn.
+
 Refren 2X:
 C                     Am
 Când trec magii de la răsărit
@@ -26951,6 +26964,7 @@ D                    G
 Viața pare-un tren înzăpezit
 D                  G
 De flori dalbe din cer
+
 C
 Călător nebun
 Am
@@ -26959,6 +26973,7 @@ Dm
 Este visul lor
 G
 Scris pe zăpadă.
+
 C
 În genunchi
 Am
@@ -27258,9 +27273,10 @@ G          G  G       C
 Sub un pom mândru-nfloritu
 G          G  G       C
 Sub un pom mândru-nfloritu
-Refren:
+Refren (după fiecare vers):
 G            G     G  G
 Iarăși flori dalbe de măr
+
 G              C
 Șade Domnu adormitu
 G                   C
@@ -27724,6 +27740,7 @@ Linu-i lin și iară-i lin
 Bate vântu câtilin,
        D          G
 Frunză verde de mălin.
+
 G             C     D
 Sculați gazde nu dormiți
 G             C     D
@@ -27732,10 +27749,12 @@ G              C  D
 Că-i vremea de să scula
 G         C  D
 Casăle le așeza.
+
 G         C      D
 Pe la ușă cu brândușă
 G             C        D
 La ferești cu flori domnești.
+
 G          C        D
 Și colinda nu-i mai multă
 G          C      D
@@ -28246,19 +28265,19 @@ Notă: `F` + `G` și `G` + `C` din părțile care e repetă se cântă pe o sing
 
 ```text
 [G]  O ce [C]veste [F]minu[C]na[G]tă
-[G]  În Bet[C]leem [F]ni se-a[C]ra[G]tă
+[G]  În Bet[C]leem [F]ni se-a[C]ra[G]tă  ^
 /[C]Astăzi [F]S-a năs[G]cut
 [C]Cel făr' [G]de-nce[C]put
 [G]Cum au zis pro^ro[C]cii  ^  /  x2
 
 [G]  Că la [C]Betle[F]em Ma[C]ri[G]a
-[G]  Săvâr[C]şind că[F]lăto[C]ri[G]a
+[G]  Săvâr[C]şind că[F]lăto[C]ri[G]a  ^
 /[C]Într-un [F]mic să[G]laş
 [C]Lâng-a[G]cel o[C]raş
 [G]A născut pre ^Mesi[C]a.  ^  / x2
 
 [G]  Pe Fi[C]ul în [F]al său [C]nu[G]me
-[G]  Tatăl [C]L-a tri[F]mis în [C]lu[G]me
+[G]  Tatăl [C]L-a tri[F]mis în [C]lu[G]me  ^
 /[C]Să se [F]nas[G]că
 [C]Şi să [G]creas[C]că
 [G]Să ne mântu^ias[C]că.  ^  / x2
@@ -28670,34 +28689,34 @@ E|-------------------------------------------|
 Intro: `A` `Dm` `A` `Dm`
 
 ```text
-[Dm]Asta-i [A]seara seri[Dm]lor  ^
+[Dm]Asta-i [A]seara seri[Dm]lor
 [A]Cu-nflo[A]ritul meri[Dm]lor  ^
 
-[Dm]Cu tre[A]cutul vadu[Dm]lui  ^
+[Dm]Cu tre[A]cutul vadu[Dm]lui
 [A]Și gă[A]titul bradu[Dm]lui  ^
 
-[Dm]Cu ci[A]titul stele[Dm]lor  ^
+[Dm]Cu ci[A]titul stele[Dm]lor
 [A]Și-alun[A]gatul rele[Dm]lor  ^
 
-[Dm]Fă-ți de [A]grijă gazdă [Dm]bu^nă
+[Dm]Fă-ți de [A]grijă gazdă [Dm]bună
 [A]Să-mple[A]tești altă cu[Dm]nu^nă
 
-[Dm]Din fi[A]ruț de măie[Dm]ran  ^
+[Dm]Din fi[A]ruț de măie[Dm]ran
 [A]Să-ți a[A]jungă înc-un [Dm]an  ^
 
-[Dm]Drumul [A]spre Isus Hris[Dm]tos  ^
+[Dm]Drumul [A]spre Isus Hris[Dm]tos
 [A]Rămâi [A]gazdă sănă[Dm]tos  ^
 
-[Dm]Rămâi [A]gazdă bun creș[Dm]tin  ^
+[Dm]Rămâi [A]gazdă bun creș[Dm]tin
 [A]Lângă [A]pâine, lângă [Dm]vin  ^
 
-[Dm]Și cu [A]tot belșugu-n [Dm]ca^să
+[Dm]Și cu [A]tot belșugu-n [Dm]casă
 [A]După [A]firea ta mi[Dm]loa^să
 
-[Dm]Și cu[A]rat și prime[Dm]nit  ^
+[Dm]Și cu[A]rat și prime[Dm]nit
 [A]Mulță[A]mim că ne-ai pri[Dm]mit  ^
 
-[Dm]Și cu [A]drag ne-ai ospă[Dm]tat  ^
+[Dm]Și cu [A]drag ne-ai ospă[Dm]tat
 [A]Din ce [A]Dumnezeu ți-o [Dm]dat  ^
 
 [Dm]Asta-i [A]seara seri[Dm]lor  ^
@@ -30257,6 +30276,7 @@ Dm              Am
 Când ademenitor sosesc în vale
 Dm                       E
 Să-mi intre în casă anul cel mai nou
+
 Am
 Ne-așteaptă oamenii plini de mirare
 Am
@@ -30265,6 +30285,7 @@ Dm
 Că tot îmbătrânesc cu disperare
 Dm
 Și că mai mor și ei din când în când
+
 Refren:
 Dm   Am         G             C
 Ascultați, ascultați, colinda tristă
@@ -30274,6 +30295,7 @@ Dm   Am         G             C
 Ascultați, ascultați, colinda tristă
 Dm   Am         E           Am
 Ascultați, colinda, colinda mea.
+
 Am                      E
 Că le e greu să tot își poarte crucea
 Am                    E
@@ -30282,6 +30304,7 @@ Dm                     Am
 Că nu mai știu pe unde-ar fi răscrucea
 Dm                            E
 De-ntors la Moș Crăciunul din alt veac
+
 Am               E
 Închină un pahar cu vin de casă
 Am                  E
@@ -30290,6 +30313,7 @@ Dm                   Am
 Și-adorm lipit cu coatele de masă
 Dm                  E
 Visând că va fi bun anul cel nou
+
 Am                E
 Îmi șterg ușor cu mâna lui cea stângă
 Am                E
@@ -30353,6 +30377,7 @@ Am         Dm           Dm             E            E
 Aș musca-o dar mă doare mă cuprinde-un fel de jind
 Dm          Am         E           E      Am
 Iar acum că trece anul parc-o simt îmbătrânind.
+
 Refren:
 Am E    Am  E  Am    E  Am    Am
 Galbenă gutuie dulce amăruie
@@ -30362,6 +30387,7 @@ Am E    Am  E  Am    E  Am    Am
 Galbenă gutuie dulce amăruie
 Dm    Am   E   Am  Dm    E     Am       Am
 Lampă la fereastră toată viața noastră.
+
 Am         Dm                Dm           E             E
 Mama mea n-avea nici globuri nici beteală și nici stea
 Dm          Am       E            E   Am
@@ -30370,6 +30396,7 @@ Am            Dm       Dm           E             E
 Mi-a pus mama o gutuie în fereastra dinspre drum
 Dm       Am            E            E      Am
 Și o văd cum luminează n-am puterea s-o consum.
+
 Am          Dm           Dm          E             E
 Parcă are-n ea ceasornic și al mamei plânset sfânt
 Dm        Am           E        E    Am
@@ -30670,6 +30697,7 @@ G                       C
 Nu-i nici o speranță în lume
 G                    C     E
 Și-n case e foame și frig.
+
 Dm                    Am
 Și totuși vom ține Crăciunul
 G                         C
@@ -30678,6 +30706,7 @@ Dm                    Am
 Și tot o să-ntindem o masă
 F                   E
 Copiilor noștrii flămânzi.
+
 Refren:
 Dm  Am     G       C
 Fie timpul rău sau bun,
@@ -30687,6 +30716,7 @@ Dm  Am     G       C
 Fie timpul rău sau bun,
 Dm      Am        E      Am
 Va veni și la noi Moș Crăciun
+
 Am                 Dm
 Măcar să lăsăm o nădejde
 E                  Am
@@ -30695,6 +30725,7 @@ G                   C
 Când mântuitorul se naște
 G             C        E
 Ne naștem noi orice-ar fi.
+
 Dm                       Am
 De-ar fi să plătim și în rate
 G                   C
@@ -30703,6 +30734,7 @@ Dm                    Am
 De-am vinde și ultima pâine
 F                    E
 Și tot nu l-am da înapoi.
+
 Am                Dm
 Sălbatici și fără iubire
 E                      Am
@@ -30711,6 +30743,7 @@ G                 C
 Așa că în vremuri păgâne
 C                    C     E
 Rămâne cu noi Moș Crăciun.
+
 Dm                   Am
 E vremea iertării și păcii
 G                     C
@@ -30747,21 +30780,24 @@ E|--------------------------------------------------------|
 [G]A so[C]sit de [D7]prin nă[G]meți,
 [G]Și aduce [C]daruri [G]multe
 [G]La fe[C]tițe [D7]și bă[G]ieți.
+
 Refren:
 [G]Moș Cră[C]ciun, [G]Moș Cră[C]ciun!
 [G]Ești un [C]om [D7]atât de [G]bun!
 [G]Moș Cră[C]ciun, [G]Moș Cră[C]ciun!
 [G]Ești un [C]om [D7]atât de [G]bun!
+
 [G]Din bătrâni se [C]poves[G]tește
 [G]Ca-n toți [C]anii [D7]negre[G]șit,
 [G]Moș Crăciun cu [C]drag so[G]sește,
 [G]Nicio[C]dată [D7]n-a lip[G]sit.
-Refren:
+
+Refren
 [G]Moș Crăciune, [C]Moș Cră[G]ciune
 [G]Înco[C]tro vrei [D7]s-o a[G]puci?
 [G]Ți-aș cânta flo[C]rile [G]dalbe
 [G]Dac-aș [C]ști că [D7]nu te [G]duci.
-Refren:
+Refren
 ```
 
 #### Moș Crăciun (II)
@@ -30866,19 +30902,23 @@ Azi pe sub zăpadă ți-aș săpa tunel
 [C]Ca o despletire [B7]de cireși în mai
 [Em]Din copilărie [D]n-a mai nins așa
 [C]Dacă ai fi cu mine [B7]am fugi pe cai
+
 [Em]Parcă tot pământul e-[D]nvelit de cer
 [C]Prins de Odiseea [B7]fulgilor de nea
 [Em]Azi mi-e dor de tine [D]ca un mesager
 [C]Urmărit de viscol [B7]și absența ta
+
 Refren:
 [G]Ninge cu argintul [D]coamelor de cai
 [C]Ninge ca o nuntă [B7]veche la fereastră
 [G]Dac-ai fi cu mine [D]astăzi în alai
 [C]Am porni iubito [B7]către nunta noastră
+
 [Em]Ca și cum ar curge [D]vremea înapoi
 [C]Să împartă iarăși [B7]două veșnici
 [Em]Ninge cu duminici, [D]ninge între noi
 [C]Cei pierduți în lume, [B7]singuri și copii
+
 [Em]Dacă-aș ști pe unde [D]este umbra ta
 [C]Azi pe sub zăpadă [B7]ți-aș săpa tunel
 [Em]Și-am reface lumea [D]cum a fost cândva
@@ -30916,6 +30956,7 @@ Em            D
 Din copilărie n-a mai nins așa
 C                  B
 Dacă ai fi cu mine am fugi pe cai
+
 Em                   D
 Parcă tot pământul e-nvelit de cer
 C                B
@@ -30924,6 +30965,7 @@ Em                   D
 Azi mi-e dor de tine ca un mesager
 C                 B
 Urmărit de viscol și absența ta
+
 Refren:
 G                 D
 Ninge cu argintul coamelor de cai
@@ -30933,6 +30975,7 @@ G                 D
 Dac-ai fi cu mine astăzi în alai
 C               B
 Am porni iubito către nunta noastră
+
 Em                 D
 Ca și cum ar curge vremea înapoi
 C                 B
@@ -30941,6 +30984,7 @@ Em                 D
 Ninge cu duminici, ninge între noi
 C                     B
 Cei pierduți în lume, singuri și copii
+
 Em                  D
 Daca-aș ști pe unde este umbra ta
 C                 B
@@ -31059,6 +31103,7 @@ Când primește să se nască Domnul coborât din cer
 Nuntă ninsă la fereastră este Pomul de Crăciun
        G                             D
 Când încep să se colinde Dumnezeu și omul bun
+
    G
 Se întoarce vremea dusă ce mă știe pe de rost
       Em
@@ -31067,6 +31112,7 @@ La un geam să mi-l arate pe copilul care-am fost
 Și sub steaua-mpărătească ce domnește peste noi
        G                                     D
 Bradul verde să-mi dea iarăși tot norocul înapoi.
+
 Refren:
 D         G         D
 Pom de Crăciun este sufletul meu
@@ -31076,6 +31122,7 @@ La un geam pentru tine mereu
 Pentru tine aș vrea să pot colinda
       F    C     Am D
 Lerui ler, flori dalbe.
+
      G
 Este vremea din tristețe să ieșim ca din tramvai
     Em
@@ -31247,6 +31294,7 @@ Pentru copiii pământului,
 Mă rog cu dulceața colinzilor
    Am    Dm    E    Am
 De sănătatea părinților.
+
 Refren:
 Dm       Am      Dm
 Florile, florile dalbe,
@@ -31256,6 +31304,7 @@ Dm       Am      Dm
 Florile, florile dalbe,
 C      Dm   E        Am
 Iar pe lume steaguri albe.
+
    Am       Dm     G   C
 Mă rog cu lumina minunilor
    Am    Dm      E   Am
@@ -31264,6 +31313,7 @@ Mă rog cu lumina minunilor
 Mă rog cu nădejdile omului
    Am      Dm      E   Am
 Pentru echilibrul atomului.
+
    Am       Dm      G   C
 Mă rog cu putința mătușilor
    Am    Dm      E   Am
@@ -31272,6 +31322,7 @@ Contra venirii cenușilor,
 Mă rog cu blândețea din flaute
    Am    Dm     E     Am
 Un happy end să ne caute.
+
    Am     Dm        G    C
 Mă rog cu pecete de fulgere
    Am   Dm        E    Am
@@ -31311,29 +31362,34 @@ D                G
 Candela gândului bun
 C         Am   C        D
 Vestioare stea deasupra mea.
+
 G         C
 Învățam întâia dată
 D              G
 Rugăciunea preacurată
 C           Am  C      D
 Ca din calendar foarte rar.
+
 Refren:
 G    D   G    C
 Zori din zori
 G    D     Em    D
 Albe dalbe flori
+
 G          C
 Ger deplin era afară
 D             G
 Când năștea întâia oara
 C        Am     C        D
 Maica Domnului, harul Domnului
+
 G           C
 Prejmuit de mirodenii
 D            G
 Ca sa treaca vama vremii
 C         Am   C       D
 Cu lumina lui  Fiul Domnului
+
 Bridge:
 C          D
 Oriunde în lume nemuritori
@@ -31523,6 +31579,7 @@ C          C             F               C
 Frosty the Snow Man is a fairy tale they say
        F       Fdim         C        Am          F       G        C
 He was made of snow but the children know how he came to life one day.
+
 Refren:
       F                   Em            Dm       G        C
 There must have been some magic in that old silk hat they found,
@@ -31532,6 +31589,7 @@ For when they put it on his head he began to dance around.
 Oh, Frosty the Snow Man was alive as he could be,
         F        Fdim         C         Am            F       G       C
 And the children say he could laugh and play just the same as you and me.
+
 C          C                 F                C
 Frosty the Snow Man knew the sun was hot that day,
       F                    C                    G            C
@@ -31540,6 +31598,7 @@ C           C              F                 C
 Down to the village with a broomstick in his hand,
         F        Fdim      C          Am              F        G      C
 Running here and there all around the square, saying “Catch me if you can.”
+
    F                 Em              Dm           G       C
 He led them down the streets of town right to the traffic cop,
        G             E              Am        D        G
@@ -31548,6 +31607,7 @@ C          C               F            C
 Frosty the Snow Man had to hurry on his way,
        F          Fdim          C         Am           F     G         C
 But he waved good-bye, saying, “Don’t you cry; I’ll be back again some day.”
+
 Refren
 C                                                          G
 Thumpety thump thump, thumpety thump thump, look at Frosty go.
@@ -31680,6 +31740,7 @@ G                                      C
 Bells on bobtails ring, making spirits bright,
                   D                                G
 What fun it is to ride and sing a sleighing song tonight, oh
+
 Refren:
 G                                          G
 Jingle bells, jingle bells, jingle all the way,
@@ -31689,6 +31750,7 @@ G                                          G
 Jingle bells, jingle bells, jingle all the way,
 C              G               D              G
 Oh what fun it is to ride in a one-horse open sleigh.
+
 G                                      C
 A day or two ago, I thought I’d take a ride,
                     D                       G
@@ -31697,6 +31759,7 @@ G                                                  C
 The horse was lean and lank; misfortune seemed his lot;
               D                            G
 He got into a drifted bank, and we, we got upsot.
+
 G                                  C
 A day or two ago, the story I must tell
                   D                     G
@@ -31705,6 +31768,7 @@ G                                        C
 A gent was riding by in a one-horse open sleigh,
                       D                                G
 He laughed as there I sprawling lie, but quickly drove away.
+
 G                                          C
 Now the ground is white go it while you’re young,
                  D                             G
@@ -31745,6 +31809,7 @@ Em           Em
 This year to save me from tears
 A               A
 I’ll give it to someone special.
+
 D               D
 Once bitten and twice shy
 Bm                         Bm
@@ -31753,6 +31818,7 @@ Em           Em
 Tell me baby do you recognize me?
 A                        A
 Well it’s been a year it doesn’t surprise me.
+
 D            D
 I wrapped it up and sent it
 Bm                 Bm
@@ -31761,6 +31827,7 @@ Em                Em
 Now I know what a fool I’ve been
 A                          A
 But if you kissed me now I know you’d fool me again.
+
 D                           D
 A crowded room friends with tired eyes
 Bm                           Bm
@@ -31769,6 +31836,7 @@ Em                        Em
 My god I thought you were someone to rely on
 A                   A
 Me? I guess I was a shoulder to cry on.
+
 D                        D
 A face on a lover with a fire in his heart
 Bm                        Bm
@@ -31777,6 +31845,7 @@ Em                         Em
 Now I’ve found a real love (now I’ve found)
 A            A
 You’ll never fool me again.
+
 D                        D
 A face on a lover with a fire in his heart
 Bm                        Bm
@@ -32041,6 +32110,7 @@ It’s the time that every Santa has a ball
 Does he ride a red-nosed reindeer, does a turn upon his sleigh
          F              C           D
 Do the fairies keep him sober for a day
+
 Refren:
            G         Bm          F            D
 So here it is, Merry Xmas, everybody’s having fun
@@ -32050,6 +32120,7 @@ Look to the future now, it’s only just begun
 So here it is, Merry Xmas, everybody’s having fun
   G           Bm               F          D
 Look to the future now, it’s only just begun
+
          G               C           D
 Are you waiting for the family to arrive
          G                  Em               D
@@ -32058,11 +32129,13 @@ Are you sure you’ve got the room to spare inside
 Does your granny always tell ya, that the old songs are the best
          F              C               D
 As she’s up and rock’n’rolling with the rest
+
 Bridge:
 D                    Bb
 What does your Daddy do when he sees
      D              Bb              C   D
 your Mamma kissing Santa Clause, ah-ha
+
          G              C                D
 Are you hanging up your stockings on the wall
          G              Em                 D
@@ -32599,6 +32672,7 @@ D                    A
 Oh I say it’s tough, I have had enough
 D                A     D
 Can you stop the cavalry?
+
 D                    A
 I have had to fight, almost every night
 D                      A
@@ -32607,6 +32681,7 @@ D                   A
 That is when I say, oh yes yet again
 D                A     D
 Can you stop the cavalry?
+
 A            D
 Mary Bradley waits at home
 A              D
@@ -32615,6 +32690,7 @@ A                D
 Wish I could be dancing now
 A                   D
 in the arms of the girl I love
+
 Refren:
 A
 Dub a dub a dum dum, dub a dub a dum
@@ -32626,6 +32702,7 @@ Dub a dub a dum dum, dub a dub a dum
 Dub a dum dum dub a dub, dub a dub a dum
 C                      G          D
 Wish I was at home for Christmas
+
 D                         A
 Bang! That’s another bomb on another town
 D               A
@@ -32638,6 +32715,7 @@ I’ll run for all presidencies
 If I get elected I’ll stop
 D               A     D
 I will stop the cavalry
+
 Refren
 A               D
 Wish I could be dancing now

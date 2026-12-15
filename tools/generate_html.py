@@ -22,6 +22,7 @@ import make_pdf
 import transpose
 import add_guitar_chords
 import add_ukulele_chords
+from html_refrains import expand_refrains
 
 MD = str(Path(__file__).resolve().parent.parent / "Caiet-chitara.md")
 OUT_DIR = Path(__file__).resolve().parent.parent / "docs"
@@ -367,10 +368,9 @@ def render_sidebar(current_file=None, root="", lista=None):
 
 
 def song_page(s, filenames, prev_s, next_s, songs):
-    if s["converted"]:
-        body = f'<div class="pf-body">{render_converted_interactive(s["body"])}</div>'
-    else:
-        body = f'<pre>{render_pre_interactive(s["body"])}</pre>'
+    body = render_song_body(s)
+    source = re.search(r"Sursa: ([^·]+)", s["meta"])
+    song_key = s["title"] + " || " + (source[1].strip() if source else "?")
     fingerings = "".join(render_fingering_line(s[k]) for k in ("gtr", "uke") if s[k])
     nav_links = []
     if prev_s:
@@ -387,7 +387,7 @@ def song_page(s, filenames, prev_s, next_s, songs):
 <a class="home-link" href="../index.html" title="Pagina de pornire" aria-label="Pagina de pornire">{HOME_ICON_SVG}</a>
 <button type="button" class="sidebar-toggle">☰ Cuprins</button>
 {render_sidebar(song_filename(s, filenames), root="../")}
-<main>
+<main data-song-key="{html.escape(song_key, quote=True)}">
 <h1>{html.escape(s["title"])}</h1>
 {f'<div class="meta">{link_sources(make_pdf.mini_md(s["meta"]))}</div>' if s["meta"] else ""}
 {fingerings}
@@ -399,12 +399,52 @@ def song_page(s, filenames, prev_s, next_s, songs):
 </div>
 {body}
 <div class="song-nav">{" ".join(nav_links)}</div>
+<div class="autoscroll-controls" role="group" aria-label="Derulare automată" hidden>
+<button type="button" class="autoscroll-toggle" aria-pressed="false">▶ Derulare automată</button>
+<label for="autoscroll-speed">Viteză</label>
+<input id="autoscroll-speed" type="range" min="1" max="100" step="1" value="20"
+       aria-describedby="autoscroll-speed-value">
+<output id="autoscroll-speed-value" for="autoscroll-speed">20 px/s</output>
+<span class="autoscroll-status" role="status"></span>
+</div>
 </main>
 <script src="../assets/chords-data.js"></script>
 <script src="../assets/chords.js"></script>
 <script src="../assets/toc.js"></script>
 <script src="../assets/nav.js"></script>
+<script src="../assets/autoscroll.js"></script>
 </body></html>"""
+
+
+def render_song_body(song):
+    """Expand only the website view; keep song['body'] intact for PDF/lists."""
+    renderer = render_converted_interactive if song["converted"] else render_pre_interactive
+    tag = "div" if song["converted"] else "pre"
+    cls = ' class="pf-body"' if song["converted"] else ""
+    parts, pending = [], []
+
+    def flush():
+        while pending and make_pdf.is_text(pending[0]) and not pending[0].strip():
+            pending.pop(0)
+        while pending and make_pdf.is_text(pending[-1]) and not pending[-1].strip():
+            pending.pop()
+        if pending:
+            parts.append(f'<{tag}{cls}>{renderer(pending)}</{tag}>')
+            pending.clear()
+
+    for block in expand_refrains(song["body"]):
+        if block.kind != "chorus":
+            pending.extend(block.lines)
+            continue
+        flush()
+        label = "Refren" + (f" {block.key}" if block.key else "")
+        if block.count != 1:
+            label += f" ×{block.count}"
+        parts.append('<section class="chorus" aria-label="' + label + '">'
+                     f'<div class="chorus-label">{label}</div>'
+                     f'<{tag}{cls}>{renderer(block.lines)}</{tag}></section>')
+    flush()
+    return '<div class="song-body">' + "".join(parts) + '</div>'
 
 
 def book_stats(songs):
@@ -643,7 +683,7 @@ def main():
         (OUT_DIR / slug / "index.html").write_text(
             list_index_page(slug, heading, picked, filenames), encoding="utf-8")
 
-    for name in ("chords.js", "nav.js", "site.css", "favicon.svg"):
+    for name in ("chords.js", "nav.js", "autoscroll.js", "site.css", "favicon.svg"):
         shutil.copy(ASSETS_SRC / name, OUT_DIR / "assets" / name)
     emit_chords_data(OUT_DIR / "assets" / "chords-data.js")
     emit_toc(OUT_DIR / "assets" / "toc.js", songs, filenames)

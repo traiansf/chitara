@@ -131,6 +131,24 @@ pre {
 .offset-label { min-width: 2ch; text-align: center; font-weight: bold; }
 .song-nav { margin-top: 24px; display: flex; justify-content: space-between; }
 .song-nav a { color: #1a4d8b; text-decoration: none; }
+.chorus { border-left: 3px solid #a45b35; background: #f7f0e5; padding: 10px 12px; margin: 14px 0; }
+.chorus-label { color: #7a3b1e; font: bold 0.8rem sans-serif; margin-bottom: 6px; }
+.chorus pre { margin: 0; }
+.has-autoscroll main { padding-bottom: 130px; }
+.autoscroll-controls {
+  position: fixed; bottom: 12px; left: 276px; right: 16px; z-index: 8;
+  width: fit-content; max-width: calc(100% - 292px); margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding: 10px 12px; border: 1px solid #d5c7ae; border-radius: 10px;
+  background: #fdfdfb; box-shadow: 0 2px 12px #0002; font-size: 0.85rem;
+}
+.autoscroll-controls[hidden] { display: none; }
+.autoscroll-toggle { min-width: 180px; min-height: 44px; cursor: pointer; font-size: 0.95rem; }
+.autoscroll-toggle[aria-pressed="true"] { background: #f0e6d2; border-color: #7a3b1e; }
+.autoscroll-controls input { width: 120px; min-height: 32px; accent-color: #7a3b1e; }
+.autoscroll-controls output { min-width: 60px; font-variant-numeric: tabular-nums; }
+.autoscroll-status:empty { display: none; }
+.autoscroll-status { flex-basis: 100%; }
 
 .home-link {
   position: fixed; top: 8px; left: 8px; z-index: 11;
@@ -160,6 +178,9 @@ body:has(main) {
 .sidebar { position: sticky; top: 0; height: 100vh; width: 260px; flex: none; }
 
 @media (max-width: 800px) {
+  .autoscroll-controls { left: 8px; right: 8px; max-width: calc(100% - 16px); bottom: max(8px, env(safe-area-inset-bottom)); gap: 6px; }
+  .autoscroll-toggle { min-width: 160px; }
+  .autoscroll-controls input { width: 100px; }
   body:has(main) { display: block; }
   main { padding-top: 44px; }
   .sidebar-toggle {
@@ -172,6 +193,11 @@ body:has(main) {
     transition: transform 0.15s ease-out;
   }
   .sidebar.open { transform: translateX(0); }
+}
+
+@media print {
+  .autoscroll-controls { display: none; }
+  .has-autoscroll main { padding-bottom: 0; }
 }
 
 /* list mini-sites (docs/<lista>/) */

@@ -95,6 +95,31 @@ O listă proprie se tipărește cu
 PDF-urile nu sunt în depozit: un workflow GitHub Actions le reconstruiește
 la fiecare modificare și le publică pe site.
 
+## Refrene și derulare în HTML
+
+Site-ul evidențiază refrenele marcate cu `Refren:`, `R:` sau `Chorus:` și
+le afișează după fiecare strofă, inclusiv ultima. O linie goală delimitează
+refrenul și strofele; sunt recunoscute și strofele numerotate pe un rând
+separat (`1.`, `2.`). Pentru repetarea după fiecare vers, folosește
+`Refren (după fiecare vers):`. Acordurile de deasupra unui vers rămân
+împreună cu el, iar acordurile din refrenele adăugate se pot transpune.
+
+Indicațiile `Refren` și `Refren x2` sunt înlocuite cu textul refrenului;
+`x2` rămâne o indicație de interpretare. Refrenele deja scrise nu se adaugă
+încă o dată. Dacă există mai multe refrene diferite, se folosesc trimiterile
+explicite (`Refren 1`, `Refren 2`), fără a presupune o ordine. Transcrierile
+fără delimitări între strofe și refren rămân ca în sursă până la standardizare.
+Toate repetările sunt generate numai în HTML; Markdown-ul și PDF-ul păstrează
+forma compactă.
+
+Pe fiecare pagină de cântec, **Derulare automată** pornește sau pune pe pauză
+derularea. Viteza (1–100 px/s) se salvează în browser separat pentru fiecare
+cântec, fiind aceeași în toate listele. Nu pornește singură la redeschidere
+și se oprește la finalul paginii, la derulare manuală sau când schimbi fila.
+
+Verificări: `python -m unittest discover -s tools -p test_html_refrains.py`
+și `node --test tools/html_assets/chords.test.js tools/html_assets/autoscroll.test.js`.
+
 ## Surse
 
 Caietul nu conține material propriu: e o compilație a cinci culegeri, cu

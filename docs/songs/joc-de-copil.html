@@ -8,7 +8,7 @@
 <a class="home-link" href="../index.html" title="Pagina de pornire" aria-label="Pagina de pornire"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><g fill="#7a3b1e"><rect x="27" y="2" width="10" height="9" rx="2"/><circle cx="24" cy="4.5" r="2"/><circle cx="24" cy="8.5" r="2"/><circle cx="40" cy="4.5" r="2"/><circle cx="40" cy="8.5" r="2"/><rect x="30" y="10" width="4" height="21"/><circle cx="32" cy="34" r="10"/><circle cx="32" cy="49" r="14"/></g><circle cx="32" cy="47" r="4.5" fill="#fdfdfb"/></svg></a>
 <button type="button" class="sidebar-toggle">☰ Cuprins</button>
 <nav class="sidebar" data-root="../" data-current="joc-de-copil.html"><input type="search" class="sidebar-filter" placeholder="Filtrează…" aria-label="Filtrează cântecele"></nav>
-<main>
+<main data-song-key="Joc de copil || Caiet cabană RO, p. 165">
 <h1>Joc de copil</h1>
 <div class="meta">Sursa: <a href="../surse/Caietrom.pdf#page=165">Caiet cabană RO, p. 165</a></div>
 <div class="fingering-line"><b>Chitară:</b> <span class="fingering" data-chord="Em" data-fingering="022000" data-instrument="guitar">Em 022000</span> · <span class="fingering" data-chord="Am" data-fingering="x02210" data-instrument="guitar">Am x02210</span> · <span class="fingering" data-chord="B7" data-fingering="x21202" data-instrument="guitar">B7 x21202</span></div><div class="fingering-line"><b>Ukulele:</b> <span class="fingering" data-chord="Em" data-fingering="0432" data-instrument="ukulele">Em 0432</span> · <span class="fingering" data-chord="Am" data-fingering="2000" data-instrument="ukulele">Am 2000</span> · <span class="fingering" data-chord="B7" data-fingering="2322" data-instrument="ukulele">B7 2322</span></div>
@@ -18,11 +18,20 @@
 <button type="button" data-action="up">▲ semiton</button>
 <button type="button" data-action="reset">reset</button>
 </div>
-<pre><span class="ln">1.</span><span class="ln">   <span class="ch" data-chord="Em">Em</span></span><span class="ln">Pe malul unei ape</span><span class="ln">              <span class="ch" data-chord="Am">Am</span></span><span class="ln">Unde cântă valuri argintii</span><span class="ln">              <span class="ch" data-chord="B7">B7</span></span><span class="ln">Un copil se joacă în nisipul</span><span class="ln">             <span class="ch" data-chord="Em">Em</span></span><span class="ln">Zilelor de vară.</span><span class="bl"></span><span class="ln">Soarele zâmbește</span><span class="ln">Și în unde chipu-și oglindește</span><span class="ln">Iar privirea lui îmbrățișează</span><span class="ln">Jocul de copil.</span><span class="bl"></span><span class="ln">R:</span><span class="ln">Na, na, na ,na ,na ,na</span><span class="bl"></span><span class="ln">2.</span><span class="ln">Soarele privește</span><span class="ln">Un castel cu ziduri de nisip</span><span class="ln">Și mai viu devine acum în ochii</span><span class="ln">Ce-l făcură-n joacă.</span><span class="bl"></span><span class="ln">Un copil zâmbește</span><span class="ln">Fericit că jocu-i reușește</span><span class="ln">Bucuria lui îmbrățișează</span><span class="ln">Cerul și pământul.</span></pre>
+<div class="song-body"><pre><span class="ln">1.</span><span class="ln">   <span class="ch" data-chord="Em">Em</span></span><span class="ln">Pe malul unei ape</span><span class="ln">              <span class="ch" data-chord="Am">Am</span></span><span class="ln">Unde cântă valuri argintii</span><span class="ln">              <span class="ch" data-chord="B7">B7</span></span><span class="ln">Un copil se joacă în nisipul</span><span class="ln">             <span class="ch" data-chord="Em">Em</span></span><span class="ln">Zilelor de vară.</span></pre><section class="chorus" aria-label="Refren"><div class="chorus-label">Refren</div><pre><span class="ln">Na, na, na ,na ,na ,na</span></pre></section><pre><span class="ln">Soarele zâmbește</span><span class="ln">Și în unde chipu-și oglindește</span><span class="ln">Iar privirea lui îmbrățișează</span><span class="ln">Jocul de copil.</span></pre><section class="chorus" aria-label="Refren"><div class="chorus-label">Refren</div><pre><span class="ln">Na, na, na ,na ,na ,na</span></pre></section><pre><span class="ln">2.</span><span class="ln">Soarele privește</span><span class="ln">Un castel cu ziduri de nisip</span><span class="ln">Și mai viu devine acum în ochii</span><span class="ln">Ce-l făcură-n joacă.</span></pre><section class="chorus" aria-label="Refren"><div class="chorus-label">Refren</div><pre><span class="ln">Na, na, na ,na ,na ,na</span></pre></section><pre><span class="ln">Un copil zâmbește</span><span class="ln">Fericit că jocu-i reușește</span><span class="ln">Bucuria lui îmbrățișează</span><span class="ln">Cerul și pământul.</span></pre><section class="chorus" aria-label="Refren"><div class="chorus-label">Refren</div><pre><span class="ln">Na, na, na ,na ,na ,na</span></pre></section></div>
 <div class="song-nav"><a href="iubito.html">← Iubito</a> <a href="la-adio.html">La adio →</a></div>
+<div class="autoscroll-controls" role="group" aria-label="Derulare automată" hidden>
+<button type="button" class="autoscroll-toggle" aria-pressed="false">▶ Derulare automată</button>
+<label for="autoscroll-speed">Viteză</label>
+<input id="autoscroll-speed" type="range" min="1" max="100" step="1" value="20"
+       aria-describedby="autoscroll-speed-value">
+<output id="autoscroll-speed-value" for="autoscroll-speed">20 px/s</output>
+<span class="autoscroll-status" role="status"></span>
+</div>
 </main>
 <script src="../assets/chords-data.js"></script>
 <script src="../assets/chords.js"></script>
 <script src="../assets/toc.js"></script>
 <script src="../assets/nav.js"></script>
+<script src="../assets/autoscroll.js"></script>
 </body></html>
