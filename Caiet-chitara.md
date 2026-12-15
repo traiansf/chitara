@@ -29238,22 +29238,22 @@ E|--------------------------------------------|
 **Ukulele:** Am 2000 · C 0003 · G 0232 · Dm 2210 · E 4442
 
 ```text
-[Am]  Veniți cu ^toții [C]dimpreu^u[G]nă
+[Am]  Veniți cu ^toții [C]dimpreu[G]nă
 [Dm]Să ne fa[Am]cem [E]voie bu[Am]nă
 /[Dm]Să ne bu^cu[G]răm de Dom[C]nul
 [Am]Și să stri[G]găm [E]cu tot o[Am]mul./ x2
 
-[Am]  Că ne e ^Domn și [C]mântui^in[G]ță
+[Am]  Că ne e ^Domn și [C]mântuin[G]ță
 [Dm]Și să stri[Am]găm [E]cu credin[Am]ță
 /[Dm]Lui din ho^ta[G]rele toa[C]te
 [Am]I se închi[G]nă [E]țări și gloa[Am]te./ x2
 
-[Am]  Că marea ^cu va[C]luri îna^al[G]te
+[Am]  Că marea ^cu va[C]luri înal[G]te
 [Dm]De-a Lui mâ[Am]nă [E]sunt lucra[Am]te
 /[Dm]De El sunt ^fă[G]cuți și mun[C]ții
 [Am]Și brazii [G]mari și [E]mărun[Am]ții./ x2
 
-[Am]  El a fă^cut [C]  tot pămâ^ân[G]tul
+[Am]  El a fă^cut [C]tot pămân[G]tul
 [Dm]Singur nu[Am]mai [E]cu Cuvân[Am]tul
 /[Dm]Și nouă ^ne [G]este Dom[C]nul.
 [Am]Împărat [G]pes[E]te tot o[Am]mul./ x2
