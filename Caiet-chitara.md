@@ -5984,6 +5984,8 @@ Notă: Există și o variantă „mai pop”, cântată de Mircea Rusu.
 
 **Ukulele:** A 2100 · E 4442 · D 2220
 
+Notă: Măsura 3/4.
+
 ```text
 [A]Foaie [E]verde [A]dedi[E]țel [D]î
 [A]Pe deal [E]pe la Cornă[A]țel
@@ -6002,8 +6004,6 @@ Notă: Există și o variantă „mai pop”, cântată de Mircea Rusu.
 [A]Ca [E]vaca du[A]pă vi[E]țel
 [D]Ca oita [E]după [A]miel
 ```
-
-Notă: Măsura 3/4.
 
 #### Șatra
 
@@ -6214,6 +6214,8 @@ Notă: Ritm liber, care accelerează și încetinește după simț. Acompaniamen
 
 **Ukulele:** A 2100 · E 4442 · D 2220
 
+Notă: Măsura 2/4.
+
 ```text
 [A]Trandafir de la Moldova,
 [E]Te-aș iubi dar nu știu [A]vorba.
@@ -6241,8 +6243,6 @@ Refren:
 [A]Trandafir din Dorohoi,
 [E]Să ne iubim amân[A]doi, mai!
 ```
-
-Notă: Măsura 2/4.
 
 #### Trec țiganii
 
@@ -7222,6 +7222,8 @@ muzica/versuri: colinda Afară ninge liniștit“ -S  țefan Hrușcă · Sursa: 
 
 **Ukulele:** G 0232 · C 0003 · D 2220
 
+Notă: Măsura 4/4.
+
 ```text
 G                C
 Afară-i frig și e-norat
@@ -7397,7 +7399,7 @@ D                G
 Ș-apoi te împăiază
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----0---------|
@@ -7911,6 +7913,8 @@ muzica/versuri: tradițional “O ce veste minunată” · Sursa: Colinde Karban
 
 **Ukulele:** G 0232 · D 2220 · C 0003
 
+Notă: Măsura 4/4.
+
 ```text
 G     G   G  D     D
 O celulă minunată
@@ -7946,7 +7950,7 @@ D           G
 Cu bulan pe spate
 ```
 
-Notă: Măsura 4/4. Acompaniament:
+Notă: Acompaniament:
 
 ```tab
 E|------------------------------3-------------|
@@ -8025,6 +8029,8 @@ Notă: Variantă cu alte acorduri, pentru cine știe cântecul în această form
 
 **Ukulele:** Dm 2210 · Am 2000 · E 4442
 
+Notă: Măsura 3/4.
+
 ```text
 [Dm]Du-mă a[Am]casă [Dm]măi tram[Am]vai
 [Dm]Du-mă [Am]iute [E]ce mai [Am]stai
@@ -8060,7 +8066,7 @@ Notă: Variantă cu alte acorduri, pentru cine știe cântecul în această form
 [Dm]Ruptă [Am]din i[E]nima [Am]mea
 ```
 
-Notă: Măsura 3/4. Ciupitură simplă:
+Notă: Ciupitură simplă:
 
 ```tab
 E||-------1----1----|-------0----0----|-------1----1----|-------0----0----||
@@ -8394,7 +8400,7 @@ Plângea și ultimu [G]calicu.
 
 **Ukulele:** D 2220 · G 0232 · D7 2223
 
-măsură 3/4
+Notă: Măsura 3/4.
 
 ```text
 [D]La Mulți [G]Ani cu [D7]sănă[G]tate
@@ -8898,6 +8904,8 @@ muzică/versuri: folclor/apocrifă atribuită lui Păstorel Teodoreanu · Sursa:
 
 **Ukulele:** C 0003 · F 2010 · G 0232
 
+Notă: Măsura 2/4.
+
 ```text
 [C]Zece membri ^de partid
 [F]Visau viață [C]nouă,
@@ -8954,8 +8962,6 @@ muzică/versuri: folclor/apocrifă atribuită lui Păstorel Teodoreanu · Sursa:
 [G]Că partidul [C]nostru drag
 [G]Știe el ce [C]face!
 ```
-
-Notă: Măsura 2/4.
 
 ---
 
@@ -10149,6 +10155,8 @@ Caii sunt un ideal.
 
 **Ukulele:** C 0003 · Csus4 0013 · G 0232 · F 2010 · C4 0013
 
+Notă: Măsura 3/4.
+
 ```text
 [C]Aseară te-am aștep[Csus4]tat
 [G]Și n-ai ve[C]nit,
@@ -10180,7 +10188,7 @@ Refren
 Refren
 ```
 
-Notă: Măsura 3/4. `Csus4`, cunoscut și ca `C4`, poate fi înlocuit cu `C`.
+Notă: `Csus4`, cunoscut și ca `C4`, poate fi înlocuit cu `C`.
 
 Ciupitură simplă:
 
@@ -11616,6 +11624,8 @@ Aripi ca zborul să-l înveți.
 
 **Ukulele:** Am 2000 · E7 1202 · Dm 2210 · E 4442 · G 0232 · C 0003
 
+Notă: Măsura 4/4.
+
 ```text
 [Am]În va[E7]gonul [Am]pentru [E7]piata
 [Am]Un vițel [Dm]cu ochi [E]triști plân[Am]gând
@@ -11641,7 +11651,7 @@ Refren:
 [Am]Aripi ca [Dm]zborul [E]să-l în[Am]veți.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 -----0------
@@ -11906,6 +11916,8 @@ Notă: Strofele se repetă o dată, în aceeași ordine.
 
 **Ukulele:** Dm7 2213 · G7 0212 · Cmaj7 0002 · Fmaj7 2413 · Dm/B 2210 · E7 1202 · E+5 1003 · Am 2000
 
+Notă: Măsura 4/4.
+
 ```text
 Intro: Solo
 [Solo]A venit a venit [Dm7]toamna
@@ -11929,7 +11941,7 @@ Intro: Solo
 [E7]Într-o drago[E+5]ste ma[Am]re
 ```
 
-Notă: Măsura 4/4; acordaj standard. Solo-ul din intro și din primul vers e notat (Solo):
+Notă: Acordaj standard. Solo-ul din intro și din primul vers e notat (Solo):
 
 ```tab
 E||---------0-3----||
@@ -14502,6 +14514,8 @@ Ninge ca la moartea ultimului an.
 
 **Ukulele:** Am 2000 · C 0003 · Dm 2210 · E 4442 · G 0232 · F 2010 · Em 0432
 
+Notă: Măsura 4/4.
+
 ```text
 [Am]Ninge fără [C]milă, [Dm]cu vinovă[Am]ție
 [Dm]Ca o incul[E]pare, [Dm]ca un martor [Am]mut
@@ -14619,7 +14633,7 @@ P  P  P  P  P  P  D    D
 Niște  oameni  de   zăpadă.
 ```
 
-Notă: Acordaj standard, măsura 4/4. Legendă: D = doime, P = pătrime, O = optime; punctul după o valoare o mărește cu jumătate ("D." = 1/2 + 1/4 = 3/4); 0h1 = legato ascendent (hammer-on), 1p0 = legato descendent (pull-off).
+Notă: Acordaj standard. Legendă: D = doime, P = pătrime, O = optime; punctul după o valoare o mărește cu jumătate ("D." = 1/2 + 1/4 = 3/4); 0h1 = legato ascendent (hammer-on), 1p0 = legato descendent (pull-off).
 
 Transcrisă în `Am`; în `Em` sau `Dm` transcrierea s-ar complica. Multe măsuri se repetă. Se poate cânta și pe două chitare: una cu tabulatura de mai sus, cealaltă cu armonia.
 
@@ -15941,6 +15955,8 @@ Sclipind la ultimul vagon.
 
 **Ukulele:** C 0003 · Dm 2210 · G 0232 · E 4442 · F 2010 · Em 0432
 
+Notă: Măsura 3/4.
+
 ```text
 [C]Și vine vremea câteo[Dm]dată
 [G]Când din oglinda unei [C]ploi
@@ -15969,7 +15985,7 @@ Refren:
 Refren
 ```
 
-Notă: Măsura 3/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E||-----0--------------||
@@ -17254,6 +17270,8 @@ Refren
 
 **Ukulele:** Em 0432 · C 0003 · D 2220 · G 0232 · B7 2322 · Am 2000
 
+Notă: Măsura 2/4.
+
 Intro:
 
 ```tab
@@ -17395,7 +17413,7 @@ Să [B7]redevii fi[Em]ință.
 [B7]Și umbra aceea ești [Em]TU
 ```
 
-Notă: Acordaj standard, măsura 2/4. Toate notele sunt optimi, cu excepția celor indicate: P = pătrime, D = doime.
+Notă: Acordaj standard. Toate notele sunt optimi, cu excepția celor indicate: P = pătrime, D = doime.
 
 În melodie sunt două, chiar trei chitare suprapuse; transcrierea urmărește mai ales a doua chitară (Dan Bădulescu). Se poate cânta și pe două chitare: una cu tabulatura de mai sus, cealaltă cu o progresie de genul `Em` `C` `D` `G`.
 
@@ -17657,6 +17675,8 @@ Refren 2
 
 **Ukulele:** Dm 2210 · Gm 0231 · C 0003 · C7 0001 · F 2010 · A7 0100 · D 2220
 
+Notă: Măsura 4/4.
+
 ```text
 [Dm]  Te-aș fi iubit cum n-ai mai [Gm]fost
 [C]  Ca un soldat în [(C7)]plin răz[F]boi
@@ -17697,7 +17717,7 @@ Refren
 [A7]  Cu-adevă[Dm]rat [D]
 ```
 
-Notă: Măsura 4/4. La strofe, trecerea de la `C` la `C7` se face în aceeași măsură, cu `C7` doar la ultima bătaie.
+Notă: La strofe, trecerea de la `C` la `C7` se face în aceeași măsură, cu `C7` doar la ultima bătaie.
 
 #### Vara sufletului meu
 
@@ -18221,6 +18241,8 @@ Fill
 
 **Ukulele:** D 2220 · Bm 4222 · G 0232 · A 2100
 
+Notă: Măsura 3/4.
+
 ```text
 [D]A rugi[Bm]nit frunza din [G]vii
 Și rându[A]nelele-au ple[D]cat
@@ -18244,7 +18266,7 @@ Va trece [A]vara pe câm[D]pii,
 Și hora-n [A]sat ne-o-nvese[D]li.
 ```
 
-Notă: Măsura 3/4. Se recomandă acordurile barate, în loc de cele clasice: `D` xx0232, `Bm` 224432, `G` 355433, `A` 577655.
+Notă: Se recomandă acordurile barate, în loc de cele clasice: `D` xx0232, `Bm` 224432, `G` 355433, `A` 577655.
 
 #### Am doar 18 ani
 
@@ -18795,6 +18817,8 @@ Refren:
 
 **Ukulele:** C 0003 · G7 0212 · F 2010 · D 2220 · A7 0100
 
+Notă: Măsura 3/4.
+
 ```text
 [C]Ciobă^naș cu [G7]trei su^te de [C]oi,  ^  ^  ^
 Când [C]vii și ^treci cu [F]turma [G7]pe la [C]noi,  ^  ^  ^
@@ -18812,7 +18836,7 @@ Când [C]soarele ră^sare [G7]către ^munți în [C]sus,  ^  ^  ^
 [C]N-am ce-ți ^face [G7]c-așa-i ^soarta [C]mea.  ^  ^  ^/ x2
 ```
 
-Notă: Măsura 3/4. Se poate folosi și progresia `D` `A7` `C` în locul celei `D` `G7` `F`.
+Notă: Se poate folosi și progresia `D` `A7` `C` în locul celei `D` `G7` `F`.
 
 #### Cu galeata în mână
 
@@ -19022,6 +19046,8 @@ Refren
 
 **Ukulele:** Em 0432 · C 0003 · D7 2223 · G 0232 · Am 2000 · B7 2322 · D 2220 · C#m 1104
 
+Notă: Măsura 4/4.
+
 ```text
 /[Em]Dragă O[C]tee, [D7]dulce mi[G]reasmă
 [Am]La gura fe[Em]meie, la [B7]mijloc mi[Em]reasă/ x2
@@ -19063,7 +19089,7 @@ S  S S  S  S S  S S S  S S S  S S S  S S S P
 [Am]Parcă răs[Em]punde,[B7]parcă în[Em]treabă/ x2
 ```
 
-Notă: Măsura 4/4. Transpus în `Em` (în original, probabil `C#m`). Legenda tabulaturii: O = optime, P = pătrime, S = șaisprezecime.
+Notă: Transpus în `Em` (în original, probabil `C#m`). Legenda tabulaturii: O = optime, P = pătrime, S = șaisprezecime.
 
 #### Ești așa frumoasă
 
@@ -19417,6 +19443,8 @@ Notă: Pentru tonalitatea originală, capo în poziția a 2-a.
 
 **Ukulele:** Em 0432 · B7 2322 · G 0232 · D 2220 · E 4442 · A 2100 · E7 1202
 
+Notă: Măsura 4/4.
+
 Notă: Introducerea este opțională, iar tabulatura este aproximativă. Gtr I.
 
 Intro:
@@ -19487,7 +19515,7 @@ O ro[A]manță cu par[E]fum
 Să pot [E7]sta în părul [A]tău
 ```
 
-Notă: Măsura 4/4; acordaj standard.
+Notă: Acordaj standard.
 
 #### Lângă mine
 
@@ -21397,6 +21425,8 @@ Sursa: Cărticica Karban, p. 255
 
 **Ukulele:** D 2220 · G 0232 · A 2100
 
+Notă: Măsura 2/4.
+
 ```text
 /[D]Alunelu, ^alunelu, [G]hai la [D]joc!
 [D]Să ne fie, ^să ne fie [A]cu no[D]roc!/ x2
@@ -21412,8 +21442,6 @@ Refren:
 
 Refren
 ```
-
-Notă: Măsura 2/4.
 
 #### Cucul
 
@@ -21467,6 +21495,8 @@ muzica/versuri: după I. D. Chirescu · Sursa: Cărticica Karban, p. 258
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
+Notă: Măsura 3/4.
+
 ```text
 /[C]Cucule pa[G]săre grasă, [C]cuc, (^cu-cu)/ x2
 /[F]Ce tot cânți la [C]noi pe leasă,
@@ -21481,8 +21511,6 @@ muzica/versuri: după I. D. Chirescu · Sursa: Cărticica Karban, p. 258
 [F]Cuculeană [G]lugojeană, [C]cuc. (^cu-cu)/ x2
 ```
 
-Notă: Măsura 3/4.
-
 #### Iepuraș coconaș
 
 muzica/versuri: după Al. Voevidca · Sursa: Cărticica Karban, p. 259
@@ -21490,6 +21518,8 @@ muzica/versuri: după Al. Voevidca · Sursa: Cărticica Karban, p. 259
 **Chitară:** C x32010 · G 320003 · F 133211
 
 **Ukulele:** C 0003 · G 0232 · F 2010
+
+Notă: Măsura 2/4.
 
 ```text
 [C]Iepu[G]raș, [C]coco[G]naș
@@ -21503,8 +21533,6 @@ muzica/versuri: după Al. Voevidca · Sursa: Cărticica Karban, p. 259
 [F]În cel [C]codru-[G]ntune[C]cat.
 ```
 
-Notă: Măsura 2/4.
-
 #### În pădurea cu alune
 
 muzica/versuri: I. Nicorescu · Sursa: Cărticica Karban, p. 256
@@ -21512,6 +21540,8 @@ muzica/versuri: I. Nicorescu · Sursa: Cărticica Karban, p. 256
 **Chitară:** D xx0232 · A7 x02020 · G 320003
 
 **Ukulele:** D 2220 · A7 0100 · G 0232
+
+Notă: Măsura 2/4.
 
 ```text
 [D]În pă^durea ^cu a^lune,
@@ -21546,8 +21576,6 @@ muzica/versuri: I. Nicorescu · Sursa: Cărticica Karban, p. 256
 /[G]Tra-la-^la, [D]tra-la-^la,
 [A7]Stau vreo ^cinci pri^eteni [D]mici./ x2
 ```
-
-Notă: Măsura 2/4.
 
 #### Numărătoare
 
@@ -21622,6 +21650,8 @@ muzica/versuri: Gr. Teodosiu · Sursa: Cărticica Karban, p. 259
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
+Notă: Măsura 2/4.
+
 ```text
 [C]Podul de ^piatră [G]s-a dărâ[C]mat.
 [C]A venit ^apa [G]și l-a lu[C]at
@@ -21634,8 +21664,6 @@ muzica/versuri: Gr. Teodosiu · Sursa: Cărticica Karban, p. 259
 [F]Din fier cu [C]nituri [G]sau din gra[C]nit?
 ```
 
-Notă: Măsura 2/4.
-
 #### Țăranul e pe câmp
 
 Sursa: Cărticica Karban, p. 260
@@ -21643,6 +21671,8 @@ Sursa: Cărticica Karban, p. 260
 **Chitară:** F 133211 · C7 x32310
 
 **Ukulele:** F 2010 · C7 0001
+
+Notă: Măsura 4/4.
 
 ```text
 /Ță[F]ranul e pe ^câmp,/ x2
@@ -21678,8 +21708,6 @@ Sursa: Cărticica Karban, p. 260
 /Și [F]cheia-i la ță^ran/ x2
 [F]Hei, hai le^lița mea, și [C7]cheia-i la ță[F]ran.
 ```
-
-Notă: Măsura 4/4.
 
 #### Un elefant...
 
@@ -22481,6 +22509,8 @@ Sursa: Cărticica Karban, p. 215
 
 **Ukulele:** C 0003 · F 2010 · G 0232 · E7 1202 · Am 2000
 
+Notă: Măsura 3/4.
+
 ```text
 [C]Gaudeamus [F]igitur, [G]juvenes dum [C]sumus;
 [C]Gaudeamus [F]igitur, [G]juvenes dum [C]sumus;
@@ -22544,7 +22574,7 @@ Dissitas in [C]regi[G]ones
 Sparsos, [F]con[C]gre[G]ga[C]vit;
 ```
 
-Notă: Măsura 3/4. Partea dificilă e la sfârșitul strofelor, unde progresiile `C` `E7` `Am`, respectiv `C` `G` `C`, se cântă cu câte o bătaie pe tact.
+Notă: Partea dificilă e la sfârșitul strofelor, unde progresiile `C` `E7` `Am`, respectiv `C` `G` `C`, se cântă cu câte o bătaie pe tact.
 
 Cel mai vechi cântec studențesc cunoscut, probabil compus pe la 1250; versurile actuale datează din 1781, când au fost publicate într-o carte de cântece studențești.
 
@@ -26022,6 +26052,8 @@ You drive me crazy.
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · D7 2223
 
+Notă: Măsura 4/4.
+
 ```text
 [G]  Afară ^ninge [C]liniș[G]tit
 [G]  Și-n casă [C]arde [D]focul,  ^
@@ -26044,7 +26076,7 @@ You drive me crazy.
 [G]  Cu flori de [D7]măr în [G]mână  ^  / x2
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|-------------------0-----------------------|
@@ -26064,6 +26096,8 @@ Exemplificată pentru `C`. Versurile sunt prelucrări ale poeziei „Colindător
 **Chitară:** Fm 133111 · Bbm x13321 · C# x43121 · C7 x32310
 
 **Ukulele:** Fm 1013 · Bbm 3111 · C# 1114 · C7 0001
+
+Notă: Măsura 4/4.
 
 ```text
 
@@ -26113,7 +26147,7 @@ Exemplificată pentru `C`. Versurile sunt prelucrări ale poeziei „Colindător
 [Fm]  Răsună [C7]până-n [Fm]zori  ^  / x3
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------1---------------------------|
@@ -26133,6 +26167,8 @@ E|--------1-----------------------------------------------|
 **Chitară:** E 022100 · A x02220 · B x24442
 
 **Ukulele:** E 4442 · A 2100 · B 4322
+
+Notă: Măsura 3/4.
 
 ```text
 E           A
@@ -26177,7 +26213,7 @@ B          E        E
 De colindă bucuroși
 ```
 
-Notă: Măsura 3/4. Ritm:
+Notă: Ritm:
 
 ```tab
 E|--------0-----0-----0-----0---|
@@ -26299,6 +26335,8 @@ Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
 
 **Ukulele:** D 2220 · G 0232 · A 2100
 
+Notă: Măsura 4/4.
+
 ```text
 [D]  Când fost-a ^prunc micuț I[G]sus
 [G]  În grădi[D]ni^ță el și-a [A]pus  ^
@@ -26316,7 +26354,7 @@ Blândul Păs[C]tor, Blândul Păs[F]tor./ x2
 [D]  Cu spine [A]l-au  ^  încoro[D]nat.  ^  / x2
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------------2---------------------|
@@ -26336,6 +26374,8 @@ E|--------------------------------------------------------|
 **Chitară:** Am x02210 · E7 020100 · F 133211 · C x32010 · Dm xx0231 · G 320003
 
 **Ukulele:** Am 2000 · E7 1202 · F 2010 · C 0003 · Dm 2210 · G 0232
+
+Notă: Măsura 4/4.
 
 Transcriere: Drăgușin Daniel.
 
@@ -26379,7 +26419,7 @@ Transcriere: Drăgușin Daniel.
 [F]Sculați [E7]până-n [Am]zori.  ^
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------0------------|
@@ -26479,6 +26519,8 @@ Refren:
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
+Notă: Măsura 4/4.
+
 Intro: `Dm` `G` `Dm` `G` `Dm` `C` `G`
 
 ```text
@@ -26537,7 +26579,7 @@ G                 C
 Pân’ ne-om duce departe.
 ```
 
-Notă: Măsura 4/4. Lovitură arpegiată:
+Notă: Lovitură arpegiată:
 
 ```tab
 E|-------0--------------0----0----0----0-------------------0----0----0----3--|
@@ -26558,6 +26600,8 @@ Schimbarea se face tot pe a 4-a bătaie.
 **Chitară:** F 133211 · Bb x13331 · C x32010
 
 **Ukulele:** F 2010 · Bb 3211 · C 0003
+
+Notă: Măsura 4/4.
 
 ```text
 [F]  Cobo^rât-o cobo^râ^ât
@@ -26613,7 +26657,7 @@ Refren:
 [C]  Maica ^Sfântă-n tine [F]șede  ^
 ```
 
-Notă: Măsura 4/4. Ciupitură cu bass alternativ:
+Notă: Ciupitură cu bass alternativ:
 
 ```tab
 E|-------------------1-----------------------------1--------------------|
@@ -26633,7 +26677,9 @@ Sursa: Colinde Karban, p. 8
 
 **Ukulele:** C 0003 · F 2010 · G 0232
 
-Notă:  măsura 4/4. La refren câte 2 acorduri pe măsură
+Notă: Măsura 4/4.
+
+Notă: La refren câte 2 acorduri pe măsură
 
 ```text
 Refren:
@@ -26681,6 +26727,8 @@ E|-------------------------------------------|
 **Chitară:** F 133211 · G 320003 · C x32010
 
 **Ukulele:** F 2010 · G 0232 · C 0003
+
+Notă: Măsura 4/4.
 
 ```text
 Sculati, sculati gazde mari
@@ -26731,7 +26779,7 @@ C         C
 Corindăm, corindăm.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------0------------|
@@ -26811,6 +26859,8 @@ O [G]stea călătoru[C]lui./ x2
 
 **Ukulele:** Gm 0231 · D 2220 · Dm 2210 · A 2100
 
+Notă: Măsura 3/4.
+
 ```text
 Gm                         Gm
 Mândru-și cântă un cerb în codru
@@ -26850,7 +26900,7 @@ D              Gm
 Din vârfuțul munților.
 ```
 
-Notă: Măsura 3/4. Ciupitură cu bass alternativ:
+Notă: Ciupitură cu bass alternativ:
 
 ```tab
 E|-----------------3-------------------------3------------|
@@ -26902,6 +26952,8 @@ E|--------3-----------------------------------------------|
 
 **Ukulele:** D 2220 · A 2100 · G 0232 · Em 0432
 
+Notă: Măsura 4/4.
+
 Intro: `D`
 
 ```text
@@ -26931,7 +26983,7 @@ De[D]grabă [A]s-aler[D]găm  ^
 Ve[D]niți la [A]Vifla[D]im. ^  / x2
 ```
 
-Notă: Măsura 4/4. Model:
+Notă: Model:
 
 ```tab
 E|----------------------------0---------------------------|
@@ -26952,6 +27004,8 @@ Exemplificat pentru `A`.
 **Chitară:** G 320003 · D xx0232 · Am x02210
 
 **Ukulele:** G 0232 · D 2220 · Am 2000
+
+Notă: Măsura 4/4.
 
 Intro: `G`
 
@@ -26991,7 +27045,7 @@ Outro:
 [G]  Mare-i [D]sara ^de Cră[G]ciun.  ^
 ```
 
-Notă: În original, cu un semiton mai jos. Măsura 4/4. Ciupitură:
+Notă: În original, cu un semiton mai jos. Ciupitură:
 
 ```tab
 E|------------------------------3------------|
@@ -27009,6 +27063,8 @@ E|--------3----------------------------------|
 **Chitară:** G 320003
 
 **Ukulele:** G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 G        G G   G
@@ -27073,7 +27129,7 @@ G          G       G          G
 Corinde le corind, corinde le corind.
 ```
 
-Notă: Măsura 4/4. Se cântă numai din `G`, în poziția 1 sau 3, cu o bătaie ca a tobelor:
+Notă: Se cântă numai din `G`, în poziția 1 sau 3, cu o bătaie ca a tobelor:
 
 ```tab
 E|-----------------------------------------------|
@@ -27091,6 +27147,8 @@ E|--------3-----3-----3---------3-----3-----3----|
 **Chitară:** C x32010 · F 133211 · G 320003
 
 **Ukulele:** C 0003 · F 2010 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 [C]Deschide u[F]șa creștine, [C]deschide u[G]șa creștine
@@ -27142,7 +27200,7 @@ E|--------3-----3-----3---------3-----3-----3----|
 [G]La mulți ani, mul[C]ți-ani cu bine.
 ```
 
-Notă: Transcriere: Drăgușin Daniel, cu strofe adăugate din alte variante. Măsura 4/4. Model:
+Notă: Transcriere: Drăgușin Daniel, cu strofe adăugate din alte variante. Model:
 
 ```tab
 E|--------0-----0-----0-----0---|
@@ -27247,6 +27305,8 @@ Refren:
 
 **Ukulele:** C 0003 · Am 2000 · Dm 2210 · G 0232 · D 2220
 
+Notă: Măsura 4/4.
+
 Intro: `C` `Am` `Am` `C` `G`
 
 ```text
@@ -27306,7 +27366,7 @@ G
 Mereu s-o vadă.
 ```
 
-Notă: Măsura 4/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|--------0---------0-----0-----0-----0-----0-----0--|
@@ -27355,6 +27415,8 @@ Cu [C]har și [Dm]bucu[Am]rie  ^
 **Chitară:** Fm 133111 · Bbm x13321
 
 **Ukulele:** Fm 1013 · Bbm 3111
+
+Notă: Măsura 4/4.
 
 ```text
 Fm          Fm
@@ -27453,7 +27515,7 @@ Fm          Fm
 De-un bouar bătrân...
 ```
 
-Notă: În original, cu un semiton mai sus. Măsura 4/4. Ritm:
+Notă: În original, cu un semiton mai sus. Ritm:
 
 ```tab
 E|--------1---------1---------1--|
@@ -27471,6 +27533,8 @@ E|--------1---------1---------1--|
 **Chitară:** G 320003 · D xx0232 · D7 xx0212 · C x32010
 
 **Ukulele:** G 0232 · D 2220 · D7 2223 · C 0003
+
+Notă: Măsura 4/4.
 
 ```text
 Intro:
@@ -27514,7 +27578,7 @@ să trăiască cine-as[G]cultă  ^
 cine-ascultă să tră[G]ia.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------3-------------|
@@ -27534,6 +27598,8 @@ E|--------3-----------------------------------|
 **Chitară:** Am x02210 · E7 020100 · Dm xx0231 · Em 022000
 
 **Ukulele:** Am 2000 · E7 1202 · Dm 2210 · Em 0432
+
+Notă: Măsura 2/4.
 
 ```text
 [Am]Scoală ^gazdă [E7]din pă[Am]tuț,
@@ -27569,7 +27635,7 @@ E|--------3-----------------------------------|
 [Dm]flo^rile, [E7]flor^ile [Am]dal^be.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|---------------0-------------------------0--------------|
@@ -27589,6 +27655,8 @@ E|--------0-------------------------0---------------------|
 **Chitară:** G 320003 · C x32010
 
 **Ukulele:** G 0232 · C 0003
+
+Notă: Măsura 4/4.
 
 Notă: Refrenul se repetă după fiecare vers.
 
@@ -27641,7 +27709,7 @@ G                    C
 Când o fost vreme de moarte
 ```
 
-Notă: Fiecare vers se repetă, urmat de „Iarăși flori dalbe de măr”, cu aceleași acorduri ca la primul vers. Măsura 4/4. Ritm:
+Notă: Fiecare vers se repetă, urmat de „Iarăși flori dalbe de măr”, cu aceleași acorduri ca la primul vers. Ritm:
 
 ```tab
 E|--------3---------3---------3--|
@@ -27725,6 +27793,8 @@ Foaie [G]verde-a ^iede[Am]ra  ^
 
 **Ukulele:** F 2010 · C 0003 · B 4322
 
+Notă: Măsura 4/4.
+
 Intro: `F`
 
 ```text
@@ -27766,7 +27836,7 @@ F            C    F
 Ea să-mi fie nevestică.
 ```
 
-Notă: Măsura 4/4. Bătaie la intro:
+Notă: Bătaie la intro:
 
 ```tab
 E|--------1-----1------------1-----1------------1----|
@@ -27835,7 +27905,7 @@ E|--------1-----1-----1---------3------------1------------------1-----1-----1---
 
 **Ukulele:** C 0003 · G 0232 · Dm 2210 · F 2010
 
-Măsura: 3/4
+Notă: Măsura 3/4.
 
 ```text
 [C]La căsuța ^unde-i [G]neaua până-n ^tin[C]dă,  ^
@@ -27908,6 +27978,8 @@ Refren
 
 **Ukulele:** G 0232 · Am 2000 · D 2220
 
+Notă: Măsura 4/4.
+
 ```text
 G       G      G
 La tătă casa-i lumină
@@ -27947,7 +28019,7 @@ D      D      G          G
 Cât trăiți s-aveți noroc
 ```
 
-Notă: Măsura 4/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|--------3---------3---------3-------------------------3---------3---------0---|
@@ -28094,6 +28166,8 @@ Să trăia cine-o ascultă.
 
 **Ukulele:** Em 0432 · Am 2000 · B 4322
 
+Notă: Măsura 3/4.
+
 Intro: `Em` `Em`
 
 ```text
@@ -28163,7 +28237,7 @@ Cu spic greu de grâu
 Cu spic greu de grâu
 ```
 
-Notă: Măsura 3/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------------0--------|
@@ -28213,6 +28287,8 @@ E|--------0----------------------------------|
 **Chitară:** G 320003 · C x32010 · D xx0232 · F 133211
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · F 2010
+
+Notă: Măsura 4/4.
 
 La mijlocul fiecărel strofe:
 
@@ -28275,7 +28351,7 @@ Strofe:
 [G]Mai bogați [C]să vă gă[D]sim.  ^  / x2
 ```
 
-Notă: În original, probabil din `F`. Măsura 4/4. Ciupitură:
+Notă: În original, probabil din `F`. Ciupitură:
 
 ```tab
 E|--------3---------3--------------------0---|
@@ -28294,6 +28370,8 @@ muzica/versuri: Franz X. Gruber/Joseph Mohr/traduse · Sursa: Colinde Karban, p.
 **Chitară:** G 320003 · D xx0232 · C x32010 · Em 022000
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Em 0432
+
+Notă: Măsura 3/4.
 
 ```text
 G         G    G        G
@@ -28334,7 +28412,7 @@ G      D    G G
 Domnul e pe pământ.
 ```
 
-Notă: Altă variantă a cântecului „Stille Nacht”. Măsura 3/4. Bătaie sau ciupitură:
+Notă: Altă variantă a cântecului „Stille Nacht”. Bătaie sau ciupitură:
 
 ```tab
 E|---------------3-----3------------3-----3--|
@@ -28439,6 +28517,8 @@ E|--------3------------------3---------------|
 
 **Ukulele:** F 2010 · C7 0001 · Gm 0231 · C 0003 · A# 3211
 
+Notă: Măsura 3/4.
+
 ```text
 /O, [F]brad frumos, [C7]o [F]brad frumos
 [Gm]  Cu ceti[C7]na tot [C]ver[F]de!/ x2
@@ -28464,8 +28544,6 @@ O, [F]brad frumos [C7]al [F]lui Hristos
 O, [F]brad frumos [C7]al [F]lui Hristos
 [Gm]  Cu frunza-ți [C7]neschim[C]ba[F]tă!
 ```
-
-Notă: Măsura 3/4.
 
 #### O, ce veste minunată! (I)
 
@@ -28510,6 +28588,8 @@ Turmă [C]ca [F]el nimeni [C]n-a[G]re  ^
 **Chitară:** C x32010 · F 133211 · G 320003
 
 **Ukulele:** C 0003 · F 2010 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 C               F G
@@ -28565,7 +28645,7 @@ G           F C
 Cu credință tare.
 ```
 
-Notă: Variantă simplă, pentru începători. Măsura 4/4. Acompaniament:
+Notă: Variantă simplă, pentru începători. Acompaniament:
 
 ```tab
 E|-------------------------------0------------------|
@@ -28616,6 +28696,8 @@ Notă: `F` + `G` și `G` + `C` din părțile care e repetă se cântă pe o sing
 **Chitară:** Am x02210 · G 320003 · E7 020100 · C x32010
 
 **Ukulele:** Am 2000 · G 0232 · E7 1202 · C 0003
+
+Notă: Măsura 2/4.
 
 ```text
 [Am]Larg des^chideți [G]poarta
@@ -28769,6 +28851,8 @@ Exemplificat pentru primul vers (`F`).
 
 **Ukulele:** D 2220 · Bm 4222 · G 0232 · A 2100
 
+Notă: Măsura 4/4.
+
 Urarea se recită pe cadența: `D` `D` `Bm` `G` `D` `A` `A`.
 ```text
 Casa în care am intrat
@@ -28818,8 +28902,6 @@ Că ne-ați dat adăpostire.
 [A]La mulți ani cu [D]sănăta^te!  ^
 ```
 
-Notă: Măsura 4/4.
-
 Ciupitură:
 
 ```tab
@@ -28840,7 +28922,9 @@ E|--------------------------------------------|
 
 **Ukulele:** E 4442 · A 2100 · B 4322
 
-Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi pe fiecare acord.
+Notă: Măsura 4/4.
+
+Notă: La refren "s-a născut" e o singură măsură, cu 2 bătăi pe fiecare acord.
 
 ```text
 [E]  Pe stra^da din Vifla^i^im
@@ -28919,6 +29003,8 @@ E|--------0-------------------------0---------------------|
 
 **Ukulele:** F 2010 · Bb 3211 · C 0003
 
+Notă: Măsura 4/4.
+
 ```text
 [F]Pom înrămu^ratu
 [Bb]pom înrămu^ratu,
@@ -28953,7 +29039,7 @@ E|--------0-------------------------0---------------------|
 /[C]În cel vârf de [F]munte/ x2
 ```
 
-Notă: Măsura 4/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|--------1-----1-----1---------1-----1-----1----------------1-----1-----1---------1-----1-----1---|
@@ -28973,6 +29059,8 @@ E|--------1-----1-----1---------1-----1-----1----------------1-----1-----1------
 **Chitară:** C x32010 · G 320003 · F 133211
 
 **Ukulele:** C 0003 · G 0232 · F 2010
+
+Notă: Măsura 4/4.
 
 Intro: `C`
 
@@ -29009,7 +29097,7 @@ Refren:
 [C]Cine as[F]cultă [C]să tră[F]ia
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------0------------|
@@ -29027,6 +29115,8 @@ E|-------------------------------------------|
 **Chitară:** A x02220 · Dm xx0231
 
 **Ukulele:** A 2100 · Dm 2210
+
+Notă: Măsura 4/4.
 
 Intro: `A` `Dm` `A` `Dm`
 
@@ -29064,7 +29154,7 @@ Intro: `A` `Dm` `A` `Dm`
 [Dm]Asta-i [A]seara seri[Dm]lor  ^
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------1------------------1--------|
@@ -29169,6 +29259,8 @@ Outro:
 
 **Ukulele:** Em 0432 · D 2220 · Bm 4222
 
+Notă: Măsura 4/4.
+
 ```text
 [Em]Sus bo^ieri nu [D]mai dor[Em]miți
 [D]Florile ^dalbe de [Em]măr.  ^
@@ -29205,7 +29297,7 @@ Outro:
 fade out
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------0-------------------------0--|
@@ -29259,6 +29351,8 @@ Refren:
 
 **Ukulele:** F 2010 · Bb 3211 · C 0003
 
+Notă: Măsura 4/4.
+
 Intro: `F` `Bb` `F` `C` `F`
 
 ```text
@@ -29293,7 +29387,7 @@ Intro: `F` `Bb` `F` `C` `F`
 [F]  Să te [C]joci în  ^  Rai cu [F]ele.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------1---------------------------|
@@ -29313,6 +29407,8 @@ E|--------1-----------------------------------------------|
 **Chitară:** Fm 133111 · C x32010 · Bbm x13321
 
 **Ukulele:** Fm 1013 · C 0003 · Bbm 3111
+
+Notă: Măsura 3/4.
 
 Intro: `Fm` `Fm` `C` `C`
 
@@ -29358,7 +29454,7 @@ Intro: `Fm` `Fm` `C` `C`
 [Bbm]La naș[Fm]terea [C]lui Hris[Fm]tos.
 ```
 
-Notă: Măsura 3/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------------1--------|
@@ -29418,6 +29514,8 @@ Cu da[Dm]ruri s-au ^închi[C]nat
 
 **Ukulele:** C 0003 · G 0232
 
+Notă: Măsura 4/4.
+
 ```text
 [C]  Trei păs^tori se ^întâlniră,
 [G]Trei păstori ^se întâl[C]niră,
@@ -29445,7 +29543,7 @@ Să ne [G]fie ^de folo[C]os./ x2
 De naș[G]terea ^lui Cristo[C]os./ x2
 ```
 
-Notă: Măsura 4/4. Ciupitură cu bass alternativ:
+Notă: Ciupitură cu bass alternativ:
 
 ```tab
 E|-----------------0----------------0------|
@@ -29466,6 +29564,8 @@ Exemplificat pentru `C`.
 **Chitară:** Dm xx0231 · A x02220
 
 **Ukulele:** Dm 2210 · A 2100
+
+Notă: Măsura 4/4.
 
 Intro: `A` `Gm` `Dm` `Gm` `Dm`
 
@@ -29520,7 +29620,7 @@ A          Dm
 După cât a fost muncit.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|--------1--------------------1--------------|
@@ -29615,6 +29715,8 @@ Vele[G]rim și ^Veler, ^Doam[Am]ne
 
 **Ukulele:** Dm 2210 · D 2220 · A 2100 · F 2010 · C 0003 · Gm 0231
 
+Notă: Măsura 4/4.
+
 Intro: `F` `Gm` `Dm` `Gm` `Dm` `Gm` `A` `Dm`
 
 ```text
@@ -29680,7 +29782,7 @@ Dm   Gm   A      Dm
 Mila Domnului să fie.
 ```
 
-Notă: Între strofe se cântă `Dm` `Gm` `A` `Dm`. Măsura 4/4. Ciupitură:
+Notă: Între strofe se cântă `Dm` `Gm` `A` `Dm`. Ciupitură:
 
 ```tab
 E|----------------------------------1-------------|
@@ -29699,6 +29801,8 @@ E|------------------------------------------------|
 **Chitară:** D xx0232 · G 320003 · Bm x24432 · A x02220 · F#m 244222
 
 **Ukulele:** D 2220 · G 0232 · Bm 4222 · A 2100 · F#m 2120
+
+Notă: Măsura 4/4.
 
 Intro: `D`
 
@@ -29755,7 +29859,7 @@ F#m         Bm  A     D
 Da asta-i sara  de Crăciun.
 ```
 
-Notă: În original, cu un semiton mai sus. Măsura 4/4. Ciupituri posibile:
+Notă: În original, cu un semiton mai sus. Ciupituri posibile:
 
 ```tab
 E|------------------------------2------------|
@@ -29773,6 +29877,8 @@ E|-------------------------------------------|
 **Chitară:** G 320003 · C x32010 · D xx0232
 
 **Ukulele:** G 0232 · C 0003 · D 2220
+
+Notă: Măsura 3/4.
 
 ```text
 /[G]Scoală, scoală [C]gazdă bună/ x2
@@ -29796,7 +29902,7 @@ Refren:
 /[G]Să fii gazdă [C]sănătoasă/ x2
 ```
 
-Notă: Măsura 3/4. Bătaie (apropiată de ritmul melodiei):
+Notă: Bătaie (apropiată de ritmul melodiei):
 
 ```tab
 E|--------3-----3-----3-----3--|
@@ -29817,6 +29923,8 @@ Exemplificată pentru `G`. Semnele “ ” = lovire de sus în jos; celelalte b�
 **Chitară:** C x32010 · G 320003 · F 133211
 
 **Ukulele:** C 0003 · G 0232 · F 2010
+
+Notă: Măsura 4/4.
 
 ```text
 [C]Sculați, [G]sculați, [C]boieri [F]mari,
@@ -29843,7 +29951,7 @@ Refren:
 [C]Întru [G]mulți ani [C]feri[F]ciți
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------0------------|
@@ -29864,6 +29972,8 @@ muzica/versuri: Ernst Anschütz/Wilhelm Hey · Sursa: Colinde Karban, p. 83
 **Chitară:** C x32010 · G 320003 · F 133211
 
 **Ukulele:** C 0003 · G 0232 · F 2010
+
+Notă: Măsura 4/4.
 
 ```text
 C             G
@@ -29900,7 +30010,7 @@ C       G        C
 Der sie nicht vergisst.
 ```
 
-Notă: Măsura 4/4. Arpegiu simplu.
+Notă: Arpegiu simplu.
 
 #### Away in a manger
 
@@ -29909,6 +30019,8 @@ muzica/versuri: tradițional englez · Sursa: Colinde Karban, p. 52
 **Chitară:** F 133211 · Am x02210 · Bb x13331 · Gm 355333 · C x32010 · G 320003 · D xx0232 · C7 x32310
 
 **Ukulele:** F 2010 · Am 2000 · Bb 3211 · Gm 0231 · C 0003 · G 0232 · D 2220 · C7 0001
+
+Notă: Măsura 3/4.
 
 ```text
  F        F          Am       Bb Gm
@@ -29937,7 +30049,7 @@ Bless all the dear children in Thy tender care,
 and fit us for heaven, to live with Thee there.
 ```
 
-Notă: Melodia: William J. Kirkpatrick; textul anonim, probabil din jurul lui 1885. Măsura 3/4. Bătaie sau ciupitură asemănătoare:
+Notă: Melodia: William J. Kirkpatrick; textul anonim, probabil din jurul lui 1885. Bătaie sau ciupitură asemănătoare:
 
 ```tab
 E|--------1---------1---------1--|
@@ -29958,6 +30070,8 @@ muzica/versuri: tradițional · Sursa: Colinde Karban, p. 76
 **Chitară:** Em 022000 · D xx0232 · G 320003 · Bm x24432 · Am x02210
 
 **Ukulele:** Em 0432 · D 2220 · G 0232 · Bm 4222 · Am 2000
+
+Notă: Măsura 4/4.
 
 ```text
 Em       Em       D     G
@@ -29994,8 +30108,6 @@ Mille anges divins, mille séraphins
 Volent alentour de ce Dieu d’amour.
 ```
 
-Notă: Măsura 4/4.
-
 #### Go Tell It On The Mountain
 
 Sursa: Colinde Karban, p. 56
@@ -30003,6 +30115,8 @@ Sursa: Colinde Karban, p. 56
 **Chitară:** D xx0232 · A x02220 · G 320003
 
 **Ukulele:** D 2220 · A 2100 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 Refren:
@@ -30039,7 +30153,7 @@ G                 D
 That blessed Christmas morn
 ```
 
-Notă: Refrenul se repetă după fiecare strofă. Măsura 4/4. Pop-strum:
+Notă: Refrenul se repetă după fiecare strofă. Pop-strum:
 
 ```tab
 E|--------2---------2-----2------------2-----2-----2---|
@@ -30089,6 +30203,8 @@ muzica/versuri: J.A.P. Schulz/C. von Schmidt · Sursa: Colinde Karban, p. 84
 
 **Ukulele:** C 0003 · G 0232 · F 2010 · Am 2000
 
+Notă: Măsura 4/4.
+
 ```text
     C          C         G           C
 Ihr Kinderlein kommet, o kommet doch all,
@@ -30132,7 +30248,7 @@ Nichts willst du von Schätzen und Reichtum der Welt,
 Ein Herz nur voll Demut allein dir gefällt.
 ```
 
-Notă: Măsura 4/4. Ritm:
+Notă: Ritm:
 
 ```tab
 E|--------0---------0-----0-----0---------0-----0--|
@@ -30151,6 +30267,8 @@ Sursa: Colinde Karban, p. 85
 **Chitară:** C x32010 · G 320003 · D xx0232
 
 **Ukulele:** C 0003 · G 0232 · D 2220
+
+Notă: Măsura 4/4.
 
 ```text
 C                                  G                 C
@@ -30179,7 +30297,7 @@ C                                  G                 C
 Kling, Glöckchen, klingelingeling, kling, Glöckchen, kling!
 ```
 
-Notă: Melodie populară veche; versurile sunt de pe la 1800. Măsura 4/4. Model:
+Notă: Melodie populară veche; versurile sunt de pe la 1800. Model:
 
 ```tab
 E|------------------0-----0---------------0-----0----|
@@ -30200,6 +30318,8 @@ muzica/versuri: tradițional german - Ihr Kinderlein kommet · Sursa: Colinde Ka
 **Chitară:** A x02220 · E 022100 · D xx0232 · F#m 244222
 
 **Ukulele:** A 2100 · E 4442 · D 2220 · F#m 2120
+
+Notă: Măsura 4/4.
 
 ```text
   A           A           E            A
@@ -30228,7 +30348,7 @@ And Mary and Joseph smile on Him with love
 While angels are singing sweet songs from above.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|---------------------0-------------------------0--------|
@@ -30247,6 +30367,8 @@ muzica/versuri: tradițional german- Stille Nacht, heilige Nacht · Sursa: Colin
 **Chitară:** G 320003 · D xx0232 · C x32010 · Db x43121 · Em 022000 · A x02220
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Db 1114 · Em 0432 · A 2100
+
+Notă: Măsura 3/4.
 
 ```text
 G               G
@@ -30299,7 +30421,7 @@ G         D         G
 Gloire au Verbe incarné
 ```
 
-Notă: Măsura 3/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|---------------3-----3------------3-----3--|
@@ -30352,6 +30474,8 @@ muzica/versuri: Joseph Mohr/Franz Gruber · Sursa: Colinde Karban, p. 88
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Em 0432
 
+Notă: Măsura 3/4.
+
 ```text
 G      G      G       G
 Stille Nacht, heilige Nacht,
@@ -30391,7 +30515,7 @@ G         D         G    G
 Christ in deiner Geburt.
 ```
 
-Notă: Măsura 3/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|---------------3-----3------------3-----3--|
@@ -30410,6 +30534,8 @@ Sursa: Colinde Karban, p. 69
 **Chitară:** D xx0232 · A x02220 · G 320003
 
 **Ukulele:** D 2220 · A 2100 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 D
@@ -30484,7 +30610,7 @@ A         D
 Rup a pum pum.
 ```
 
-Notă: Măsura 4/4. Ritm:
+Notă: Ritm:
 
 ```tab
 E|--------2---------2-----2-----2---------2-----2--|
@@ -30505,6 +30631,8 @@ E|-------------------------------------------------|
 **Chitară:** G 320003 · C x32010 · D xx0232
 
 **Ukulele:** G 0232 · C 0003 · D 2220
+
+Notă: Măsura 4/4.
 
 ```text
 G               C      G   G
@@ -30541,7 +30669,7 @@ Că-n albă zăpadă stai să nu te vadă.
 În albă zăpadă s-o pornit să cadă.
 ```
 
-Notă: Colindă de Ada Milea, de pe albumul „Absurdistan”. Măsura 4/4. Ciupitură:
+Notă: Colindă de Ada Milea, de pe albumul „Absurdistan”. Ciupitură:
 
 ```tab
 E|------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -30713,6 +30841,8 @@ Era pâinea de pe masă și gutuia de la geam.
 
 **Ukulele:** Am 2000 · Dm 2210 · E 4442
 
+Notă: Măsura 4/4.
+
 ```text
 Am         Dm        Dm          E         E
 Dulce galbenă lumină cum și eu bălai eram
@@ -30752,7 +30882,7 @@ Dm         Am         E         E      Am
 Era pâinea de pe masă și gutuia de la geam.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|-------------------0-----------------------|
@@ -30772,6 +30902,8 @@ Exemplificată pentru `Am`.
 **Chitară:** A x02220 · E 022100 · D xx0232
 
 **Ukulele:** A 2100 · E 4442 · D 2220
+
+Notă: Măsura 4/4.
 
 ```text
 A           A    E
@@ -30796,7 +30928,7 @@ A          A                   E
 Și cine nu linge, e, cine nu-l atinge...
 ```
 
-Notă: Măsura 4/4. Ada Milea folosește o tehnică de lovire a coardelor.
+Notă: Ada Milea folosește o tehnică de lovire a coardelor.
 
 #### Decembre (I)
 
@@ -31033,6 +31165,8 @@ Exemplificată pentru `G`, `C` și `D`.
 
 **Ukulele:** Am 2000 · Dm 2210 · E 4442 · G 0232 · C 0003 · F 2010
 
+Notă: Măsura 4/4.
+
 ```text
 Am                    Dm
 Săracă și tristă mi-i viața
@@ -31099,7 +31233,7 @@ F                 E
 Acum între cer și pământ.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------0---------------------------|
@@ -31155,6 +31289,8 @@ muzica/versuri: D.G. Kiriac/tradițional · Sursa: Colinde Karban, p. 9
 
 **Ukulele:** G 0232 · D 2220 · C 0003
 
+Notă: Măsura 2/4.
+
 ```text
 [G]Moș Cră[D]ciun cu [C]plete [G]dalbe
 [G]A [C]so[G]sit de [D]prin nă[G]meți,
@@ -31175,7 +31311,7 @@ Refren:
 [G]Da[C]c-aș [G]ști că [D]nu te [G]duci.
 ```
 
-Notă: Măsura 2/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|--------3---------3-----3--|
@@ -31245,6 +31381,8 @@ Azi pe sub zăpadă ți-aș săpa tunel
 
 **Ukulele:** Em 0432 · D 2220 · C 0003 · B7 2322 · G 0232
 
+Notă: Măsura 3/4.
+
 ```text
 [Em]Ninge iar iubito [D]în absența ta
 [C]Ca o despletire [B7]de cireși în mai
@@ -31273,7 +31411,7 @@ Refren:
 [C]Într-un vis de sănii [B7]și de clopoței.
 ```
 
-Notă: Măsura 3/4. La trecerea de la refren la strofe și invers se cântă o progresie de bass de genul:
+Notă: La trecerea de la refren la strofe și invers se cântă o progresie de bass de genul:
 
 ```tab
 B7
@@ -31294,6 +31432,8 @@ cu o trecere în `Em`, respectiv în `G`.
 **Chitară:** Em 022000 · D xx0232 · C x32010 · B x24442 · G 320003 · B7 x21202
 
 **Ukulele:** Em 0432 · D 2220 · C 0003 · B 4322 · G 0232 · B7 2322
+
+Notă: Măsura 3/4.
 
 ```text
 Em               D
@@ -31343,7 +31483,7 @@ C                    B
 Într-un vis de sănii și de clopoței.
 ```
 
-Notă: Măsura 3/4. Trecerea de la refren la strofe și invers se cântă cu următoarea progresie de bass:
+Notă: Trecerea de la refren la strofe și invers se cântă cu următoarea progresie de bass:
 
 ```tab
 E|-------------------------2----------------------------------------------|
@@ -31364,6 +31504,8 @@ cu o trecere în `Em`, respectiv în `G`.
 **Chitară:** C x32010 · F 133211 · Dm xx0231 · G 320003
 
 **Ukulele:** C 0003 · F 2010 · Dm 2210 · G 0232
+
+Notă: Măsura 4/4.
 
 Intro: `C` `F` `C` `F`
 
@@ -31422,7 +31564,7 @@ F             G              C
 Parcă știu că n-am s-o mai revăd
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|----------------------------------0---------------------|
@@ -31495,6 +31637,8 @@ Notă: Strofele se arpegiază, iar la refren merge un pop-strum.
 
 **Ukulele:** Am 2000 · F 2010 · Em 0432 · Cm 0333
 
+Notă: Măsura 4/4.
+
 ```text
 Am
 A nins ca-n basme aseară
@@ -31530,7 +31674,7 @@ Cândva și eu cădea-voi
 În palma nu știu cui.
 ```
 
-Notă: În original, din `Cm`. Măsura 4/4. Ciupitură:
+Notă: În original, din `Cm`. Ciupitură:
 
 ```tab
 E|----------------------------0-------------------------------------------------------0-------------------------|
@@ -31549,6 +31693,8 @@ E|------------------------------------------------------------------------------
 **Chitară:** Am x02210 · C x32010 · Em 022000 · Dm xx0231 · F 133211 · E 022100 · G 320003
 
 **Ukulele:** Am 2000 · C 0003 · Em 0432 · Dm 2210 · F 2010 · E 4442 · G 0232
+
+Notă: Măsura 4/4.
 
 Intro: `Am` `G` `C` `Dm` `E` `E`
 
@@ -31619,7 +31765,7 @@ Em     Am
 Moș Crăciun.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------0-------------|
@@ -31638,6 +31784,8 @@ E|--------------------------------------------|
 **Chitară:** Am x02210 · Dm xx0231 · G 320003 · C x32010 · E 022100 · F 133211
 
 **Ukulele:** Am 2000 · Dm 2210 · G 0232 · C 0003 · E 4442 · F 2010
+
+Notă: Măsura 4/4.
 
 ```text
    Am       Dm      G    C
@@ -31687,7 +31835,7 @@ Mă rog cu puterea cuvântului
 De sănătatea pământului.
 ```
 
-Notă: Măsura 4/4. Acompaniament:
+Notă: Acompaniament:
 
 ```tab
 E|----------------------------0---------------------------|
@@ -31708,6 +31856,8 @@ Exemplificat pentru `Am`.
 **Chitară:** G 320003 · C x32010 · D xx0232 · Am x02210 · Em 022000
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · Am 2000 · Em 0432
+
+Notă: Măsura 4/4 la strofe și la bridge, 3/4 la refren.
 
 ```text
 G                C
@@ -31755,7 +31905,7 @@ G            C      D
 Dimineața în primul zor.
 ```
 
-Notă: La strofe și la bridge, măsura 4/4, pop-strum; la refren, măsura 3/4.
+Notă: La strofe și la bridge se folosește pop-strum.
 
 ### IV.4 — Cântece de iarnă internaționale
 
@@ -31766,6 +31916,8 @@ Sursa: Colinde Karban, p. 53
 **Chitară:** E 022100 · B x24442 · A x02220 · F 133211 · Bbdim xx2323
 
 **Ukulele:** E 4442 · B 4322 · A 2100 · F 2010 · Bbdim 0101
+
+Notă: Măsura 4/4.
 
 ```text
          E              B
@@ -31794,7 +31946,7 @@ You’ll be doing allright with your Christmas of white
 but I’ll have a blue blue Christmas,
 ```
 
-Notă: Măsura 4/4. Acompaniament:
+Notă: Acompaniament:
 
 ```tab
 E|--------0---------0-----0-----0-----0-----0-----0--|
@@ -31815,6 +31967,8 @@ Sursa: Colinde Karban, p. 54
 **Chitară:** D xx0232 · Bm x24432 · A x02220 · E 022100 · G 320003
 
 **Ukulele:** D 2220 · Bm 4222 · A 2100 · E 4442 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 D                   Bm
@@ -31867,7 +32021,7 @@ G           D      D  A  D
 Fa la la la la, la la la la
 ```
 
-Notă: Vechi cântec galez. Măsura 4/4. Acompaniament:
+Notă: Vechi cântec galez. Acompaniament:
 
 ```tab
 E|-------------------2-----2----------------2---2----|
@@ -31889,6 +32043,8 @@ Exemplificat pentru `D`. Semnele “ ” = lovire de sus în jos; celelalte băt
 
 **Ukulele:** D 2220 · G 0232 · A7 0100 · Em 0432 · A 2100 · Bm 4222 · Em7 0202
 
+Notă: Măsura 4/4.
+
 Intro: `D` `G` `A7` `D` `D` `G` `A7` `D`
 
 ```text
@@ -31902,7 +32058,7 @@ Refren:
 From the [A]bottom of my [D]heart./ x2
 ```
 
-Notă: Măsura 4/4. Fiecare acord ține o măsură. Bătaie:
+Notă: Fiecare acord ține o măsură. Bătaie:
 
 ```tab
 E|--------2---------2-----2-----3-----2-----2-----2--|
@@ -31923,6 +32079,8 @@ muzica/versuri: S.Nelson, J.Rollins 1950 · Sursa: Colinde Karban, p. 55
 **Chitară:** C x32010 · F 133211 · G 320003 · Fdim xx3434 · Am x02210 · Em 022000 · Dm xx0231 · E 022100 · D xx0232 · G7 320001
 
 **Ukulele:** C 0003 · F 2010 · G 0232 · Fdim 1212 · Am 2000 · Em 0432 · Dm 2210 · E 4442 · D 2220 · G7 0212
+
+Notă: Măsura 4/4.
 
 ```text
 C          C              F           C
@@ -31970,7 +32128,7 @@ Thumpety thump thump, thumpety thump thump, look at Frosty go.
 Thumpety thump thump, thumpety thump thump, over the hills of snow.
 ```
 
-Notă: Măsura 4/4. Brushing cu bass alternativ:
+Notă: Brushing cu bass alternativ:
 
 ```tab
 E|-------------------0-----0----------------0-----0--|
@@ -31991,6 +32149,8 @@ muzica/versuri: Gene Autry, O. Haldeman (1947) · Sursa: Colinde Karban, p. 57
 **Chitară:** G 320003 · D xx0232 · C x32010 · Bm x24432 · Am x02210 · Em 022000
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Bm 4222 · Am 2000 · Em 0432
+
+Notă: Măsura 4/4.
 
 ```text
 G
@@ -32031,7 +32191,7 @@ Am                         G
 ’Cause Santa Claus comes tonight.
 ```
 
-Notă: Măsura 4/4. Pop-strum:
+Notă: Pop-strum:
 
 ```tab
 E|--------3---------3-----3------------3-----3-----3--|
@@ -32086,6 +32246,8 @@ Sursa: Colinde Karban, p. 58
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · A 2100
 
+Notă: Măsura 4/4.
+
 ```text
 G                                             C
 Dashing through the snow, in a one-horse open sleigh,
@@ -32134,7 +32296,7 @@ Just get a bob-tailed bay two-forty as his speed
 Hitch him to an open sleigh and crack! you’ll take the lead.
 ```
 
-Notă: La origine, cântec popular englez; mai cunoscute sunt primele două strofe. Măsura 4/4. Brushing:
+Notă: La origine, cântec popular englez; mai cunoscute sunt primele două strofe. Brushing:
 
 ```tab
 E|---------------3------------3--|
@@ -32153,6 +32315,8 @@ E|--------3------------3---------|
 **Chitară:** D xx0232 · Bm x24432 · Em 022000 · A x02220
 
 **Ukulele:** D 2220 · Bm 4222 · Em 0432 · A 2100
+
+Notă: Măsura 4/4.
 
 ```text
 Refren:
@@ -32211,7 +32375,7 @@ A               A
 I’ll give it to someone special.
 ```
 
-Notă: Măsura 4/4. Pop-strum:
+Notă: Pop-strum:
 
 ```tab
 E|--------2---------2-----2---------2-----2-----2--|
@@ -32300,6 +32464,8 @@ Sursa: Colinde Karban, p. 78
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · B 4322 · Em 0432 · A 2100
 
+Notă: Măsura 4/4.
+
 ```text
 G
 On l’appelait Nez rouge
@@ -32331,7 +32497,7 @@ Avec ton p’tit nez rouge
 Le chariot du pére Noël.
 ```
 
-Notă: Măsura 4/4. Bătaie:
+Notă: Bătaie:
 
 ```tab
 E|--------3---------3-----3------------3-----3-----3--|
@@ -32350,6 +32516,8 @@ muzica/versuri: Eduard Ebel (ca. 1900) · Sursa: Colinde Karban, p. 86
 **Chitară:** C x32010 · G 320003 · F 133211 · Am x02210 · Dm xx0231
 
 **Ukulele:** C 0003 · G 0232 · F 2010 · Am 2000 · Dm 2210
+
+Notă: Măsura 3/4.
 
 ```text
  C     G              C
@@ -32378,7 +32546,7 @@ hört nur, wie lieblich es schallt :
 Freue dich, Christkind kommt bald.
 ```
 
-Notă: Măsura 3/4. Acompaniament:
+Notă: Acompaniament:
 
 ```tab
 E|---------------------------0---------------|
@@ -32399,6 +32567,8 @@ muzica/versuri: Sammy Cahn, J.Styne 1945 · Sursa: Colinde Karban, p. 60
 **Chitară:** F 133211 · C x32010 · Gm 355333 · D xx0232 · Dm xx0231 · G 320003
 
 **Ukulele:** F 2010 · C 0003 · Gm 0231 · D 2220 · Dm 2210 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
         F                  F
@@ -32436,7 +32606,7 @@ But as long as you love me so.
 Let it snow, let it snow, let it snow.
 ```
 
-Notă: Măsura 4/4. Ritm:
+Notă: Ritm:
 
 ```tab
 E|--------1---------1-----1-----1-------1-----1--|
@@ -32455,6 +32625,8 @@ E|--------1---------1-----1-----1-------1-----1--|
 **Chitară:** G 320003 · C x32010 · D xx0232 · Em 022000 · F 133211 · Bm x24432 · Bb x13331 · D4 xx0233
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · Em 0432 · F 2010 · Bm 4222 · Bb 3211 · D4 0230
+
+Notă: Măsura 4/4.
 
 ```text
          G              C                D
@@ -32501,7 +32673,7 @@ Do you ride on down the hillside, on a buggy you have made
 Do you land upon your head in snow instead
 ```
 
-Notă: Măsura 4/4. „Pop-strum”:
+Notă: „Pop-strum”:
 
 ```tab
 E|--------0---------0-----0------------0-----0-----0--|
@@ -32523,6 +32695,8 @@ muzica/versuri: tradițional german · Sursa: Colinde Karban, p. 79
 **Chitară:** G 320003 · D xx0232 · Em 022000 · Am x02210
 
 **Ukulele:** G 0232 · D 2220 · Em 0432 · Am 2000
+
+Notă: Măsura 3/4.
 
 ```text
     G           D   Em
@@ -32562,8 +32736,6 @@ Mon beau sapin, tes verts sommets
 Am         D         D G
 M’offrent  la douce image
 ```
-
-Notă: Măsura 3/4.
 
 #### Must Be Santa
 
@@ -32724,6 +32896,8 @@ Sursa: Colinde Karban, p. 87
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
+Notă: Măsura 3/4.
+
 ```text
    C          G  C
 O Tannenbaum, o Tannenbaum,
@@ -32763,7 +32937,7 @@ O Tannenbaum, o Tannenbaum,
 dein Kleid kann mich was lehren.
 ```
 
-Notă: Melodia unui vechi cântec studențesc; versurile sunt ale unui învățător din Leipzig, 1824. Măsura 3/4. Acompaniament:
+Notă: Melodia unui vechi cântec studențesc; versurile sunt ale unui învățător din Leipzig, 1824. Acompaniament:
 
 ```tab
 E|--------0---------0-----0-----0-----0--|
@@ -32858,6 +33032,8 @@ E|-------------------------------|
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Bm 4222 · Em 0432 · A 2100
 
+Notă: Măsura 4/4.
+
 Intro: `G` `Em` `C` `D`
 
 ```text
@@ -32897,7 +33073,7 @@ D                D              D   D   D D       G   C    G
 Everyone dancing merrily in the new old fashioned way
 ```
 
-Notă: Măsura 4/4. Fiecare măsură e notată cu acordul de început; excepții: la bridge `A` și la final `D`, cu o singură bătaie. Bătaie asemănătoare cu „pop-strum”:
+Notă: Fiecare măsură e notată cu acordul de început; excepții: la bridge `A` și la final `D`, cu o singură bătaie. Bătaie asemănătoare cu „pop-strum”:
 
 ```tab
 E|------------------3------3---------3-----3-----3--|
@@ -32919,6 +33095,8 @@ muzica/versuri: Johnny Marks 1949 · Sursa: Colinde Karban, p. 66
 
 **Ukulele:** C 0003 · G 0232 · F 2010 · Dm 2210 · D 2220 · C7 0001 · G7 0212
 
+Notă: Măsura 4/4.
+
 ```text
 [C]Rudolph the red-nosed ^reindeer (reindeer),
 [C]Had a very shiny [G]nose (Like a light bulb!),
@@ -32939,7 +33117,7 @@ Bridge x2:
 [G]You’ll go down in histo[C]ry.” (like Columbus)
 ```
 
-Notă: Măsura 4/4. Fiecare măsură e notată cu acordul de început; excepții: `C`–`C7` și `Dm`–`G7`, cu câte o jumătate de măsură pe acord. „Pop-strum”:
+Notă: Fiecare măsură e notată cu acordul de început; excepții: `C`–`C7` și `Dm`–`G7`, cu câte o jumătate de măsură pe acord. „Pop-strum”:
 
 ```tab
 E|--------0---------0-----0------------0-----0-----0--|
@@ -32963,6 +33141,8 @@ muzica/versuri: J. Fred Coots/Haven Gillespie · Sursa: Colinde Karban, p. 67
 
 **Ukulele:** G 0232 · C 0003 · Cm 0333 · Em 0432 · Am 2000 · D 2220 · A 2100 · Ddim 1212
 
+Notă: Măsura 4/4.
+
 ```text
 You [G]better watch out, you [C]better not [Cm]cry, [G]better not pout,
 I’m [C]telling you [Cm]why: [G]Santa [Em]Claus is [Am]coming [D]to [G]town.
@@ -32979,7 +33159,7 @@ You [G]better watch out, you [C]better not [Cm]cry, [G]better not pout,
 I’m [C]telling you [Cm]why: [G]Santa [Em]Claus is [Am]coming [D]to [G]town.
 ```
 
-Notă: Măsura 4/4. Brushing:
+Notă: Brushing:
 
 ```tab
 E|---------------3------------3--|
@@ -33014,6 +33194,8 @@ muzica/versuri: Lewie Jona/Lewie Jona · Sursa: Colinde Karban, p. 68
 **Chitară:** D xx0232 · A x02220 · C x32010 · G 320003
 
 **Ukulele:** D 2220 · A 2100 · C 0003 · G 0232
+
+Notă: Măsura 4/4.
 
 ```text
 D                  A
@@ -33086,7 +33268,7 @@ C                      G          D
 Wish I was at home for Christmas
 ```
 
-Notă: Măsura 4/4. Brushing:
+Notă: Brushing:
 
 ```tab
 E|---------------2------------2--|
@@ -33107,6 +33289,8 @@ muzica/versuri: Johnny Marks/Clement Clarke Moore · Sursa: Colinde Karban, p. 7
 **Chitară:** G7 320001 · C x32010 · Em 022000 · F 133211 · Dm xx0231 · D7 xx0212 · G 320003
 
 **Ukulele:** G7 0212 · C 0003 · Em 0432 · F 2010 · Dm 2210 · D7 2223 · G 0232
+
+Notă: Măsura 3/4.
 
 ```text
 G7        C        Em       F   C
@@ -33175,7 +33359,7 @@ Dm        C        G7       C
 Merry Christmas to all and to all a good night!?
 ```
 
-Notă: `G7` de la prima strofă poate fi ignorat. Măsura 3/4. „Pop-strum”:
+Notă: `G7` de la prima strofă poate fi ignorat. „Pop-strum”:
 
 ```tab
 E|--------0--------------0-----0-----0--|
@@ -33197,6 +33381,8 @@ Sursa: Colinde Karban, p. 71
 
 **Ukulele:** C 0003 · F 2010 · G 0232
 
+Notă: Măsura 2/2.
+
 ```text
 [C]Twinkle, ^twinkle [F]little [C]star.
 [F]How I [C]wonder [G]what you [C]are.
@@ -33206,7 +33392,7 @@ Sursa: Colinde Karban, p. 71
 [F]How I [C]wonder [G]what you [C]are.
 ```
 
-Notă: Măsura 2/2. Bătaie simplă:
+Notă: Bătaie simplă:
 
 ```tab
 E|--------0---------0--|
@@ -33225,6 +33411,8 @@ Sursa: Colinde Karban, p. 72
 **Chitară:** G 320003 · C x32010 · Am x02210 · D xx0232 · Bm x24432 · Em 022000 · A x02220
 
 **Ukulele:** G 0232 · C 0003 · Am 2000 · D 2220 · Bm 4222 · Em 0432 · A 2100
+
+Notă: Măsura 3/4.
 
 ```text
    G                    C
@@ -33265,7 +33453,7 @@ and we won‘t go until we‘ve got some,
 so bring some out here.
 ```
 
-Notă: Cântec tradițional englez, cântat de obicei la final de către colindători („figgy pudding” = budincă cu stafide). Măsura 3/4. Model:
+Notă: Cântec tradițional englez, cântat de obicei la final de către colindători („figgy pudding” = budincă cu stafide). Model:
 
 ```tab
 E|------------------3-----3-----3-----0----|
@@ -33286,6 +33474,8 @@ muzica/versuri: Irving Berlin · Sursa: Colinde Karban, p. 73
 **Chitară:** G 320003 · Am x02210 · D xx0232 · C x32010 · Cm x35543 · Em 022000
 
 **Ukulele:** G 0232 · Am 2000 · D 2220 · C 0003 · Cm 0333 · Em 0432
+
+Notă: Măsura 4/4.
 
 ```text
 G                   Am      D
@@ -33322,7 +33512,7 @@ May your days be merry and bright -
 And may all your Christmasses   be white.
 ```
 
-Notă: Măsura 4/4. Ciupitură:
+Notă: Ciupitură:
 
 ```tab
 E|------------------------------2------------|
@@ -33342,6 +33532,8 @@ muzica/versuri: Felix Bernard/Dick Smith · Sursa: Colinde Karban, p. 74
 **Chitară:** C x32010 · G 320003 · Dm xx0231 · D xx0232 · E 022100 · B x24442 · A x02220
 
 **Ukulele:** C 0003 · G 0232 · Dm 2210 · D 2220 · E 4442 · B 4322 · A 2100
+
+Notă: Măsura 4/4.
 
 ```text
              C                               G
@@ -33390,7 +33582,7 @@ D            G            C        A
 walking in a winter wonderland, wo oh oh...
 ```
 
-Notă: Măsura 4/4, ritm de swing.
+Notă: Ritm de swing.
 
 ---
 

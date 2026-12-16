@@ -129,6 +129,11 @@ Markdown-ul și PDF-ul afișează trimiterile în forma compactă.
 
 ## Derulare în HTML
 
+Pentru un cântec cu măsură specificată, pune `Notă: Măsura 2/4.` pe un
+rând separat după digitații și înaintea corpului cântecului. Dacă măsura
+variază, indică secțiunile în aceeași notă, ca în `Notă: Măsura 4/4 la
+strofe și la bridge, 3/4 la refren.`
+
 Pe fiecare pagină de cântec, **Derulare automată** stă lângă butoanele de
 transpunere, sau sub ele pe ecrane înguste, înaintea versurilor. Controalele
 rămân accesibile în partea de sus în timpul derulării. Butonul pornește sau
@@ -139,11 +144,11 @@ lectura trece de pasajul repetat. Alege un tempo de la Largo la Presto. Valoarea
 Andante. Pentru derulare, fiecare marcaj de acord, inclusiv `/` care
 reia acordul anterior, ocupă o măsură. Acordurile legate prin `=`
 împart o măsură, iar un vers fără marcaje primește o măsură. Site-ul
-folosește măsura din nota cântecului sau 4/4 când aceasta lipsește. Regula
-se aplică și intro-urilor și pasajelor scrise doar cu acorduri. Browserul
-memorează tempo-ul pentru fiecare cântec, inclusiv când îl deschizi din altă
-listă. Derularea se oprește la finalul paginii, la derulare manuală sau când
-schimbi fila.
+folosește prima măsură din notă pentru întregul cântec sau 4/4 când nota
+lipsește. Regula se aplică și intro-urilor și pasajelor scrise doar cu
+acorduri. Browserul memorează tempo-ul pentru fiecare cântec, inclusiv când
+îl deschizi din altă listă. Derularea se oprește la finalul paginii, la
+derulare manuală sau când schimbi fila.
 
 Verificări: `python -m unittest discover -s tools -p test_html_refrains.py`
 și `node --test tools/html_assets/chords.test.js tools/html_assets/autoscroll.test.js`.

@@ -116,12 +116,13 @@ class RefrainTests(unittest.TestCase):
     def test_intro_chords_in_prose_can_be_transposed_and_recalled(self):
         songs = make_pdf.parse(str(Path(__file__).parent.parent / 'Caiet-chitara.md'))[1]
         song = next(s for s in songs if s['title'] == 'Singur de Crăciun')
-        intro = expand_refrains(song['body'])[0].lines[0]
+        intro = next(b.lines[0] for b in expand_refrains(song['body']) if b.section == 'intro')
         self.assertIsInstance(intro, make_pdf.ProseLine)
         self.assertEqual(intro, '`Am` `G` `C` `Dm` `E` `E`')
         self.assertEqual(render_song_body(song).count('<span class="prose" data-beats="24">Intro:'), 2)
         transposed = make_pdf.transpose_song(song, 'Bm')
-        self.assertEqual(transposed['body'][0], 'Intro: `Bm` `A` `D` `Em` `F#` `F#`')
+        transposed_intro = next(line for line in transposed['body'] if line.startswith('Intro:'))
+        self.assertEqual(transposed_intro, 'Intro: `Bm` `A` `D` `Em` `F#` `F#`')
         self.assertEqual(render_song_body(transposed).count(
             '<span class="prose" data-beats="24">Intro: <span class="ch" data-chord="Bm">Bm</span>'), 2)
 
