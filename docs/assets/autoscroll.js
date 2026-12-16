@@ -1,30 +1,69 @@
-// Each song keeps its own speed, shared by the main site and every list.
+// Each song keeps its tempo, shared by the main site and every list.
 (function () {
   "use strict";
+  const TEMPOS = {
+    Largo: 50, Adagio: 65, Andante: 80, Moderato: 100,
+    Allegro: 120, Vivace: 155, Presto: 185,
+  };
+  const tempoNames = Object.keys(TEMPOS);
+
+  function restoredTempo(saved) {
+    if (tempoNames.includes(saved)) return saved;
+    const bpm = Number(saved);
+    if (bpm < 40 || bpm > 240 || bpm % 5 !== 0) return "Andante";
+    return tempoNames.reduce((nearest, name) =>
+      Math.abs(TEMPOS[name] - bpm) < Math.abs(TEMPOS[nearest] - bpm) ? name : nearest);
+  }
+
+  function playbackOrder(rows) {
+    const order = [], starts = [];
+    for (const [index, line] of rows.entries()) {
+      const rowBeats = Number(line.dataset.beats || 0);
+      const marks = JSON.parse(line.dataset.repeatMarks || "[]");
+      let played = 0;
+      const addPart = (end) => {
+        if (end > played) order.push({ line, index, beats: end - played });
+        played = end;
+      };
+      for (const [offset, count] of marks) {
+        addPart(offset);
+        if (count === 0) {
+          starts.push(order.length);
+        } else if (starts.length) {
+          const passage = order.slice(starts.pop());
+          if (!passage.length) continue;
+          for (let pass = 1; pass < count; pass++) order.push(...passage);
+        }
+      }
+      addPart(rowBeats);
+    }
+    return order;
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     const song = document.querySelector("main[data-song-key]");
     const controls = document.querySelector(".autoscroll-controls");
     if (!song || !controls) return;
+    const rows = [...song.querySelectorAll(".song-body [data-beats], .song-body [data-repeat-marks]")];
+    const timedLines = rows.filter(line => Number(line.dataset.beats) > 0);
+    if (!timedLines.length) return;
+    const order = playbackOrder(rows);
     const toggle = controls.querySelector(".autoscroll-toggle");
-    const slider = controls.querySelector("input");
-    const output = controls.querySelector("output");
+    const selector = controls.querySelector("select");
     const status = controls.querySelector(".autoscroll-status");
-    const storageKey = "chitara:autoscroll-speed:" + song.dataset.songKey;
-    let speed = 20;
+    const bar = controls.closest(".song-controls");
+    const storageKey = "chitara:autoscroll-tempo:" + song.dataset.songKey;
+    for (const name of tempoNames) selector.add(new Option(name, name));
+    let tempo = "Andante";
     try {
-      const saved = Number(localStorage.getItem(storageKey));
-      if (Number.isFinite(saved) && saved >= 1 && saved <= 100) speed = Math.round(saved);
+      tempo = restoredTempo(localStorage.getItem(storageKey));
     } catch (_) { /* The controls also work with browser storage disabled. */ }
-    let running = false, frame = null, lastTime = null, position = 0, lastWritten = 0;
-    let accumulated = 0, step = 0;
+    let running = false, paused = false, frame = null, lastTime = null, lastWritten = 0;
+    let cursor = 0, beats = 0, farthestLine = 0;
 
-    const showSpeed = () => {
-      slider.value = String(speed);
-      output.textContent = speed + " px/s";
-      slider.setAttribute("aria-valuetext", speed + " pixeli pe secundă");
-    };
     const stop = () => {
       running = false;
+      paused = false;
       if (frame !== null) cancelAnimationFrame(frame);
       frame = null;
       lastTime = null;
@@ -32,58 +71,72 @@
       toggle.setAttribute("aria-pressed", "false");
     };
     const bottom = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-    const rowStep = () => {
-      // Floating chords share one padded row with the lyric; native chords
-      // and lyrics occupy two separate lines. Ignore wrapping so a long
-      // verse does not cause a larger jump on a narrow screen.
-      const row = song.querySelector(".song-body .pf, .song-body .ln.has-float") ||
-        song.querySelector(".song-body .ln, .song-body .pf-plain") || song;
-      const style = window.getComputedStyle(row);
-      const lineHeight = parseFloat(style.lineHeight) || parseFloat(style.fontSize) * 1.35;
-      return row.matches(".pf, .ln.has-float")
-        ? lineHeight + parseFloat(style.paddingTop) + parseFloat(style.paddingBottom)
-        : lineHeight * 2;
+    const clearance = () => (parseFloat(window.getComputedStyle(bar).top) || 0) +
+      bar.getBoundingClientRect().height + 4;
+    const readingPoint = () => (Math.min(clearance(), window.innerHeight) + window.innerHeight) / 2;
+    const lineTop = (line) => {
+      const chords = line.previousElementSibling;
+      const start = chords?.hasAttribute("data-chord-row") ? chords : line;
+      return window.scrollY + start.getBoundingClientRect().top;
+    };
+    const moveForward = (line) => {
+      const top = Math.min(bottom(), lineTop(line) - readingPoint());
+      if (top <= window.scrollY) return;
+      window.scrollTo({ top, left: window.scrollX, behavior: "instant" });
+      lastWritten = window.scrollY;
     };
     const tick = (time) => {
       if (!running) return;
       // Stop if the reader moves the scrollbar manually between frames.
       if (Math.abs(window.scrollY - lastWritten) > 2) { stop(); return; }
-      if (lastTime !== null) accumulated += speed * Math.min(time - lastTime, 100) / 1000;
+      if (lastTime !== null) beats += TEMPOS[tempo] * Math.min(time - lastTime, 100) / 60000;
       lastTime = time;
-      const distance = Math.min(step, Math.max(0, bottom() - position));
-      // Keep the page still until a whole chord/lyric row is due. Preserve
-      // the remainder and fractional target so rounding cannot cause drift.
-      if (accumulated + 1e-6 >= distance) {
-        accumulated = Math.max(0, accumulated - distance);
-        position += distance;
-        window.scrollTo({ top: position, left: window.scrollX, behavior: "instant" });
-        lastWritten = window.scrollY;
-        if (position >= bottom()) { stop(); return; }
+      const current = order[cursor];
+      if (beats + 1e-6 >= current.beats) {
+        beats = Math.max(0, beats - current.beats);
+        const next = order[++cursor];
+        if (!next) { stop(); return; }
+        // Repeated lines consume their beats without repositioning the page.
+        if (next.index > farthestLine) {
+          farthestLine = next.index;
+          moveForward(next.line);
+        }
       }
       frame = requestAnimationFrame(tick);
     };
     toggle.addEventListener("click", () => {
-      if (running) { stop(); return; }
-      if (window.scrollY >= bottom()) return;
+      if (running) {
+        stop();
+        paused = true;
+        return;
+      }
+      const resume = paused && Math.abs(window.scrollY - lastWritten) <= 2;
+      if (!resume && window.scrollY >= bottom()) return;
       running = true;
-      position = lastWritten = window.scrollY;
-      accumulated = 0;
-      step = rowStep();
+      if (!resume) {
+        const first = timedLines[0];
+        const firstOffset = lineTop(first) - window.scrollY;
+        const line = firstOffset >= clearance() ? first :
+          (timedLines.findLast(row => lineTop(row) <= window.scrollY + readingPoint()) || first);
+        cursor = order.findIndex(part => part.line === line);
+        farthestLine = order[cursor].index;
+        beats = 0;
+        if (firstOffset >= window.innerHeight) moveForward(first);
+        lastWritten = window.scrollY;
+      }
       lastTime = null;
       toggle.textContent = "⏸ Pauză";
       toggle.setAttribute("aria-pressed", "true");
       frame = requestAnimationFrame(tick);
     });
-    slider.addEventListener("input", () => {
-      const value = Number(slider.value);
-      if (!Number.isFinite(value)) return;
-      speed = Math.max(1, Math.min(100, Math.round(value)));
-      showSpeed();
+    selector.addEventListener("change", () => {
+      if (!tempoNames.includes(selector.value)) return;
+      tempo = selector.value;
       try {
-        localStorage.setItem(storageKey, String(speed));
+        localStorage.setItem(storageKey, tempo);
         status.textContent = "";
       } catch (_) {
-        status.textContent = "Viteza nu poate fi salvată în acest browser.";
+        status.textContent = "Tempo-ul nu poate fi salvat în acest browser.";
       }
     });
     for (const event of ["wheel", "touchmove"]) {
@@ -100,7 +153,7 @@
     if (sidebarToggle) sidebarToggle.addEventListener("click", stop);
     window.addEventListener("pagehide", stop);
     window.addEventListener("resize", stop);
-    showSpeed();
+    selector.value = tempo;
     controls.hidden = false;
   });
 }());

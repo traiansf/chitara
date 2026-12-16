@@ -23,7 +23,10 @@ SECTION_ALIASES = {"chorus": "refren", "r": "refren", "punte": "bridge"}
 SECTION = re.compile(
     r"^(?:intro|outro|coda|bridge|punte|solo|instrumental|interludiu|"
     r"prerefren|pre-chorus|strofa|verse)\b", re.I)
-VERSE = re.compile(r"^(?:\d{1,2}\.|(?:strofa|verse)\s*\d*\s*:?)$", re.I)
+VERSE = re.compile(
+    r"^(?:\d{1,2}\.|(?:strofa|verse)\s*\d*)(?:\s*(?P<repeat>[x×]\s*(?P<count>[1-9]\d*)))?\s*:?$",
+    re.I,
+)
 
 
 @dataclass
@@ -86,8 +89,8 @@ def split_blocks(lines):
         elif not line.strip():
             blocks.append(Block("blank", [line]))
             current = None
-        elif VERSE.fullmatch(normalized(line.strip())):
-            current = Block("verse", [line])
+        elif (verse := VERSE.fullmatch(normalized(line.strip()))):
+            current = Block("verse", [line], count=int(verse["count"] or 1))
             blocks.append(current)
         elif SECTION.match(normalized(line.strip())):
             current = Block("section", [line])
@@ -142,7 +145,7 @@ def expand_refrains(lines):
     """
     blocks = split_blocks(lines)
     definitions = [b for b in blocks if b.section and b.kind != "reference"]
-    if not definitions:
+    if not definitions and not any(b.kind == "verse" and b.count > 1 for b in blocks):
         return [Block("original", list(lines))]
     choruses = [b for b in definitions if b.kind == "chorus"]
     first = choruses[0] if choruses else None
@@ -175,10 +178,11 @@ def expand_refrains(lines):
             result.append(replace(definition, count=block.count or definition.count))
         elif block.kind == "verse" and automatic:
             following = next((b for b in blocks[i + 1:] if b.kind != "blank"), None)
-            units = lyric_units(block.lines) if line_mode else [block.lines]
+            verse_line_mode = line_mode and block.count == 1
+            units = lyric_units(block.lines) if verse_line_mode else [block.lines]
 
             def embedded_chorus_end(start):
-                if not line_mode or not refrain_lyrics:
+                if not verse_line_mode or not refrain_lyrics:
                     return None
                 lyrics = []
                 for end in range(start, len(units)):
@@ -195,11 +199,11 @@ def expand_refrains(lines):
                     j = end
                     continue
                 unit = units[j]
-                result.append(Block("verse", list(unit)))
+                result.append(replace(block, lines=list(unit)))
                 lyrics = lyric_key(unit)
                 next_lyrics = lyric_key(units[j + 1]) if j + 1 < len(units) else []
                 follows = j + 1 == len(units) and following and following.kind == "chorus"
-                repeated_line = line_mode and next_lyrics == lyrics
+                repeated_line = verse_line_mode and next_lyrics == lyrics
                 if (lyrics and not follows and not repeated_line
                         and embedded_chorus_end(j + 1) is None):
                     result.append(first)

@@ -13,17 +13,30 @@ class Element {
   closest() { return null; }
 }
 
-function page({ key = "Colind || Sursa, p. 1", store = new Map(), blocked = false,
-                height = 2000, initialY = 0, paired = false,
-                rowStyle = { lineHeight: "20px", fontSize: "16px", paddingTop: "0px", paddingBottom: "0px" } } = {}) {
+const songKey = "Colind || Sursa, p. 1";
+const storageKey = "chitara:autoscroll-tempo:" + songKey;
+
+function page({ key = songKey, store = new Map(), blocked = false, height = 2000, initialY = 0,
+                lines = Array.from({ length: 20 }, (_, i) => ({ top: 332 + i * 40, beats: 4 })) } = {}) {
   const document = new Element(), window = new Element();
-  const toggle = new Element(), slider = new Element(), output = new Element(), status = new Element();
+  const toggle = new Element(), selector = new Element(), status = new Element();
   const controls = new Element(), sidebarToggle = new Element();
-  controls.querySelector = s => ({ ".autoscroll-toggle": toggle, input: slider,
-    output, ".autoscroll-status": status })[s];
+  const bar = { getBoundingClientRect: () => ({ height: 60 }) };
+  const options = [];
+  selector.add = option => options.push(option);
+  controls.querySelector = s => ({ ".autoscroll-toggle": toggle, select: selector,
+    ".autoscroll-status": status })[s];
+  controls.closest = () => bar;
   controls.hidden = true;
-  const row = { matches: () => paired };
-  const song = { dataset: { songKey: key }, querySelector: () => row };
+  const lyrics = lines.map(line => ({
+    dataset: { beats: String(line.beats), repeatMarks: JSON.stringify(line.marks || []) },
+    getBoundingClientRect: () => ({ top: line.top - window.scrollY }),
+    previousElementSibling: line.chordTop === undefined ? null : {
+      hasAttribute: name => name === "data-chord-row",
+      getBoundingClientRect: () => ({ top: line.chordTop - window.scrollY }),
+    },
+  }));
+  const song = { dataset: { songKey: key }, querySelectorAll: () => lyrics };
   document.querySelector = s => ({ "main[data-song-key]": song,
     ".autoscroll-controls": controls, ".sidebar-toggle": sidebarToggle })[s];
   document.documentElement = { scrollHeight: height };
@@ -32,12 +45,13 @@ function page({ key = "Colind || Sursa, p. 1", store = new Map(), blocked = fals
   window.scrollX = 0;
   window.innerHeight = 600;
   const scrolls = [];
-  window.getComputedStyle = () => rowStyle;
+  window.getComputedStyle = () => ({ top: "0px" });
   window.scrollTo = options => { scrolls.push(options); window.scrollY = Math.round(options.top); };
   const callbacks = new Map();
   let nextId = 0, time = 0;
   vm.runInNewContext(source, {
     document, window,
+    Option: class { constructor(text, value) { this.text = text; this.value = String(value); } },
     localStorage: {
       getItem(k) { if (blocked) throw Error("storage disabled"); return store.get(k) ?? null; },
       setItem(k, v) { if (blocked) throw Error("storage disabled"); store.set(k, v); },
@@ -46,140 +60,153 @@ function page({ key = "Colind || Sursa, p. 1", store = new Map(), blocked = fals
     cancelAnimationFrame(id) { callbacks.delete(id); },
   });
   document.fire("DOMContentLoaded");
-  return { document, window, toggle, slider, output, status, controls, sidebarToggle, callbacks, store, scrolls,
+  return { document, window, toggle, selector, options, status, controls, sidebarToggle, callbacks, scrolls,
     advance(ms, frameMs = 10) {
       for (let elapsed = 0; elapsed < ms; elapsed += frameMs) {
-        time += frameMs;
+        time += Math.min(frameMs, ms - elapsed);
         const batch = [...callbacks.values()];
         callbacks.clear();
         batch.forEach(fn => fn(time));
       }
     },
-    speed(value) { slider.value = String(value); slider.fire("input"); },
+    tempo(name) { selector.value = name; selector.fire("change"); },
   };
 }
 
-test("speed survives reload, is shared across lists, and is separate per song", () => {
+test("tempo survives reload, is shared across lists, and is separate per song", () => {
   const store = new Map();
   const first = page({ store });
-  first.speed(37);
+  assert.deepEqual(first.options.map(option => option.text),
+    ["Largo", "Adagio", "Andante", "Moderato", "Allegro", "Vivace", "Presto"]);
+  assert.equal(first.selector.value, "Andante");
+  first.tempo("Allegro");
   const reload = page({ store });
-  assert.equal(reload.output.textContent, "37 px/s");
-  assert.equal(reload.toggle.attributes["aria-pressed"], undefined);
+  assert.equal(reload.selector.value, "Allegro");
   assert.equal(reload.callbacks.size, 0);
-  assert.equal(page({ key: "Another song", store }).slider.value, "20");
+  assert.equal(page({ key: "Another song", store }).selector.value, "Andante");
 });
 
-test("invalid saved speeds fall back to a safe default", () => {
-  for (const value of ["", "NaN", "Infinity", "-1", "0", "101", "broken"]) {
-    const store = new Map([["chitara:autoscroll-speed:Colind || Sursa, p. 1", value]]);
-    assert.equal(page({ store }).slider.value, "20");
+test("saved BPM maps to the nearest named tempo, while invalid data uses Andante", () => {
+  const store = new Map([[storageKey, "150"]]);
+  assert.equal(page({ store }).selector.value, "Vivace");
+  for (const value of ["", "NaN", "Infinity", "-1", "0", "245", "101", "broken"]) {
+    const store = new Map([[storageKey, value], ["chitara:autoscroll-speed:" + songKey, "40"]]);
+    assert.equal(page({ store }).selector.value, "Andante");
   }
 });
 
-test("waits for a complete chord/lyric row, then jumps instantly from the current position", () => {
-  const p = page({ initialY: 100 });
+test("lines with more beats wait longer before moving to the next lyric", () => {
+  const p = page({ lines: [{ top: 332, beats: 2 }, { top: 372, beats: 6 },
+    { top: 413, beats: 4 }] });
+  p.tempo("Allegro");
   p.toggle.fire("click");
-  p.advance(1010);
-  assert.equal(p.window.scrollY, 100);
-  assert.equal(p.scrolls.length, 0);
   p.advance(1000);
-  assert.equal(p.window.scrollY, 140);
-  assert.equal(p.scrolls.length, 1);
+  assert.equal(p.scrolls.length, 0);
+  p.advance(10);
+  assert.equal(p.window.scrollY, 40);
   assert.equal(p.scrolls[0].behavior, "instant");
-  p.advance(1000);
-  assert.equal(p.window.scrollY, 140);
-  p.toggle.fire("click");
-  p.advance(5000);
-  assert.equal(p.window.scrollY, 140);
-  assert.equal(p.toggle.attributes["aria-pressed"], "false");
-  p.toggle.fire("click");
-  p.advance(1010);
-  assert.equal(p.window.scrollY, 140);
-  p.advance(1000);
-  assert.equal(p.window.scrollY, 180);
-});
-
-test("fractional movement accumulates even at one pixel per second", () => {
-  const p = page();
-  p.speed(1);
-  p.toggle.fire("click");
-  p.advance(39910);
-  assert.equal(p.window.scrollY, 0);
-  assert.equal(p.scrolls.length, 0);
-  p.advance(100);
-  assert.equal(p.window.scrollY, 40);
+  p.advance(2990);
   assert.equal(p.scrolls.length, 1);
+  p.advance(10);
+  assert.equal(p.window.scrollY, 81);
 });
 
-test("speed changes immediately while running, without a second animation loop", () => {
-  const p = page();
+test("the first screen stays put until reading passes the middle of the visible song", () => {
+  const p = page({ lines: [64, 160, 260, 332, 372, 450].map(top => ({ top, beats: 2 })) });
+  p.tempo("Allegro");
   p.toggle.fire("click");
-  p.advance(1010);
-  p.speed(40);
-  p.advance(1000);
+  p.advance(4000);
+  assert.equal(p.scrolls.length, 0);
+  p.advance(10);
   assert.equal(p.window.scrollY, 40);
-  p.advance(500);
-  assert.equal(p.window.scrollY, 80);
+  p.advance(1000);
+  assert.equal(p.window.scrollY, 118);
+});
+
+test("a subdivided measure can advance in less than a beat", () => {
+  const p = page({ lines: [{ top: 332, beats: 0.5 }, { top: 372, beats: 2 }] });
+  p.tempo("Allegro");
+  p.toggle.fire("click");
+  p.advance(250);
+  assert.equal(p.scrolls.length, 0);
+  p.advance(10);
+  assert.equal(p.window.scrollY, 40);
+});
+
+test("changing tempo preserves elapsed beats in the current line", () => {
+  const p = page();
+  p.tempo("Moderato");
+  p.toggle.fire("click");
+  p.advance(610);
+  p.tempo("Allegro");
+  p.advance(1490);
+  assert.equal(p.scrolls.length, 0);
+  p.advance(10);
+  assert.equal(p.window.scrollY, 40);
   assert.equal(p.callbacks.size, 1);
 });
 
-test("measures separate lines and floating chord rows using their rendered styles", () => {
-  for (const [paired, rowStyle, distance] of [
-    [false, { lineHeight: "24px", fontSize: "16px", paddingTop: "0px", paddingBottom: "0px" }, 48],
-    [true, { lineHeight: "22px", fontSize: "16px", paddingTop: "20px", paddingBottom: "2px" }, 44],
-    [false, { lineHeight: "normal", fontSize: "20px", paddingTop: "0px", paddingBottom: "0px" }, 54],
-  ]) {
-    const p = page({ paired, rowStyle });
-    p.speed(20);
-    p.toggle.fire("click");
-    p.advance(distance * 50);
-    assert.equal(p.window.scrollY, 0);
-    p.advance(10);
-    assert.equal(p.window.scrollY, distance);
-  }
+test("jumps to the chord row when chords sit on a separate line", () => {
+  const p = page({ lines: [{ top: 350, chordTop: 332, beats: 4 },
+    { top: 422, chordTop: 404, beats: 4 }] });
+  p.toggle.fire("click");
+  p.advance(3010);
+  assert.equal(p.window.scrollY, 72);
 });
 
-test("fractional row heights keep their average speed across repeated jumps", () => {
-  const p = page({ paired: true,
-    rowStyle: { lineHeight: "20.8px", fontSize: "16px", paddingTop: "20px", paddingBottom: "0px" } });
-  p.speed(100);
+test("measures each lyric position including gaps and fractional row heights", () => {
+  const p = page({ lines: [{ top: 332, beats: 4 }, { top: 372.8, beats: 4 },
+    { top: 458.6, beats: 4 }, { top: 499.4, beats: 4 }] });
   p.toggle.fire("click");
-  p.advance(10010);
-  assert.equal(p.scrolls.length, 24);
-  assert.equal(p.window.scrollY, 979);
+  p.advance(9010);
+  assert.deepEqual(p.scrolls.map(s => Number(s.top.toFixed(1))), [40.8, 126.6, 167.4]);
 });
 
-test("resuming after a resize measures the new row height", () => {
-  const rowStyle = { lineHeight: "20px", fontSize: "16px", paddingTop: "0px", paddingBottom: "0px" };
-  const p = page({ rowStyle });
-  p.toggle.fire("click");
-  p.advance(1010);
-  p.window.fire("resize");
-  rowStyle.lineHeight = "30px";
-  p.toggle.fire("click");
-  p.advance(2010);
-  assert.equal(p.window.scrollY, 0);
-  p.advance(1000);
-  assert.equal(p.window.scrollY, 60);
-});
-
-test("stops at the bottom, and does not run on a page shorter than the viewport", () => {
-  const p = page({ height: 610 });
+test("resuming from the current scroll position measures the latest layout", () => {
+  const lines = [{ top: 332, beats: 2 }, { top: 650, beats: 2 },
+    { top: 690, beats: 2 }];
+  const p = page({ lines, initialY: 320 });
+  p.tempo("Allegro");
   p.toggle.fire("click");
   p.advance(410);
-  assert.equal(p.window.scrollY, 0);
-  p.advance(100);
+  p.window.fire("resize");
+  lines[2].top = 712;
+  p.toggle.fire("click");
+  p.advance(1010);
+  assert.equal(p.window.scrollY, 380);
+});
+
+test("centres the first lyric when it starts below the screen", () => {
+  const p = page({ lines: [{ top: 700, beats: 4 }, { top: 744, beats: 4 }] });
+  p.toggle.fire("click");
+  assert.equal(p.window.scrollY, 368);
+  p.advance(3010);
+  assert.equal(p.window.scrollY, 412);
+});
+
+test("stops at the bottom, and does not run on a short page or a song without lyrics", () => {
+  const p = page({ height: 610, lines: [{ top: 332, beats: 4 }, { top: 372, beats: 4 }] });
+  p.toggle.fire("click");
+  p.advance(6010);
   assert.equal(p.window.scrollY, 10);
   assert.equal(p.callbacks.size, 0);
   assert.equal(p.toggle.attributes["aria-pressed"], "false");
   const short = page({ height: 400 });
   short.toggle.fire("click");
   assert.equal(short.callbacks.size, 0);
+  assert.equal(page({ lines: [] }).controls.hidden, true);
 });
 
-test("manual scroll, touch, Escape, sidebar and hidden tabs pause the animation", () => {
-  for (const stop of [p => p.document.fire("wheel"), p => p.document.fire("touchmove"),
+test("leaves the last line at the reading point when there is content below it", () => {
+  const p = page({ lines: [{ top: 332, beats: 4 }, { top: 372, beats: 4 }] });
+  p.toggle.fire("click");
+  p.advance(6010);
+  assert.deepEqual(p.scrolls.map(s => s.top), [40]);
+  assert.equal(p.callbacks.size, 0);
+});
+
+test("pause, manual scroll, touch, Escape, sidebar and hidden tabs stop the animation", () => {
+  for (const stop of [p => p.toggle.fire("click"), p => p.document.fire("wheel"), p => p.document.fire("touchmove"),
     p => p.document.fire("keydown", { key: "Escape" }), p => p.sidebarToggle.fire("click"),
     p => { p.document.hidden = true; p.document.fire("visibilitychange"); },
     p => p.window.fire("pagehide"), p => p.window.fire("resize"),
@@ -192,15 +219,54 @@ test("manual scroll, touch, Escape, sidebar and hidden tabs pause the animation"
   }
 });
 
-test("using the speed slider does not pause, and denied storage does not break scrolling", () => {
+test("using the tempo selector works while playing and with storage disabled", () => {
   const p = page({ blocked: true });
   p.toggle.fire("click");
-  p.speed(30);
-  p.document.fire("keydown", { key: "ArrowUp", target: { closest() { return p.slider; } } });
-  p.advance(1010);
+  p.tempo("Allegro");
+  p.document.fire("keydown", { key: "ArrowUp", target: { closest() { return p.selector; } } });
+  p.advance(2000);
   assert.equal(p.window.scrollY, 0);
-  p.advance(500);
+  p.advance(10);
   assert.equal(p.window.scrollY, 40);
   assert.ok(p.status.textContent.length > 0);
   assert.equal(p.controls.hidden, false);
+});
+
+test("holds the page for a repeated stanza and resumes the same pass after pause", () => {
+  const p = page({ lines: [{ top: 332, beats: 2, marks: [[0, 0]] },
+    { top: 372, beats: 2, marks: [[2, 2]] }, { top: 412, beats: 2 }] });
+  p.tempo("Allegro");
+  p.toggle.fire("click");
+  p.advance(2010);
+  assert.deepEqual(p.scrolls.map(s => s.top), [40]);
+  p.advance(400);
+  p.toggle.fire("click");
+  p.advance(5000);
+  p.toggle.fire("click");
+  p.advance(610);
+  assert.equal(p.window.scrollY, 40);
+  p.advance(1000);
+  assert.deepEqual(p.scrolls.map(s => s.top), [40, 80]);
+});
+
+test("a repeat that starts mid-line adds time only for the marked beats", () => {
+  const p = page({ lines: [{ top: 332, beats: 4, marks: [[2, 0], [4, 3]] },
+    { top: 372, beats: 2 }] });
+  p.tempo("Allegro");
+  p.toggle.fire("click");
+  p.advance(4000);
+  assert.equal(p.scrolls.length, 0);
+  p.advance(10);
+  assert.equal(p.window.scrollY, 40);
+});
+
+test("the inner repeat is played on each pass through the outer repeat", () => {
+  const p = page({ lines: [{ top: 332, beats: 4, marks: [[0, 0], [2, 0], [4, 2], [4, 2]] },
+    { top: 372, beats: 2 }] });
+  p.tempo("Allegro");
+  p.toggle.fire("click");
+  p.advance(6000);
+  assert.equal(p.scrolls.length, 0);
+  p.advance(10);
+  assert.equal(p.window.scrollY, 40);
 });

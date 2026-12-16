@@ -1069,7 +1069,7 @@ def trailing_pad(label, tail):
 
 
 
-def classify_converted_rows(body_lines):
+def classify_converted_rows(body_lines, *, separate_native=False):
     """Split a converted song's body into logical rows, one per source
     line (blank lines included) — the single shared classification used
     by both render_converted_body() and fs_fit_prop(), so sizing and
@@ -1079,7 +1079,8 @@ def classify_converted_rows(body_lines):
     the same (tokens, lyric) shape), ('interlude', [tokens]) for a chord
     row with no lyric under it, ('tab', [lines]) for a whole tablature
     block (tab_blocks), ('prose', text) for a paragraph of plain text
-    from outside the fences, or ('plain', text)."""
+    from outside the fences, or ('plain', text). With separate_native,
+    a native pair has the kind 'native-pair'."""
     ends = dict(tab_blocks(body_lines))
     i, n = 0, len(body_lines)
     while i < n:
@@ -1099,7 +1100,7 @@ def classify_converted_rows(body_lines):
         nxt = body_lines[i + 1] if i + 1 < n else None
         if is_chord_line(ln) and nxt is not None and nxt.strip() \
                 and not is_chord_line(nxt) and is_text(nxt):
-            yield "pair", (two_row_tokens(ln), nxt)
+            yield "native-pair" if separate_native else "pair", (two_row_tokens(ln), nxt)
             i += 2
             continue
         if is_chord_line(ln):

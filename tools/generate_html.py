@@ -22,7 +22,7 @@ import make_pdf
 import transpose
 import add_guitar_chords
 import add_ukulele_chords
-from html_refrains import expand_refrains
+from html_refrains import SECTION, VERSE, expand_refrains, marker, normalized
 
 MD = str(Path(__file__).resolve().parent.parent / "Caiet-chitara.md")
 OUT_DIR = Path(__file__).resolve().parent.parent / "docs"
@@ -91,7 +91,7 @@ def inline_chord_span(label, attrs="", cls=""):
     return f'<span class="{classes}" data-chord="{attr}"{attrs}>{text}</span>'
 
 
-def render_tab_interactive(lines):
+def render_tab_interactive(lines, meter=None):
     """A tablature block (make_pdf.tab_blocks) as its own monospace box
     that never wraps — site.css lets it scroll sideways on a narrow screen
     instead. Chord rows inside are coloured but carry no data-chord: the
@@ -99,10 +99,11 @@ def render_tab_interactive(lines):
     rows = "".join(
         f'<span class="ln{" tab-ch" if make_pdf.is_chord_line(ln) else ""}">'
         f'{html.escape(ln, quote=False)}</span>' for ln in lines)
-    return f'<span class="tab">{rows}</span>'
+    beats = sum(chord_row_beats(ln, meter) for ln in lines if make_pdf.is_chord_line(ln)) if meter else 0
+    return f'<span class="tab"{timing_attrs(beats)}>{rows}</span>'
 
 
-def render_prose_interactive(text):
+def render_prose_interactive(text, meter):
     """A paragraph of plain text from outside the fences (a note), as in
     make_pdf.render_prose: ordinary wrapping text, its `code` chord names
     shown as chords. They are ordinary "ch" chords, so chords.js transposes
@@ -112,10 +113,105 @@ def render_prose_interactive(text):
     def span(c):
         attr = html.escape(c, quote=True)
         return f'<span class="ch" data-chord="{attr}">{html.escape(c, quote=False)}</span>'
-    return f'<span class="prose">{make_pdf.note_html(text, span)}</span>'
+    section = marker(text)
+    beats = 0
+    if section and section[4] and section[-1] in ("intro", "bridge", "outro"):
+        chords = re.findall(r"`([^`]+)`", section[3])
+        beats = sum(bool(make_pdf.CHORD_RE.fullmatch(c)) for c in chords) * quarter_notes_per_measure(meter)
+    return f'<span class="prose"{timing_attrs(beats)}>{make_pdf.note_html(text, span)}</span>'
 
 
-def render_pre_interactive(body_lines):
+REPEAT_BAR = re.compile(r"\|\|:|:\|\|(?:\s*×(?P<count>\d+))?")
+TIME_SIGNATURE = r"([1-9]\d?)/([1248]|16|32)\b"
+METER_NOTE = re.compile(r"\b(?:masura|time signature)\s*:?\s*(?:de\s+)?" + TIME_SIGNATURE)
+
+
+def song_meter(song):
+    notes = [song.get("meta", ""), *(
+        line for line in song["body"] if isinstance(line, make_pdf.ProseLine))]
+    for note in notes:
+        if match := METER_NOTE.search(normalized(note)):
+            return int(match[1]), int(match[2])
+    for line in song["body"]:
+        if make_pdf.is_text(line):
+            text = normalized(line.strip())
+            match = METER_NOTE.match(text) or re.fullmatch(TIME_SIGNATURE, text)
+            if match:
+                return int(match[1]), int(match[2])
+    return 4, 4
+
+
+def lyric_text(lyric):
+    text = INLINE_CHORD_RE.sub("", lyric)
+    cue = normalized(text.strip())
+    if (VERSE.fullmatch(cue) or SECTION.match(cue) or marker(cue) or METER_NOTE.match(cue)
+            or re.fullmatch(r"(?:[x×]\s*\d+|\d+\s*[x×])", cue)):
+        return ""
+    return text
+
+
+def quarter_notes_per_measure(meter):
+    return meter[0] * 4 / meter[1]
+
+
+def measure_positions(tokens, text="", *, native=False):
+    measures = []
+    alternate = False
+    for col, label in tokens:
+        if native and label == "/":
+            alternate = True
+            continue
+        if native and label in make_pdf.SKIP_TOKENS:
+            continue
+        if alternate:
+            alternate = False
+            continue
+        if make_pdf.is_mark(label) and not label.startswith("N.C."):
+            continue
+        # Chords linked by = share the same measure.
+        if measures and not native and text[col - 1:col] == "=":
+            continue
+        measures.append(col)
+    return measures
+
+
+def chord_row_beats(line, meter):
+    return len(measure_positions(make_pdf.two_row_tokens(line), native=True)) * quarter_notes_per_measure(meter)
+
+
+def timing_attrs(beats, marks=()):
+    attrs = f' data-beats="{beats:g}"' if beats else ""
+    if marks:
+        attrs += f' data-repeat-marks="{json.dumps(marks, separators=(",", ":"))}"'
+    return attrs
+
+
+def lyric_timing_attrs(lyric, meter, tokens=(), *, native=False):
+    """Estimate time in quarter notes and locate repeat bars on that timeline."""
+    text = lyric_text(lyric)
+    has_lyrics = bool(re.search(r"[^\W\d_]", text))
+    measures = measure_positions(tokens, text, native=native)
+    beats = max(int(has_lyrics), len(measures)) * quarter_notes_per_measure(meter)
+    marks, previous = [], 0
+    for bar in REPEAT_BAR.finditer(text):
+        before = REPEAT_BAR.sub("", text[:bar.start()]).strip()
+        after = REPEAT_BAR.sub("", text[bar.end():]).strip()
+        earlier = sum(col < bar.start() for col in measures)
+        if not before:
+            offset = 0
+        elif not after:
+            offset = beats
+        elif 0 < earlier < len(measures):
+            offset = beats * earlier / len(measures)
+        else:
+            offset = beats * len(before) / (len(before) + len(after))
+        previous = max(previous, round(offset, 4))
+        repeats = 0 if bar[0] == "||:" else max(1, int(bar["count"] or 2))
+        marks.append((previous, repeats))
+    return timing_attrs(beats, marks)
+
+
+def render_pre_interactive(body_lines, meter, *, time_tabs=False):
     """Like make_pdf.render_pre, but every chord token gets its own
     <span data-chord="..."> (not one span per whole chord-only line), so
     each can be rewritten independently by chords.js on transpose."""
@@ -125,11 +221,11 @@ def render_pre_interactive(body_lines):
         if i < skip_to:
             continue
         if i in ends:
-            out.append(render_tab_interactive(body_lines[i:ends[i]]))
+            out.append(render_tab_interactive(body_lines[i:ends[i]], meter if time_tabs else None))
             skip_to = ends[i]
             continue
         if isinstance(ln, make_pdf.ProseLine):
-            out.append(render_prose_interactive(ln))
+            out.append(render_prose_interactive(ln, meter))
             continue
         if not ln.strip():
             out.append('<span class="bl"></span>')
@@ -153,7 +249,13 @@ def render_pre_interactive(body_lines):
                         f'<span class="ch" data-chord="{attr}">{esc_tok}</span>')
                 pos = m.end()
             pieces.append(html.escape(ln[pos:], quote=False))
-            out.append(f'<span class="ln">{"".join(pieces)}</span>')
+            following = body_lines[i + 1] if i + 1 < len(body_lines) else ""
+            if (make_pdf.is_text(following) and not make_pdf.is_chord_line(following)
+                    and re.search(r"[^\W\d_]", lyric_text(following))):
+                timing = " data-chord-row"
+            else:
+                timing = timing_attrs(chord_row_beats(ln, meter))
+            out.append(f'<span class="ln"{timing}>{"".join(pieces)}</span>')
             continue
 
         matches = list(INLINE_CHORD_RE.finditer(ln))
@@ -164,7 +266,12 @@ def render_pre_interactive(body_lines):
             # annex), not our collapsed-repeat marker, which never appears
             # without a chord on the same line (collapse_repeated_chords.py
             # never collapses the first chord of a line).
-            out.append(f'<span class="ln">{html.escape(ln, quote=False)}</span>')
+            prev = body_lines[i - 1] if i else ""
+            tokens = (make_pdf.two_row_tokens(prev)
+                      if (make_pdf.is_text(prev) and make_pdf.is_chord_line(prev)
+                          and re.search(r"[^\W\d_]", lyric_text(ln))) else ())
+            timing = lyric_timing_attrs(ln, meter, tokens, native=True)
+            out.append(f'<span class="ln"{timing}>{html.escape(ln, quote=False)}</span>')
             continue
 
         # Lift each chord (and "^", shown as the customary lead-sheet "/"
@@ -183,8 +290,9 @@ def render_pre_interactive(body_lines):
         # so the chord stays glued above the syllable it belongs to instead
         # of drifting away from it.
         lyric, floats, pos = [], [], 0
+        tokens = inline_tokens(ln)
         for (spaces_before, left, label), m in zip(
-                layout_floating(inline_tokens(ln)), matches):
+                layout_floating(tokens), matches):
             lyric.append(html.escape(ln[pos:m.start()], quote=False))
             if spaces_before:
                 lyric.append(" " * spaces_before)
@@ -197,7 +305,7 @@ def render_pre_interactive(body_lines):
         lyric.append(html.escape(ln[pos:], quote=False))
 
         out.append(
-            f'<span class="ln has-float"><span class="ln-anchor">'
+            f'<span class="ln has-float"{lyric_timing_attrs(ln, meter, tokens)}><span class="ln-anchor">'
             f'{"".join(floats)}</span>{"".join(lyric)}</span>')
     return "".join(out)
 
@@ -247,7 +355,7 @@ def render_interlude_interactive(tokens):
     return " ".join(pieces)
 
 
-def render_converted_interactive(body_lines):
+def render_converted_interactive(body_lines, meter, *, time_tabs=False):
     """Rendering for a song with inline [Chord]/^ notation anywhere (see
     make_pdf.has_inline_chords / s["converted"]): a non-monospace,
     proportional-font layout sharing make_pdf's classify_converted_rows()
@@ -258,20 +366,22 @@ def render_converted_interactive(body_lines):
     too, so the page never flips between two rendering styles mid-song —
     exactly like make_pdf.render_converted_body for the PDF."""
     out = []
-    for kind, data in classify_converted_rows(body_lines):
+    for kind, data in classify_converted_rows(body_lines, separate_native=True):
         if kind == "blank":
             out.append('<p class="pf-bl"></p>')
-        elif kind == "pair":
+        elif kind in ("pair", "native-pair"):
             tokens, lyric = data
-            out.append(f'<p class="pf">{render_prop_interactive(tokens, lyric)}</p>')
+            timing = lyric_timing_attrs(lyric, meter, tokens, native=kind == "native-pair")
+            out.append(f'<p class="pf"{timing}>{render_prop_interactive(tokens, lyric)}</p>')
         elif kind == "interlude":
-            out.append(f'<p class="pf-plain">{render_interlude_interactive(data)}</p>')
+            beats = chord_row_beats(" ".join(data), meter)
+            out.append(f'<p class="pf-plain"{timing_attrs(beats)}>{render_interlude_interactive(data)}</p>')
         elif kind == "tab":
-            out.append(render_tab_interactive(data))
+            out.append(render_tab_interactive(data, meter if time_tabs else None))
         elif kind == "prose":
-            out.append(render_prose_interactive(data))
+            out.append(render_prose_interactive(data, meter))
         else:
-            out.append(f'<p class="pf-plain">{html.escape(data, quote=False)}</p>')
+            out.append(f'<p class="pf-plain"{lyric_timing_attrs(data, meter)}>{html.escape(data, quote=False)}</p>')
     return "".join(out)
 
 
@@ -400,11 +510,9 @@ def song_page(s, filenames, prev_s, next_s, songs):
 </div>
 <div class="autoscroll-controls" role="group" aria-label="Derulare automată" hidden>
 <button type="button" class="autoscroll-toggle" aria-pressed="false">▶ Derulare automată</button>
-<div class="autoscroll-speed-controls">
-<label for="autoscroll-speed">Viteză</label>
-<input id="autoscroll-speed" type="range" min="1" max="100" step="1" value="20"
-       aria-describedby="autoscroll-speed-value">
-<output id="autoscroll-speed-value" for="autoscroll-speed">20 px/s</output>
+<div class="autoscroll-tempo-controls">
+<label for="autoscroll-tempo">Tempo</label>
+<select id="autoscroll-tempo"></select>
 </div>
 <span class="autoscroll-status" role="status"></span>
 </div>
@@ -420,9 +528,34 @@ def song_page(s, filenames, prev_s, next_s, songs):
 </body></html>"""
 
 
+def repeat_bars(block):
+    """Draw a counted stanza or section as a single pass between repeat bars."""
+    lines = block.lines
+    if not block.count or block.count < 2:
+        return lines
+    sung = [i for i, line in enumerate(lines) if make_pdf.is_text(line)
+            and not make_pdf.is_chord_line(line) and re.search(r"[^\W\d_]", lyric_text(line))]
+    if not sung:
+        return lines
+
+    lines = list(lines)
+    if block.kind == "verse":
+        heading = lines[0].strip()
+        match = VERSE.fullmatch(heading)
+        if match and match["repeat"]:
+            lines[0] = heading[:match.start("repeat")].rstrip() + (":" if heading.endswith(":") else "")
+    first, last = sung[0], sung[-1]
+    lines[first] = "||: " + lines[first]
+    if first and make_pdf.is_text(lines[first - 1]) and make_pdf.is_chord_line(lines[first - 1]):
+        lines[first - 1] = "    " + lines[first - 1]
+    lines[last] += " :||" + (f" ×{block.count}" if block.count != 2 else "")
+    return lines
+
+
 def render_song_body(song):
     """Render expanded song sections while preserving the original body."""
     renderer = render_converted_interactive if song["converted"] else render_pre_interactive
+    meter = song_meter(song)
     tag = "div" if song["converted"] else "pre"
     cls = ' class="pf-body"' if song["converted"] else ""
     parts, pending = [], []
@@ -433,32 +566,39 @@ def render_song_body(song):
         while pending and make_pdf.is_text(pending[-1]) and not pending[-1].strip():
             pending.pop()
         if pending:
-            parts.append(f'<{tag}{cls}>{renderer(pending)}</{tag}>')
+            parts.append(f'<{tag}{cls}>{renderer(pending, meter)}</{tag}>')
             pending.clear()
 
     for block in expand_refrains(song["body"]):
+        lines = repeat_bars(block)
         if block.kind not in ("chorus", "section") or (
                 block.kind == "section" and not block.section):
-            pending.extend(block.lines)
+            pending.extend(lines)
             continue
         flush()
         label = (block.section or "refren").capitalize()
         if block.key:
             label += f" {block.key}"
-        if block.count and block.count != 1:
-            label += f" ×{block.count}"
+        description = label + (f" ×{block.count}" if block.count and block.count != 1 else "")
+        marks_chord_repeat = lines is block.lines and block.count and block.count > 1
+        if lines is block.lines:
+            label = description
+        if marks_chord_repeat:
+            parts.append(f'<span hidden{timing_attrs(0, [(0, 0)])}></span>')
         if block.kind == "section":
-            if len(block.lines) == 1 and isinstance(block.lines[0], make_pdf.ProseLine):
-                lines = [make_pdf.ProseLine(f"{label}: {block.lines[0]}")]
+            if len(lines) == 1 and isinstance(lines[0], make_pdf.ProseLine):
+                lines = [make_pdf.ProseLine(f"{label}: {lines[0]}")]
             else:
-                lines = [f"{label}:", *block.lines]
-            parts.append(f'<{tag}{cls}>{renderer(lines)}</{tag}>')
-            continue
-        parts.append('<section class="chorus" aria-label="' + label + '">'
-                     f'<div class="chorus-label">{label}</div>'
-                     f'<{tag}{cls}>{renderer(block.lines)}</{tag}></section>')
+                lines = [f"{label}:", *lines]
+            parts.append(f'<{tag}{cls}>{renderer(lines, meter, time_tabs=True)}</{tag}>')
+        else:
+            parts.append('<section class="chorus" aria-label="' + description + '">'
+                         f'<div class="chorus-label">{label}</div>'
+                         f'<{tag}{cls}>{renderer(lines, meter)}</{tag}></section>')
+        if marks_chord_repeat:
+            parts.append(f'<span hidden{timing_attrs(0, [(0, block.count)])}></span>')
     flush()
-    return '<div class="song-body">' + "".join(parts) + '</div>'
+    return f'<div class="song-body" data-meter="{meter[0]}/{meter[1]}">' + "".join(parts) + '</div>'
 
 
 def book_stats(songs):

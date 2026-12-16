@@ -834,7 +834,6 @@ Refren:
 [C]Și visăm cu ^sufletul în [G]munți  ^
 [C]Asta e nu [C7]ai ce-i face, [F]alții mama [Fm]nu mai face
 [C]Și așa ca [G]noi nu sunt prea [C]mulți.  ^
-
 [Am]Veseli toți tră^im doar clipa [F]când ne mato^lim
 [C]Și visăm la ^bere și la [G]țuici (țuici, ^țuici)
 [C]Căci asta e nu [C7]ai ce-i face, [F]alții mama [Fm]nu mai face

@@ -111,10 +111,11 @@ la fiecare modificare și le publică pe site.
   Distinge variantele cu un număr, de exemplu `Refren 1:` și `Refren 2:`.
   Ca să cânți Refrenul 2 urmat de Refrenul 1, scrie `Refren 2` și apoi
   `Refren 1`, fiecare pe rândul său.
-- Adaugă `x2`, `x3` etc. după nume și numărul variantei, ca în
-  `Refren 2 x2` sau `Bridge x2:`. HTML-ul afișează secțiunea o dată cu
-  indicația `×2`. Numărul scris la reluare are prioritate asupra celui din
-  definiție.
+- Adaugă `x2`, `x3` etc. după numărul strofei sau numele secțiunii, ca în
+  `1. x2`, `Refren 2 x2` sau `Bridge x2:`. În HTML, versurile respective
+  apar între bare de repetiție (`||:` și `:||`). Două treceri sunt implicite
+  pentru aceste bare, iar trei treceri se văd ca `:|| ×3`. Numărul de
+  treceri scris la reluare are prioritate asupra celui din definiție.
 
 Cu un singur refren și fără trimiteri la el, site-ul îl afișează după
 fiecare strofă, inclusiv ultima. Dacă ai trimiteri la refren sau mai multe
@@ -131,11 +132,17 @@ Markdown-ul și PDF-ul afișează trimiterile în forma compactă.
 Pe fiecare pagină de cântec, **Derulare automată** stă lângă butoanele de
 transpunere, sau sub ele pe ecrane înguste, înaintea versurilor. Controalele
 rămân accesibile în partea de sus în timpul derulării. Butonul pornește sau
-pune pe pauză derularea. Pagina avansează în salturi de câte un rând de vers
-cu acordurile lui și stă nemișcată între salturi. Viteza medie (1–100 px/s)
-determină pauza dintre salturi și se salvează în browser separat pentru
-fiecare cântec, fiind aceeași în toate listele. Nu pornește singură la
-redeschidere și se oprește la finalul paginii, la derulare manuală sau când
+pune pe pauză derularea. Pagina începe să avanseze când lectura trece de
+mijlocul zonei vizibile a cântecului. De acolo, derularea aduce următorul
+rând cu acordurile lui la acel reper. La reluări, pagina așteaptă până când
+lectura trece de pasajul repetat. Alege un tempo de la Largo la Presto. Valoarea inițială este
+Andante. Pentru derulare, fiecare marcaj de acord, inclusiv `/` care
+reia acordul anterior, ocupă o măsură. Acordurile legate prin `=`
+împart o măsură, iar un vers fără marcaje primește o măsură. Site-ul
+folosește măsura din nota cântecului sau 4/4 când aceasta lipsește. Regula
+se aplică și intro-urilor și pasajelor scrise doar cu acorduri. Browserul
+memorează tempo-ul pentru fiecare cântec, inclusiv când îl deschizi din altă
+listă. Derularea se oprește la finalul paginii, la derulare manuală sau când
 schimbi fila.
 
 Verificări: `python -m unittest discover -s tools -p test_html_refrains.py`

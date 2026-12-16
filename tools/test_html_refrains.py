@@ -119,11 +119,11 @@ class RefrainTests(unittest.TestCase):
         intro = expand_refrains(song['body'])[0].lines[0]
         self.assertIsInstance(intro, make_pdf.ProseLine)
         self.assertEqual(intro, '`Am` `G` `C` `Dm` `E` `E`')
-        self.assertEqual(render_song_body(song).count('<span class="prose">Intro:'), 2)
+        self.assertEqual(render_song_body(song).count('<span class="prose" data-beats="24">Intro:'), 2)
         transposed = make_pdf.transpose_song(song, 'Bm')
         self.assertEqual(transposed['body'][0], 'Intro: `Bm` `A` `D` `Em` `F#` `F#`')
         self.assertEqual(render_song_body(transposed).count(
-            '<span class="prose">Intro: <span class="ch" data-chord="Bm">Bm</span>'), 2)
+            '<span class="prose" data-beats="24">Intro: <span class="ch" data-chord="Bm">Bm</span>'), 2)
 
     def test_bridge_references_do_not_disable_the_automatic_refrain(self):
         lines = ['One', '', 'Refren:', 'Sing', '', 'Bridge:', 'Cross over', '',
@@ -142,6 +142,56 @@ class RefrainTests(unittest.TestCase):
         self.assertEqual(rendered.count('data-chord="G"'), 2)
         self.assertEqual(rendered.count('class="chorus"'), 2)
         self.assertEqual(song, before)
+
+    def test_derulare_times_the_intro_and_lyrics_but_skips_explanatory_notes(self):
+        body = ['Intro: C G', '', make_pdf.TabLine('E|--0--|'),
+                make_pdf.ProseLine('Notă despre ritm.'), '1.', 'C G',
+                'Am venit să colindăm', '', 'Refren:', '[Am]Cântăm a[G]cum', '',
+                '2.', 'Colinde', '', 'Refren']
+        for converted in (False, True):
+            with self.subTest(converted=converted):
+                rendered = render_song_body({'converted': converted, 'body': body})
+                self.assertIn('data-meter="4/4"', rendered)
+                self.assertEqual(re.findall(r'data-beats="(\d+)"', rendered),
+                                 ['8', '8', '8', '4', '8'])
+                if not converted:
+                    self.assertRegex(rendered, r'data-chord-row>.*?</span><span class="ln" data-beats="8"')
+
+    def test_derulare_reads_the_meter_and_counts_marked_beats(self):
+        body = [make_pdf.ProseLine('Notă: Acordaj standard, măsura 3/4.'),
+                'Scurt', '[C]Cân^tăm a[G]cum ^', '[C]Mai ^cântăm']
+        for converted in (False, True):
+            with self.subTest(converted=converted):
+                rendered = render_song_body({'converted': converted, 'body': body})
+                self.assertIn('data-meter="3/4"', rendered)
+                self.assertEqual(re.findall(r'data-beats="([^"]+)"', rendered), ['3', '12', '6'])
+        rendered = render_song_body({'converted': True, 'body': [
+            make_pdf.ProseLine('Măsura: 6/8'), '[C]Cân^tăm a[G]cum ^']})
+        self.assertIn('data-meter="6/8"', rendered)
+        self.assertIn('data-beats="12"', rendered)
+
+    def test_derulare_quick_chord_changes_share_a_measure(self):
+        body = ['Măsura 3/4', '[C]Cân^=[G]=[C]tăm']
+        rendered = render_song_body({'converted': True, 'body': body})
+        self.assertEqual(re.findall(r'data-beats="([^"]+)"', rendered), ['6'])
+
+    def test_derulare_repeats_a_progression_written_as_an_intro_note(self):
+        body = [make_pdf.ProseLine('Intro x2: `C` `G`'), '[C]Cântăm']
+        rendered = render_song_body({'converted': True, 'body': body})
+        self.assertEqual(re.findall(r'data-beats="([^"]+)"', rendered), ['8', '4'])
+        self.assertEqual(re.findall(r'data-repeat-marks="([^"]*)"', rendered), ['[[0,0]]', '[[0,2]]'])
+
+    def test_derulare_translates_counted_sections_and_locates_existing_repeat_bars(self):
+        body = ['1.x2', 'C G', 'Am venit', '', 'Refren x2:', '[Am]Cântăm acum', '',
+                'Refren x3', '', '2.', '[E]Te găsesc ||: în [G]prag :||']
+        for converted in (False, True):
+            with self.subTest(converted=converted):
+                rendered = render_song_body({'converted': converted, 'body': body})
+                self.assertNotIn('1.x2', rendered)
+                self.assertIn(':|| ×3', rendered)
+                marks = re.findall(r'data-repeat-marks="([^"]*)"', rendered)
+                self.assertEqual(marks, ['[[0,0],[8.0,2]]', '[[0,0],[4.0,2]]',
+                                         '[[0,0],[4.0,3]]', '[[4.0,0],[8.0,2]]'])
 
     def test_actual_carols_and_stable_storage_identity(self):
         songs = make_pdf.parse(str(Path(__file__).parent.parent / 'Caiet-chitara.md'))[1]
@@ -164,6 +214,12 @@ class RefrainTests(unittest.TestCase):
         eleanor = by_title['Eleanor Rigby']
         self.assertEqual([b.key for b in refrains(eleanor['body'])], ['1', '2', '2', '1', '2'])
         self.assertIn('vocea a II-a', render_song_body(eleanor))
+        balada = render_song_body(by_title['Balada fulgerată de vânt'])
+        self.assertEqual(re.findall(r'data-beats="([^"]+)"', balada)[:6],
+                         ['20', '12', '20', '12', '20', '12'])
+        self.assertIn('data-repeat-marks="[[12.0,2]]"', balada)
+        self.assertEqual(balada.count('data-repeat-marks="[[0,0]]"'), 6)
+        self.assertEqual(balada.count('data-repeat-marks='), 12)
         song = by_title['Seara de Crăciun']
         before = copy.deepcopy(song)
         page = song_page(song, build_song_filenames(songs), None, None, songs)
