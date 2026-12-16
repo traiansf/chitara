@@ -26415,16 +26415,16 @@ Refren:
 [Dm]Unde-i Împă^ra[G]tul Au ^între[Am]ba^at
 [Dm]Și I^rod a[G]tuncea [F]mult s-a [G]mâni[Am]at  ^
 
-[Dm]Magii au ^plecat [G]Pe I^rod lă[Am]sâ^ând
+[Dm]Magii au ple^cat [G]Pe I^rod lă[Am]sâ^ând
 [Dm]Steaua ^lumi[G]nând și [F]calea [G]ară[Am]tând  ^
 
-[Dm]Venind la ^Iisus [G]Ei s-au ^bucu[Am]ra^at
+[Dm]Venind la Ii^sus [G]Ei s-au ^bucu[Am]ra^at
 [Dm]Lău^dând pe [G]Domnul [F]și s-au [G]închi[Am]nat  ^
 
 [Dm]Aur au a^dus [G]Smirn-au ^închi[Am]na^at
 [Dm]Și tă^mâie [G]scumpă [F]Celui [G]Preaî[Am]nalt  ^
 
-[Dm]Ingerii ^cântau [G]Păstori ^fluie[Am]ra^au
+[Dm]Ingerii cân^tau [G]Păstori ^fluie[Am]ra^au
 [Dm]Cerul ^și pă[G]mântu-n[F]treg se [G]vese[Am]leau  ^
 
 [Dm]Astăzi toată ^lu[G]mea Se ^bucu[Am]ră^ă
