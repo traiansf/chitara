@@ -29047,25 +29047,25 @@ E|------------------------------------------------------------------------------
 **Ukulele:** Dm 2210 · C 0003 · Gm 0231 · F 2010
 
 ```text
-[Dm]  Trei crai ^de la ^răsă[C]rit
+[Dm]  Trei crai ^de la ^răsă[F]rit
 [C]Spre stea [Gm]au că[Dm]lăto^rit
-[F]  Și-au mers ^după [Dm]cum ci[C]tim
+[F]  Și-au mers [C]după [Dm]cum ci[F]tim
 [C]Până [Gm]la Ie[Dm]rusa^lim.
 
-[C]  Aco^lo când ^au a[F]juns
+[C]  Aco^lo când [F]au a^juns
 [F]Steaua [C]lor li [Dm]s-a as^cuns
-Și le-a [Dm]fost a [C]se plim[Dm]ba
-[C]Prin ora^aș a [Dm]între^ba
+Și le-a [Dm]fost a ^se plim[C]ba
+[C]Prin ora[Gm]aș a [Dm]între^ba
 
-[Dm]  Unde ^s-a năs^cut zi[C]când
+[Dm]  Unde ^s-a năs^cut zi[F]când
 [C]Un crai [Gm]mare [Dm]de cu^rând
-[F]  Și-au mers ^până [Dm]au stă[C]tut
+[F]  Și-au mers [C]până [Dm]au stă[F]tut
 [C]Und-e[Gm]ra prun[Dm]cul năs^cut
 
-[C]  Și cu ^toți s-au ^bucu[F]rat
+[C]  Și cu ^toți s-au [F]bucu^rat
 [F]Pe Hris[C]tos da[Dm]c-au a^flat
-Cu da[Dm]ruri s-au [C]închi[Dm]nat
-[C]Ca la u^un ma[Dm]re-mpă^rat.
+Cu da[Dm]ruri s-au ^închi[C]nat
+[C]Ca la u[Gm]un ma[Dm]re-mpă^rat.
 ```
 
 #### Trei păstori
