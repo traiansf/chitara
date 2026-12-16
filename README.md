@@ -95,22 +95,38 @@ O listă proprie se tipărește cu
 PDF-urile nu sunt în depozit: un workflow GitHub Actions le reconstruiește
 la fiecare modificare și le publică pe site.
 
-## Refrene și derulare în HTML
+## Secțiuni și repetiții
 
-Site-ul evidențiază refrenele marcate cu `Refren:`, `R:` sau `Chorus:` și
-le afișează după fiecare strofă, inclusiv ultima. O linie goală delimitează
-refrenul și strofele; sunt recunoscute și strofele numerotate pe un rând
-separat (`1.`, `2.`). Pentru repetarea după fiecare vers, folosește
-`Refren (după fiecare vers):`. Acordurile de deasupra unui vers rămân
-împreună cu el, iar acordurile din refrenele adăugate se pot transpune.
+- Scrie `Intro:`, `Refren:`, `Bridge:` sau `Outro:` înaintea acordurilor
+  și versurilor secțiunii. Primul rând poate sta și după `:`.
+  Pentru un intro instrumental scris ca succesiune de acorduri, pune
+  indicația în afara blocului `text`, cu fiecare acord între apostroafe
+  inverse, ca în `` Intro: `C` `G` `Am` `F` ``. Pentru o secțiune
+  de tabulatură, pune titlul pe un rând chiar înaintea blocului `tab`.
+- Încheie secțiunea cu un rând gol sau cu un alt marcaj de secțiune.
+  Desparte și strofele cu un rând gol ori numerotează-le pe rânduri separate
+  (`1.`, `2.`).
+- Pentru reluare, scrie același nume fără `:` pe un rând separat.
+  Lasă un rând gol între o strofă și grupul de trimiteri la refren.
+  Distinge variantele cu un număr, de exemplu `Refren 1:` și `Refren 2:`.
+  Ca să cânți Refrenul 2 urmat de Refrenul 1, scrie `Refren 2` și apoi
+  `Refren 1`, fiecare pe rândul său.
+- Adaugă `x2`, `x3` etc. după nume și numărul variantei, ca în
+  `Refren 2 x2` sau `Bridge x2:`. HTML-ul afișează secțiunea o dată cu
+  indicația `×2`. Numărul scris la reluare are prioritate asupra celui din
+  definiție.
 
-Indicațiile `Refren` și `Refren x2` sunt înlocuite cu textul refrenului;
-`x2` rămâne o indicație de interpretare. Refrenele deja scrise nu se adaugă
-încă o dată. Dacă există mai multe refrene diferite, se folosesc trimiterile
-explicite (`Refren 1`, `Refren 2`), fără a presupune o ordine. Transcrierile
-fără delimitări între strofe și refren rămân ca în sursă până la standardizare.
-Toate repetările sunt generate numai în HTML; Markdown-ul și PDF-ul păstrează
-forma compactă.
+Cu un singur refren și fără trimiteri la el, site-ul îl afișează după
+fiecare strofă, inclusiv ultima. Dacă ai trimiteri la refren sau mai multe
+refrene, site-ul urmează ordinea scrisă în cântec. Pentru un cântec în care
+refrenul apare după fiecare vers, adaugă în afara blocului de versuri nota
+„Refrenul se repetă după fiecare vers.” Intro-ul, bridge-ul și outro-ul se
+reiau la trimiterile lor.
+
+În HTML, acordurile rămân transpozabile și în secțiunile reluate.
+Markdown-ul și PDF-ul afișează trimiterile în forma compactă.
+
+## Derulare în HTML
 
 Pe fiecare pagină de cântec, **Derulare automată** stă lângă butoanele de
 transpunere, sau sub ele pe ecrane înguste, înaintea versurilor. Controalele

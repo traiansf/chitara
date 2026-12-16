@@ -14,7 +14,7 @@ Titlurile de mai sus duc la culegerile scanate. Sub titlul fiecărui cântec sun
 
 **Cum citești un cântec:** acordurile stau pe rândul de deasupra versului, deasupra silabei pe care se schimbă. Sub titlu sunt digitațiile tuturor acordurilor din cântec, pentru chitară și pentru ukulele: în `Am x02210`, cifrele sunt tasta apăsată pe fiecare coardă, de la coarda groasă la cea subțire, `0` e coarda liberă, iar `x` o coardă care nu se cântă. Toate digitațiile sunt adunate și în [anexa de la sfârșit](#anexă-dicționar-de-acorduri), după [indexul pe artiști](#index-pe-artiști). Un cântec lung trece pe două coloane: se citește întâi coloana din stânga.
 
-**Semnele de deasupra versului:** `/` — același acord, lovit din nou (o bătaie în plus, sau o vocală ținută pe mai multe lovituri); `(G7)` — acord opțional, se cântă sau nu, după gust; `N.C.` — fără acord; `riff`, `Solo` — pasaj instrumental. În text, `R:` marchează refrenul, iar `||: … :||` un pasaj care se repetă: de două ori, sau de câte ori scrie după el (`×3`). La unele cântece, intro-ul sau un riff e scris ca tabulatură.
+**Semnele de deasupra versului:** `/` — același acord, lovit din nou (o bătaie în plus, sau o vocală ținută pe mai multe lovituri); `(G7)` — acord opțional, se cântă sau nu, după gust; `N.C.` — fără acord; `riff`, `Solo` — pasaj instrumental. În text, `Refren:` introduce refrenul, iar `Refren` îl reia. Aceeași notație se folosește pentru `Intro`, `Bridge` și `Outro`. Semnele `||: … :||` delimitează un pasaj care se repetă de două ori sau de câte ori scrie după el (`×3`). La unele cântece, intro-ul sau un riff e scris ca tabulatură.
 
 **Măsura și bătaia:** dacă nu sunt menționate explicit la un cântec, se presupune măsura 4/4 și bătaia standard de folk: jos-jos-sus-sus-jos-sus (JJSSJS) — timpul 1 jos (lovitura accentuată, pe care se schimbă de obicei acordul), timpul 2 împărțit jos-sus, timpul 3 împărțit sus-jos, timpul 4 sus (o mișcare rapidă ce leagă natural măsura de următoarea). E aceeași bătaie cunoscută internațional ca „D DU UDU” (jos-jos-sus-sus-jos-sus), una dintre cele mai răspândite bătăi din muzica pop și acustică — vezi [explicația în engleză](https://bmusician.com/blog/guitar-strumming-patterns-for-beginners/) (pagina n-are ancore; caută „Pattern 4 – Down-Down-Up-Up-Down-Up”, în secțiunea *Basic Guitar Strumming Patterns Every Beginner Should Learn First* — aceeași bătaie apare mai jos și sub numele *the Island Strum*).
 
@@ -787,6 +787,7 @@ Am uitat c-ai să [G]vii [D]
 Când nu te-așteptăm să [C]vii
 Totul pare acum fi[D]resc
 M-am născut să te iu[G]besc [D]
+
 Refren:
 [G]Nu, nu vreau lacrimi, [Em]nu
 Nu vreau patimi, [C]nu
@@ -796,6 +797,7 @@ Am să te petrec ră[G]zând [D]
 Nu vreau patimi, [C]nu
 La plecarea ta cu[D]rând
 Am să te petrec ră[G]zând [D]
+
 [G]Știu, știu că trebuie să [Em]pleci
 Să-ți sărut buzele [C]reci
 Lacrimile nu-mi a[D]jung
@@ -804,7 +806,8 @@ Astăzi nu mai știu să [G]plâng [D]
 Visul meu de mult pro[C]mis
 Rândul ce l-am aștep[D]tat
 Ai venit și ai ple[G]cat [D]
-Refren 2X
+
+Refren x2
 ```
 
 #### Alții mama nu mai face
@@ -846,7 +849,10 @@ Păi [F]este iarnă [Fm]dar murim de [C]cald  ^
 [Am]În noi pălin^cuța cântă-a[G]cum  ^
 [F]Și ne spune [G]baftă și drum [C]bun.  ^
 
-Refren + /Și așa ca noi nu sunt prea mulți./ x3
+Refren
+
+Outro:
+/Și așa ca noi nu sunt prea mulți./ x3
 ```
 
 #### Amintire cu haiduci
@@ -904,19 +910,23 @@ Refren x2
 [Em]Ai venit, ai venit
 [D]Ploaie cu zenit
 [Am]Ne-ai adus ne[B7]mărginirea [Em]nouă
+
 Refren:
 [G]Praguri [D]către asfin[Bm]țit
 [G]Eul [D]meu ne-nlocu[Bm]it
 [G]Bine [D]astăzi c-ai ve[Bm]nit
 Ca un [Em]nor,
 [Am]Ai venit ca un [Em]nor
+
 [Em]Lacrimă, lacrimă
 [D]Las-o-n urma ta
 [Am]Spala-ți pașii [B7]azi cu bucu[Em]rie
 [Em]De-o să pleci
 [D]Sau rămâi pe veci
 [Am]Numai dragos[B7]tea noastră o [Em]știe
+
 Refren
+
 [Em]Amintiri, amintiri
 [D]Zâmbete de miri
 [Am]Tu necău[B7]tata mea din [Em]rouă
@@ -952,7 +962,6 @@ O o o [C]Mâine,
 [C]  Voi urca iar în [Dm]creastă
 [Dm]  Amintirile mă [F]cheamă  ^
 [G]  Mâine ^vesel iar voi [C]fi  ^
-
 O o o [C]Mâine,
 [C]  voi porni înspre [Dm]tine
 [Dm]  Să-ți trezesc în amin[F]tire ^
@@ -1016,12 +1025,14 @@ Refren x2:
 [G]Cu trei glonti la [D]rădăcină
 [D]Și-are-un murg de ^patru ani
 /[G]Care [A]mușcă din [D]dușmani/ x2
+
 Refren x2
 
 [D]Si-are frați de ^cruce șapte
 [G]Ce-au supt sânge[D]le cu lapte
 [D]Și nu-i pasă ^de nimic
 /[G]Andri [A]Popa [D]cel voinic. / x2
+
 Refren x2
 ```
 
@@ -1039,7 +1050,7 @@ Refren x2
 [C]  Rău mă ^dor ochii mă ^doo^oo[F]or
 De dure[G]rea frunze[C]lor. ^
 
-R:
+Refren:
 Și mă [Am]duc (si ma ^duc) și iar mă [G]duc (si iar ma ^duu[F]uc)
 Până [G]la izvor sub [C]nuc ^
 Și mă [Am]fac (si ma ^fac) și iar mă [G]fac (si iar ma ^faa[F]ac)
@@ -1151,7 +1162,7 @@ Prin [C]văi și chei, (prin ^văi și chei) Bu[Em]cegii mei  (Bu^cegii mei)
 Și [Em]simt pe că^pri^ori tăcuți  ^
 Pă[C]zindu-se (pă^zindu-se)  ui[Em]tați de zei (ui^tați de zei)
 
-R:
+Refren:
 Par[D]fumul florilor de [Em]colț
 Te-n[D]deamnă pe stâncă să [Em]sui
 Pe [D]Brană, pe jnepeni, pe [Em]Colți,
@@ -1166,7 +1177,7 @@ U[C]șor s-a dus (u^șor s-a dus) în[Em]spre apus (în^spre apus)
 [Em]Liniștea ^  mă înfi^oară  ^
 A[C]colo sus, (a^colo sus) în[Em]spre apus (în^spre apus)
 
-R2:
+Refren 2:
 S-a[D]ud izvorul clipo[Em]cind
 Și [D]vântul ce adie ali[Em]nare
 Și [D]stele pe boltă se a[Em]prind
@@ -1195,11 +1206,13 @@ Nici [D]focul (nici ^focul)  ^  nu l-am ui[Em]tat.  ^
 [C]Când de bani [D]nevoie aveam
 [G]Desfăceai [Em]ușor batista
 [C]Și-mi dădeai [D]cât îți ceream
+
 Refren:
 [G]Am greșit prea [Em]mult bunico
 [C]Sufletul îmi [D]este greu
 [G]Dar tu m-ai iertat [Em]știu bine
 [C]Fiindcă tu mă [D]ierți mereu
+
 [G]Cum de am [Em]uitat bunico
 [C]Și am fost [D]atât de rău
 [G]N-am aprins [Em]o lumânare
@@ -1208,7 +1221,9 @@ Refren:
 [C]Și-asta nu e [D]cel mai rău
 [G]Am uitat până [Em]și locul
 [C]Unde e mor[D]mântul tău
+
 Refren
+
 [G]Lacrimile-mi [Em]umplu ochii
 [C]Când în vis mă-[D]mbratisezi
 [G]Mi-este atât de [Em]dor de tine
@@ -1217,7 +1232,10 @@ Refren
 [C]Și-am să fac un [D]legământ
 [G]Și-am să-ți pun o [Em]lumânare
 [C]Și floare pe [D]mormânt
-Refren 2X +
+
+Refren x2
+
+Outro:
 [G]Mă ierți bu[Em]nico [C]mă ie[D]rți
 ```
 
@@ -1340,6 +1358,7 @@ Pașii tăi neobosiîi îi se scurg
 Ca-ntr-un vis născut din foc
 Tu, călător fără noroc,
 Ți-ai revarsat toată privirea spre trecut.
+
 Refren x2
 
 Când iubirea s-a sfârsit, ai gonit
@@ -1347,6 +1366,7 @@ Când iubirea s-a sfârsit, ai gonit
 Zi de zi te-a măcinat
 Dorul de ea neîncetat
 Și-abia când ai ajuns pe munte ai uitat.
+
 Refren x2
 
 Tinerețea ta o străbați
@@ -1450,8 +1470,7 @@ Căci așa e sus la [G]munte
 Pe la cele Șapte [D]Scare
 Căci așa e sus la [G]munte
 
-Refren:
-
+Refren 1:
 [G]  Căci numai la ca[C]bană
 [C]  O chitară poți s-as[G]culți
 [G]  Și-o fată minu[D]nată
@@ -1469,7 +1488,7 @@ Căci așa e sus la [G]munte
 Și faci ciorbă în i[D]bric
 Căci așa e sus la [G]munte
 
-Refren
+Refren 1
 
 [G]  Ai lăsat în jos o^rașul,
 [G]  Ai lăsat civili[D]zația
@@ -1483,7 +1502,7 @@ Căci așa e sus la [G]munte
 Ești în gară cu ruc[D]sacul
 Și-o pornești din nou la [G]munte
 
-Refren:
+Refren 2:
 /[G]  Grăbește, pleacă [C]trenul
 [C]  Se vede-un nor de [G]fum
 [G]  Muntele te-aș[D]teaptă
@@ -1662,7 +1681,7 @@ Pun [A]flori în coro[D]ni[A]ță
 [Dm]  Se sărută [F]până mor
 [C]  Și-și fac voia [Dm]ochilor.
 
-Refren:
+Refren 1:
 [Dm]  Adă bade [F]ziua spusă,
 [C]  Să mă văd la [Dm]tine dusă,
 [Dm]  și să nu mai [F]ducem dor,
@@ -1681,21 +1700,24 @@ Refren 2:
 [Dm]  Se sărută [F]până zac,
 [C]  Voia ini[Dm]mii și-o fac.
 
-Refren + Refren 2
+Refren 1
+Refren 2
 
 [Dm]  De-as știi bade [F]c-ai veni,
 [C]  Ziua-ntreagă-aș [Dm]hăuli
 [Dm]  As hăuli [F]seara în prag
 [C] Ca să vezi cât [Dm]mi-ești de drag
 
-Refren + Refren 2
+Refren 1
+Refren 2
 
 [Dm]  De-aș stii bade [F]c-ai veni
 [C]  Drumul ți l-aș [Dm]pietrui
 [Dm]  De-aș știi bade [F]c-ai pleca
 [C]  Drumul ți l-aș [Dm]fereca
 
-Refren + Refren 2
+Refren 1
+Refren 2
 ```
 
 #### Copil hoinar
@@ -1759,7 +1781,6 @@ De [C]moarte [F]eu nu [G]am ha^bar
 Și [G]de a[F]ceea [C]cânt. Cum ^măi? A^șa
 
 Refren:
-
 [C]Iodlări ^iodlări, [G]iodlărilări ^io
 [G]Iodlări ^iodlări, [F]iod[C]lărilări ^io
 [C]Iodlări ^iodlări, [G]iodlărilări ^io
@@ -1872,7 +1893,7 @@ EȘti visul ce-mi dădea fiori
      G
 EȘti dragostea ce nu mai vine.
 
-R:
+Refren:
 Dacă vrei să pleci
 Privește-n noaptea grea
 Amintește-ți tu
@@ -1946,7 +1967,7 @@ De ce oare zilele se scurg?
 De ce-i soare roșu în amurg?
 De ce mor oamenii pe rând?
 De ce îmi stai mereu în gând?
-R:
+Refren:
    G    D   C   D
 De ce îmi stai mereu în gând?
 
@@ -2017,7 +2038,7 @@ Cu[Am]rând va fi o noapte [Dm]lungă
 Iu[Am]bita mea vino la [Dm]mine
 Te aș[E]tept să vii de Anul [Am]Nou.
 
-Refren (x2):
+Refren x2:
 [Am]Râd și plâng și te [Dm]strig delirând
 E [G]soare e ploaie e [C]cald și e vânt
 Din [Am]somn mă trezesc și tre[Dm]sar speriat
@@ -2320,6 +2341,7 @@ Acolo unde nu mai e cuvânt
 Și sângele începe brusc să fiarbă
 Să cad asupra ta ca trunchiul frânt
 Și-n dragoste să ne-mbrăcăm în iarbă
+
 Refren
 
 Și să miroși a soare și-a trifoi
@@ -2330,12 +2352,14 @@ Refren
 Să trăncănim un soi de amănunte
 Din cele ce pe buze mai rămân
 Când se arată ploaia dinspre munte
+
 Refren
 
 Și să uităm și noi într-adevăr
 De forma noastră peste clai rămasă
 Și tu sa-ți aranjezi zburlitul păr
 Privindu-te în luciul blând de coasă
+
 Refren
 ```
 
@@ -2551,7 +2575,7 @@ Să-i întâl[G]nesc pe cei ce m-au năs[C]cut./ x2
 [Dm]  Raza ^ta-mi coboară-n [Am]cale  ^
 [E]  Mai fru^mos ca-ntr-o po[Am]veste  ^
 
-Refren (x2):
+Refren x2:
 [Dm]  Tu floare de [Am]colț
 [E]  Minune sub [Am]bolți
 [Dm]  Fragedă [Am]stea
@@ -2629,7 +2653,7 @@ Tradăti de frunziș, cu puii uciși.
 [D]Sus e ^cerul, ^largă-i ^lumea
 [A]Bine ^c-a-nfrun[D]zit pă[A]du[D]rea.  ^
 
-R:
+Refren:
 [D]Hai, [D7]hai, [G]hai, hai, di[D]hai, dihai
 [A]Pe sub flori mă [D]legănai, [A7]   [D]
 
@@ -2656,7 +2680,7 @@ SĂ poți trăi curat așa cum ai visat
 În armonia lumii-ntregi
 Pe acest pământ etern nu-i loc pentru infern
 Tu frate al meu mă înțelegi?
-R:
+Refren:
 C      D
 Hai să ne imaginăm
      G                Em
@@ -2692,7 +2716,7 @@ Mă [G]cheamă un ^munte spre [G7]care a[C]lerg
 Un [C]munte pe ^care nu [F]știu a-l nu[C]mi
 Dar [G]care, sunt ^sigur că-l [G7]voi cu[C]ceri.
 
-R:
+Refren:
 Căci am ple[C]cat de-a^casă [F]din copilă[C]rie
 [C]Călărind va^goane în sens [G]inter[G7]zis (iolari)
 [C]Contro^lorul (sus) [F]fără să mă [C]știe (jos)
@@ -2835,6 +2859,7 @@ Refren
 [Dm]Fă mai [F]cald ^să [C]nu mai ^înghe[Dm]țăm. [C] [Dm]/ x2
 
 Refren
+
 [Dm]Și-am a^juns ^a[C]colo ^toți o [Dm]fo^or^ță
 [Dm]Și-ntr-o [F]scur^tă [C]clipă ^de ră[Dm]gaz [C] [Dm]
 /[Dm]Am a[F]prins ^a [C]tine^reții [Dm]to[C]o[Dm]rță
@@ -2862,7 +2887,6 @@ Mi s-a spus c-am fost născut
 Eu și muntele ne-am vrut
 
 Refren:
-
 Fiindcă muntele îmi place
 Este rupt din viața mea
 Și-am simțit că-n mine zace
@@ -3095,7 +3119,7 @@ Se prefac în lacrimi azi
 FĂră voie plec privirea
 Nici să plâng nu am curaj.
 
-R1:
+Refren 1:
 Râde lumea și nu știe
 CĂ sunt hohote ce ard
 Nu vreau nimeni trist să fie
@@ -3111,13 +3135,13 @@ Nu sunt vorbe ce se scurg
 N-am crezut că voi rămâne
 Doar un suflet în amurg.
 
-R2:
+Refren 2:
 Și în zâmbete de gheață
 Îmi schimb visele de ieri
 Și-am să știu de-acum în viață
 Cum să semăn dar păreri.
-R1:
-...
+
+Refren 1
 ```
 
 #### Învață de la toate
@@ -3175,7 +3199,7 @@ Sursa: Caiet cabană RO, p. 158
 
 ```text
 P1213212
-R:
+Refren:
        C                         Am
 Iubesc ploile, iubesc cu patimă ploile
        F                      G
@@ -3293,7 +3317,7 @@ De ochii dragi
          G
 Pe care îi iubesc.
 
-R:
+Refren:
 Lavinia, o da
 Tu ai plecat din viața mea
 Lavinia, o da
@@ -3351,6 +3375,7 @@ Iubit de toți dar blestemat
 Dar, și așa mulți te iubesc
 Izvoarele ți le-ngrijesc
 Și viața lor ți-o dăruiesc.
+
 Refren x2
 ```
 
@@ -3407,7 +3432,7 @@ oo[G]o Să mă-nalț u^șor,
 oo[F]o Aș fi vrut iz^voare
 [G] Și păduri în ^soare.
 
-Refrenx2:
+Refren x2:
 [C]  Stelele să-mi ^stea,
 oo[G]o Lângă tâmpla ^grea,
 oo[F]o Să aud cum ^cade
@@ -3423,8 +3448,10 @@ oo[G]o Să vă fi du^rut
 oo[F]o Când moare un ^brad
 [G] Și stelele ^cad.
 
-Refren xn
+Refren
 ```
+
+La final, refrenul se poate repeta de mai multe ori.
 
 #### M-a ținut mama acasă
 
@@ -3600,7 +3627,7 @@ Sursa: Caiet cabană RO, p. 159 · [tabulaturi.ro](https://www.tabulaturi.ro/aco
      F                      C
 Odată, într-o pădure-am sărutat un izvor.
 
-R:
+Refren:
     C   G     F        C
 Na, na, na, na, na ...
 
@@ -3634,7 +3661,7 @@ Am cunoscut odată o mică blondă
 Nu pot dormi deloc căci mica blondă
 MĂ urmărește pas cu pas neîncetat.
 
-R:
+Refren:
   G              Em            C
 Da, da te iubesc micuța mea
      D         G        Em       C      D
@@ -3673,7 +3700,6 @@ Scân[C]teie afară
 [Dm]Și iarna [E]e soli[Am]tară.  ^
 
 Refren:
-
 Tu ești [G]visul meu alb
 În [C]care mă-mbrac
 În mi[Dm]resme de crin și de [Am]liliac
@@ -3718,7 +3744,7 @@ Refren x2
 **Ukulele:** D 2220 · G 0232 · A 2100
 
 ```text
-Refren:
+Refren 1:
  D
 Hei, hei, hei, lei, lei, lei, lei, lei
  G      A          D
@@ -3741,7 +3767,7 @@ Niște fiare, sfori și-o carte,
 Să citești ceva din ea,
 Mi-a spus, multe vei afla.
 
-Refren
+Refren 1
 
 Iar în zori chiar am pornit
 Și prin vai m-a tăvălit,
@@ -3756,7 +3782,7 @@ Orașu-i ca de furnici.
 Mamă unde am ajuns,
 Ochii i-am închis și-am spus.
 
-Refren
+Refren 1
 
 Și apoi m-am agățat
 De un capăt înnodat,
@@ -3771,9 +3797,9 @@ Cruce-ntruna mi-am făcut,
 Mamă, cum de am scăpat,
 Mai ușor e la scăldat.
 
-Refren
-Refren2:
+Refren 1
 
+Refren 2:
 Hei, hei, hei, lei, lei, lei
 Munții mei frații mei
 Hei, hei, hei, lei, lei, lei
@@ -3788,8 +3814,10 @@ Cu un munte și-o chitară,
 Și de-mi vine să cânt bine
 Hai strigați acum cu mine:
 
-Refren
-Refren2 +
+Refren 1
+Refren 2
+
+Outro:
 Ne simțim ca niște zmei,
 Doamne suntem niște zmei.
 Hei, hei.
@@ -3946,7 +3974,7 @@ Pe piscu-nalt al marelui destin
 Poteca noastră duce înspre munte
 EȘti zeul meu deci ție mă închin.
 
-R:
+Refren:
 El: Vino iubita mea pe Caraiman (- Iubitul meu)
     Dm      G        C         Am
 In vârf de munte să ne logodim
@@ -4010,8 +4038,7 @@ Spre piscul înalt al marelui destin
 Poteca noastră duce înspre munte
 Esti zeul meu deci ție mă închin
 
-Refren B:
-
+Refren 1:
 Dm G C Am
 Vino iubita mea pe Caraiman
 Dm                G         C    Am
@@ -4021,7 +4048,7 @@ Mireasa mea să fi în acest an
 Dm  E Am
 Și fericiți în munte să trăim.
 
-Refren F:
+Refren 2:
 Du-mă iubitul meu pe Caraiman
 În vârf de munte să ne logodim
 Mireasa ta să fiu în acest an
@@ -4059,7 +4086,9 @@ Atâtor ani trecuți fără de rost
 Unindu-ne e unica izbândă
 Și să uităm că prea triști noi am
 fost.
-Refren B + Refren F
+
+Refren 1
+Refren 2
 ```
 
 #### O nouă viață
@@ -4128,7 +4157,6 @@ Că mâine [F]am să urc în [G]tren
 [C]Plec la [Am]drum ca un ciu[F]dat ne[G]bun
 
 Refren:
-
 Dar ce mă [C]fac, o, [Am]mamă, bi[F]letu-i [G]scump
 Nașu-i un [C]drac, o, [Am]mamă, și [F]cere [G]mult
 Să-i vin de [C]hac, o, [Am]mamă, e [F]tare [G]greu
@@ -4184,7 +4212,7 @@ Ochii verzi să nu-i iubești
 CĂ ei sunt înșelători
 Și te fac să îi adori.
 
-R:
+Refren:
 Am                      Dm
 Prima mea iubire, prima amăgire
     E                 Am             E
@@ -4363,7 +4391,6 @@ Ochi albastri de mărgean
 O păpușă pusă-n geam.
 
 Refren x2:
-
 Am
 Păpușa aceasta
               G
@@ -4443,9 +4470,9 @@ Sursa: Caiet cabană RO, p. 128 · [tabulaturi.ro](https://www.tabulaturi.ro/aco
 
 **Ukulele:** Am 2000 · Dm 2210 · G 0232 · C 0003 · E 4442 · A 2100
 
-```text
 Karma
 
+```text
 1.
        Am               Dm
 MĂ întorc cu gândul la tine
@@ -4460,7 +4487,7 @@ Mi-e inima arsă de-ntunericul mut
        Dm      Am          E     Am       A
 CĂci sunt în capcană ca un deținut.
 
-R:
+Refren:
      Dm           G
 Te rog, iubito rămâi
      C                Am
@@ -4584,7 +4611,7 @@ Se-așterne noaptea peste noi
                C           G
 SĂ-ntoarcem timpul înapoi.
 
-R:
+Refren:
    C               Am
 SĂ-ntroacem timpul înapoi !
 
@@ -4677,7 +4704,6 @@ Refren
 [G]Ne-am privit și ne-am iubit[Am]
 
 Refren:
-
 /A[Am]lungă somnul, gându^rile [F]rele,
 Și [G]toate îndoielile-^or să [Am]piară
 De [Am]ce nu crezi în cânte^cele [F]mele
@@ -4732,6 +4758,7 @@ Că [Dm]viața mă-ndeamnă să nu ^uit că mi-e dat
 să [Am]mori
 
 Refren x2
+
 Am ră[F]mas fără [G]glas (fără glas)
 Bun ră[Dm]ma - as  [Am]
 ```
@@ -4806,19 +4833,23 @@ Te-am întrebat "Mergi la Predeal?", priveai ca un copil pe geam, n-ai auzit
 Pe culoar geamul coborât, iar părul ți-adia în vânt lung despletit
 Te-am întrebat de mergi cu noi, mai este-un loc pentru-amândoi dar ai tăcut
 Și în cântece de chitară amândoi în aceeași gară am coborât
+
 Refren
 
 Păream un cuplu fericit, iar verile ni le-am dorit fără sfârsit
 Credeam că dragostea va fi, un tren ce nu se va opri la infinit
 Și ne simteam tot mai aproape, și ne-o doream eternitate dragostea
 Și ne doream o gară a noastră, o gară ce să-nsemne acasă el și ea
+
 Refren
 
 Dar ti-am vazut zambetul șters, nu a fost greu am înțeles că s-a sfârsit
 Și pentr-o clipă am crezut că pot tristețea să-mi ascund și am zâmbit
 De-atunci în fiecare vară, aștept doar un peron o gară, doar un tren
 Un tren ce dragostea îl cere, un tren ce are-ntârziere an de an
+
 Refren
+
 Îmi amintesc era-ntr-o vară, o dimineață, o zi banală într-o gară
 Un tren ce dragostea îl cere, un tren ce are-ntârziere an de an
 ```
@@ -4842,7 +4873,6 @@ Peste [C]munți și peste [Am]ape
 eu tre[F]cea[G]am
 
 Refren:
-
 Totu-i [F]drum, numai [G]drum
 Ce cu[C]vinte pot să-ți [Am]spun
 Peste [F]ziuă, peste [G]noapte
@@ -4904,7 +4934,6 @@ Căci peste noi adie vântul,
 Și drumul pare o poveste...
 
 Refren:
-
      C
 Dar, tropa trop spre cabană
 Cu-n rucsac și-o chitară
@@ -5110,7 +5139,6 @@ Haiducul haiducilor
 Păunașul codrilor
 
 Refren x2:
-
 A                    Bm
 Port căciulă de-astrahan
 A                   Bm
@@ -5174,7 +5202,7 @@ Toți se uită lung la tine
       D
 Eu te las rămâi cu ei.
 
-R:
+Refren:
 E târziu să mă-înțelegi
 Te rog mult nu plânge când dansezi
 Nu plânge când dansezi.
@@ -5219,12 +5247,14 @@ Nu te teme, n-ai să [C]uiți
 Nu te teme, n-ai să [C]cazi
 [C]Vino, vino, [C7]nu te [G]pripi
 Și amandoi ne vom [C]iubi
+
 Refren 1:
 [C]Noaptea-i se[F]nină, de vise [C]plină
 Vino la [G7]mine, iubita [C]mea.
 Refren 2:
 [C]Pădurea-i [F]plină de că[C]rări
 Urci [G7]ușor, apoi co[C]bori
+
 [C]Vino, vino, [C7]hai între [G7]stânci
 Nu te teme, nu-ți dau [C]brânci.
 [C]Vino, vino, [C7]hai între [G7]flori
@@ -5269,7 +5299,7 @@ Te [C]voi păstra în gând me[Am]reu, în gând mereu, voi [F]fi mereu cu [G]ti
 Iar [C]cel ce va veni a[Am]poi, veni apoi, pe [F]munte tu să-l [G]duci, tu să-l duci
 Vă [C]voi veghea pe amân[Am]doi, pe amândoi, pe [F]creste de-ai să-l [G]u[C]urci.  [Am]  [F]  [G]
 
-Refren2:
+Refren 2:
 Să [C]nu vă destrămați u[Am]șor vă destrămați
 Voi [F]vise pe po[G]teci  (pe poteci)
 În [C]amintirea [Am]munților, a munților
@@ -5299,7 +5329,7 @@ Spre cer
 Spre un vârf ce mi-l ascunde înserarea
 Cu tainic văl de ceață și mister.
 
-R1:
+Refren 1:
        G           D          C         D
 .Privesc în jur total nedumerit
 La bulgării de umbră ce se prăval în hău
@@ -5313,7 +5343,7 @@ Ce-mi face drumul să pară mai ușor
 Nici nu mai simt că lacrimile-mi curg
 De dorul tău mă cred nemuritor.
 
-R2:
+Refren 2:
 .Te simt aici aproape lângă mine
 Ai locul tău sub umărul meu stâng
 Și tot vorbind în gândul meu cu tine
@@ -5345,7 +5375,7 @@ De ce mă faci să plâng acum
           E            Am
 Când e un simplu rămas bun?
 
-R:
+Refren:
  Am    Dm
 Voi suferi, voi suferi
   G             C
@@ -5391,7 +5421,6 @@ Meteorologul iubirii a murit
 Nu mai sunt busole, totul a pierit.
 
 Refren:
-
   Am      Dm    G        C
 Bărcile plutesc numai au milă
 Dm            E7         Am
@@ -5469,8 +5498,9 @@ Să mergi să te-ngropi în noaptea adâncă
 Te rog să mă-nveți că nu pot schimba
 Destinul ce-ți pune în cale o stâncă.
 
-Refren x2 +
+Refren x2
 
+Outro:
 /Nu pot să-l iubesc deși l-am iubit./ x3
 ```
 
@@ -5492,7 +5522,7 @@ Sună, sună, sună telefonul
 Eu ridic receptorul
 vocea ți-o ascult...
 
-R:
+Refren:
 Dacă mă gândesc - bis
 Cred că te iubesc -bis
 Dacă nu gândim
@@ -5727,7 +5757,7 @@ Sursa: Cărticica Karban, p. 205
 [D]Să văd [G]chip frumos,
 [A]Drag și lumi[D]nos./ x2
 
-Refren:
+Refren 1:
 [D]Au, i[G]nima mea,
 [A]Șe ți-o făcut [D]dragostea!
 [D]Că eu [G]cât trăiesc,
@@ -5738,21 +5768,21 @@ Refren:
 [D]Te zării la [G]lumânare,
 [A]Năcăjîtă [D]tare./ x2
 
-Refren
+Refren 1
 
 /[D]Dac-aș ști că [G]di la mine,
 [A]Vine năca[D]zul la tine,
 [D]Aș cân[G]ta mereu,
 [A]Tot de dragul [D]teu./ x2
 
-Refren
+Refren 1
 
 /[D]Dac-aș ști că [G]nu-i așa,
 [A]As sta tot la [D]ușa ta,
 [D]Ca vreau [G]să trăiesc
 [A]Cu șine iu[D]besc./ x2
 
-Refren x2:
+Refren 2 x2:
 /[D]Au, i[G]nima mea, măi
 [A]Șe frumoasă-i [D]dragostea!
 [D]Că eu [G]cât trăiesc,
@@ -6034,7 +6064,7 @@ E||------------------------||
 1. /[Am]Ș-am iubit o [Dm]ardelean[Am]că
 O [E7]moldovean[Am]că și-o [E7]prahovean[Am]că/ x2
 
-Refren:
+Refren 1:
 [Dm]Dar în ciuda tuturor
 [C]Am să iubesc pâna mor
 [F]Chiar de m-oi certa cu cine[E7]va
@@ -6049,19 +6079,19 @@ Refren:
 2. Satu' întreg și lumea toată
 Mă vorbește pentr-o fată
 
-Refren
+Refren 1
 
 3. Mi-a zis tata într-o seară
 S-o las pe Leana, că mă omoară
 
-Refren
+Refren 1
 
 4. Prahoveanca e frumoasă
 e fumoasă, și de casă
 Moldoveanca-i furioasă,
 și nu se lasă, da, nu se lasă
 
-Refren:
+Refren 2:
 [Dm]Dară ardeleanca mea
 [C]M-a-nvățat ce-i dragostea
 [F]Și nu pot să mă despart de [E7]ea
@@ -6087,7 +6117,7 @@ Pă[D]rea un vechi cas[Em]tel
 Și-o [Em]ceată de ți[C]gani nomazi
 Au [D]poposit la [Em]el.
 
-R:
+Refren:
 [Em]la la la la [C] la
 la la [D] la la la la [Em] la la la
 [Em]la la [C]la la la
@@ -6143,33 +6173,36 @@ A[D]dio, dragul [Em]meu.
 /[Dm]  Și-o țigancă [Am]  frumușică
 [E]  Mi-a ghicit pe [Am]sub [E]cas[Am]tani/ x2
 
-Refren1:
+Refren 1:
 /[Dm]Țigăncușă ești frumoasă,
 [Am]Țigăncușa mea
 [E]  Te iubesc și [Am]nu te [E]pot ui[Am]ta, Hei... / x2
 
-Refren2 x2: La-rai-ra...
+Refren 2 x2: La-rai-ra...
 
 [Am]Țigăncușă [E]ești frumoasă
 [E]Și știi bine [Am]să ghicești
 /[Dm]Și cu ochii [Am]tăi cei negri
 [E]  Pe oricine [Am]cu[E]ce[Am]rești /x2
 
-Refren1 x2 + Refren 2
+Refren 1 x2
+Refren 2
 
 [Am]Trece vara, [E]vine iarna,
 [E]Pleacă șatra [Am]de țigani
 /[Dm]Și cu ea plea[Am]că țiganca
 [E]Ce-am iubit-o [Am]sub [E]cas[Am]tani./ x2
 
-Refren1 x2 + Refren 2
+Refren 1 x2
+Refren 2
 
 [Am]Trece iarna, [E]vine vara
 [E]Vine șatra [Am]de țigani
 /[Dm]Țigăncușa [Am]mea frumoasă
 [E]  A fugit cu [Am]alt [E]ți[Am]gan.../ x2
 
-Refren1 x2 + Refren2 x4
+Refren 1 x2
+Refren 2 x4
 ```
 
 Notă: Ritm liber, care accelerează și încetinește după simț. Acompaniament cu bass alternativ:
@@ -6187,19 +6220,23 @@ Notă: Ritm liber, care accelerează și încetinește după simț. Acompaniamen
 [E]Te-aș iubi dar nu știu [A]vorba.
 [A]Trandafir de la Moldova,
 [E]Te-aș iubi dar nu știu [A]vorba.
+
 Refren:
 [A]Luncă-i luncă, iarba-i verde,
 [E]Ce-am iubit nu se mai [A]vede,
 [A]Ce-a fost verde s-a [D]uscat,
 [E]Ce-am iubit s-a spulbe[A]rat.
+
 [A]Trandafir moldovenesc,
 [E]Te-aș iubi dar nu-ndraz[A]nesc, mai.
 [A]Trandafir moldovenesc,
 [E]Te-aș iubi dar nu-ndraz[A]nesc, mai.
+
 [A]Trandafir de la Bacău,
 [E]Vino să te iubesc [A]eu, mai.
 [A]Trandafir de la Bacău,
 [E]Vino să te iubesc [A]eu, mai.
+
 [A]Trandafir din Dorohoi,
 [E]Să ne iubim amân[A]doi, mai!
 [A]Trandafir din Dorohoi,
@@ -6224,13 +6261,13 @@ Notă: Măsura 2/4.
 [Dm]Un țigan cântă cu foc din[Am]tr-o vioară
 [E]De cu zori și până ce se [Am]la[E]să [Am]seara.
 
-Refren1:
+Refren 1:
 [Am]Trec țiganii, [E]trec,
 [E7]Se duc și pe[Am]trec
 [A7]Trec țiganii, [Dm]nu se mai opresc
 [E]Dar ei se iu[Am]besc.
 
-Refren2 x2:
+Refren 2 x2:
 [A7]La lai lai la la lai lai
 [Dm]La lai lai la la lai
 [G]La lai lai la la lai lai
@@ -6247,21 +6284,19 @@ Refren2 x2:
 [Dm]Caii pasc la iarbă verde [Am]liniștiți,
 [E]Iar țiganii cântă și sunt [Am]fe[E]ri[Am]ciți.
 
-Refren1 x2
+Refren 1 x2
 
-Refren3:
-
+Refren 3:
 Se-a[A7]ude o vioară
 Se-a[Dm]ude un țambal
 Se-a[G]ude vocea caldă
 A [C]unui lăutar
-
 Se-a[Am]ude o vioară
 Se-a[Dm]ude un arcuș
 Se-a[E]ude glasul dulce
 Al [Am]unui [E]țigă[Am]nuș
 
-Refren2 x2
+Refren 2 x2
 ```
 
 #### Uiuiui brădui
@@ -6344,7 +6379,6 @@ E regele dacilor: Iancu Avram
 Lumină de neam.
 
 Refren:
-
     Dm         Am          Dm
 Din Vidra pan’ la cer, din Țebea pân’ la
 Am
@@ -6399,6 +6433,7 @@ Pe ochii lui ninge...
 Acum nu mai are nici oaste nici cal
 Și Iancu se stinge din traiul real
 Devine ARDEAL!
+
 Refren
 ```
 
@@ -6427,13 +6462,14 @@ Iu[G]bire [D]sau du[Em]rere  ^
 E [G]din stră[D]buni ve[Em]nit  ^
 Și [G]ce-i stră[D]bun nu [Em]piere.  ^
 
-Refren:
+Refren
 
 [Em]  E [G]timpul [D]să-nțe[Em]legem  ^
 Is[G]tori[D]a de [Em]mâine  ^
 E [G]timpul [D]să-nțe[Em]legem  ^
 Ca [G]pâinea [D]naște [Em]pâine ^
-Refren:
+
+Refren
 ```
 
 #### Colindul mâinilor truditoare
@@ -6444,9 +6480,9 @@ Refren:
 
 **Ukulele:** C 0003 · G 0232 · F 2010 · Am 2000
 
-```text
 A.PĂunescu V.Socaciu
 
+```text
 1.
      C                                                G
 Colindăm aceste aspre mâini, la mulți ani și soare
@@ -6455,7 +6491,7 @@ Vouă făcătorilor de pâini mâini nemuritoare.
 Colindăm în era cu atom la mulți ani și soare
 Floarea mâinii fiecărui om mâini nemuritoare.
 
-R:
+Refren:
  G                     F   G      Am     G      F     G
 Voi ce-ați învățat a construi la mulți ani și soare
 G                          F                  G       C
@@ -6492,7 +6528,6 @@ Aduc cu ei sărutul libertății
 Și-al permanenței ce răsună-n cânt
 
 Refren:
-
  F                    C
 Când auzi de chiu și vai
  A               Dm
@@ -6785,8 +6820,7 @@ Să mă în[C]torc [Bm]'na[Em]poi
 M-ați jude[D]cat, condam[Am]nat,
 Dar cine [C]sun[Bm]teți [Em]voi?
 
-Refren:
-
+Refren 1:
 Căci timpul vostru s-a [G]scurs  [D]  [Em]
 În umbra marelui [G]urs  [D]  [Em]
 Dar ghearele v-au ră[C]mas
@@ -6809,8 +6843,7 @@ Mă-ncreme[C]ne[Bm]ște-n [Em]loc
 Ce-am aștep[D]tat, ce-am vi[Am]sat
 Nimic nu [C]s-a [Bm]schim[Em]bat
 
-Refren:
-
+Refren 2:
 Dar dați-mi viața n-a[G]poi  [D]  [Em]
 Ce-am risipit pentru [G]voi  [D]  [Em]
 Uitând de tot și de [C]voi
@@ -6837,39 +6870,48 @@ Astăzi [C]doare să[G]rutul pe o[D]braz
 spre [F]brazda noastră mile[C]nara,
 reânviat țăran ro[G7]mân
 și fa[F]catorule de [C]tara...
+
 [C]Într-un pridvor cu busuioc
 ascu[F]te briciul pus la [C]grinda,
 peste-un lighean muiat la [G7]foc
 tu bărbie[F]rește-te-n og[C]linda
+
 Refren:
 [C]Ai [G]colindat ce-ai col[C]indat
 prin [F]lumea [G7]veșnic frigu[C]roasa,
 a[G]cum bine-ai venit în [C]sat
 mai [F]cald e [G7]totuși pe [C]acasă.
+
 [C]Te-așteaptă brazda s-o-nfloresti
 și [F]grajdul să-l îndesi cu [C]vite
 și vechi colinde româ[G7]nești
 te [F]mustra, parcă pără[C]site...
+
 [C]Țăran român, Măria Ta,
 să nu [F]lași câmpul tău să mo[C]ară,
 ți-au dat strămoșii ce [G7]lucra,
 cu mâi[F]nile-au făcut o [C]tara
+
 [C]Da iute briciul pe curea
 și [F]bărbierește-te de-a rân[C]dul,
 ca vezi ca azi e ziua [G7]ta,
 care du[F]rează cât pă[C]mântul
+
 [C]La cimitir, pe la cei duși,
 co[F]boară-n zori și te în[C]chină,
 să ungi țâțânile la [G7]uși,
 deschide [F]geamul spre lu[C]mina,
+
 [C]Repara gardul putrezit,
 da [F]coama calului prin [C]mâna,
 și ca să simți ca ai [G7]venit
 [F]sleiește apa din fân[C]tâna
+
 [C]Și nu uita, din când în când,
 să [F]mai și mori cum se cu[C]vine,
 în toți urmașii renăs[G7]când,
 cum [F]toți strămoșii sunt în [C]tine
+
 [C]Țăran român, Măria Ta,
 în[F]dreaptă cai ce se strâmb[C]ară,
 prin tine tara va [G7]dură,
@@ -6893,7 +6935,7 @@ Luați-vă-n brațe copiii ca pe strașnice arme
 Doamne a toată Moldova, nu ne-am făcut de rușine
 Sufletul nostru te cheamă are nevoie de tine.
 
-R:
+Refren:
      C                G
 Ridică-te ștefane și vezi-ți fiii!
       F           G    C       G
@@ -7004,7 +7046,6 @@ A
 De dorul munților
 
 Refren x2:
-
  G        A
 Tron în Apuseni
 D         Bm
@@ -7079,6 +7120,7 @@ Ca si-atunci când pun un car pe roți
 Plânge tainic sângele în moți
 Că ei știu ca roțile de car
 Fac si ele parte din calvar
+
 Refren
 
 Și oricât s-ar învârti frumos
@@ -7090,6 +7132,7 @@ Dacă vrei să mai exiști cândva
 Pune aicea resedința ta
 Între cei mai aprigi pământeni
 Vii Zamolxes iar în Apuseni
+
 Refren
 
 Și în cinstea ta părinte dac
@@ -7100,6 +7143,7 @@ Noi curat vom face sus în munți
 Vom sădi lumina fără greș
 Văruim cu floare de cireș
 Vai de Mureș, Criș si Arieș
+
 Refren
 
 Regăsi-vom aurul din Strei
@@ -7110,6 +7154,7 @@ Zeule al neamului bătrân
 Tu Zamolxes sfânt daco român
 Pune-ți iar senin între moți
 Unde-ești tu suntem aproape toți
+
 Refren
 
 Vine Doja cu oștenii lui
@@ -7120,6 +7165,7 @@ Din Brașov și până la Arad
 De la Târgu Mures pâna la Brad
 Din Tilișca până la Bihor
 Dulce fâlfâit de tricolor
+
 Refren
 ```
 
@@ -7437,7 +7483,7 @@ Pe piept aveai , bing-bang
       C
 Un trandafir , bing-bang.
 
-R:
+Refren:
 Și cântam și dansam
 Printre cruci ne legănam
 Pasărele ciripeau
@@ -7469,15 +7515,18 @@ Sursa: Cărticica Karban, p. 229
 [C]În cimi[G]tir, [C]bing-[G]bang
 [C]Pe piept av[G]eai, [C]bing-[G]bang
 [C]Un tranda[G]fir, [C]bing-[G]bang.
-R:
+
+Refren:
 [C]Și cân[G]tăm [C]și da[G]nsam
 [C]Printre [G]cruci [C]ne le[G]gănam
 [C]Păsă[G]rele [C]cân[G]tau
 [C]Cirip-[G]cirip, [C]crau-[G]crau.
+
 [C]Te-am mângâ[G]iat, [C]bing-[G]bang
 [C]Pe obră[G]jor, [C]bing-[G]bang
 [C]Din ochi îți ie[G]șea, [C]bing-[G]bang
 [C]Un viermi[G]șor, [C]bing-[G]bang.
+
 [C]Te-am săru[G]tat, [C]bing-[G]bang
 [C]Pe maxi[G]lar, [C]bing-[G]bang
 [C]Tu m-ai mu[G]șcat, [C]bing-[G]bang
@@ -7530,7 +7579,6 @@ Sursa: Cărticica Karban, p. 238
 [G]Repetentă [C]zău!
 
 Refren:
-
 [F]Eu nu merg la [C]Carolina
 [F]Nu mă duc, mă [C]duc la ea
 [F]Las-să vină [C]ea la mine
@@ -7703,19 +7751,23 @@ muzica/versuri: Melodia: "What shall we do to the drunken sailor?" · Sursa: Că
 [C]Ce facem cu studentul beat?
 [Dm]Ce facem cu studentul beat?
 [Am]Dimi[C]neata-n [Dm]zori.
+
 Refren:
 [Dm]Hooray and up she rises
 [C]Hooray and up she rises
 [Dm]Hooray and up she rises
 [Am]Early [C]in the [Dm]morning
+
 [Dm]Lasă-l că se trezește!
 [C]Lasă-l că se trezește!
 [Dm]Lasă-l că se trezește!
 [Am]Dimi[C]neata-n [Dm]zori.
+
 [Dm]Să-l stropim cu apa!
 [C]Să-l stropim cu apa!
 [Dm]Să-l stropim cu apa!
 [Am]Dimi[C]neata-n [Dm]zori.
+
 [Dm]Păi să-i dăm mai bine-o bere!
 [C]Păi să-i dăm mai bine-o bere!
 [Dm]Păi să-i dăm mai bine-o bere!
@@ -7830,18 +7882,24 @@ Sursa: Cărticica Karban, p. 196
 ```text
 [G]Cine-i născut în ia[C]nuarie, hai [D]sus, hai [D7]sus, hai [G]sus.
 [G]Cine-i născut în ia[C]nuarie, hai [D]sus, hai [D7]sus, hai [G]sus.
+
 Refren:
 [G]Să bea pa[D]harul [C]până la [D7]fund,
 [Em]Să bea pa[D]harul [C]până la [D7]fund,
 Stai [C]jos, stai [D]jos, stai [G]jos,
 Iți [C]mulțu[D]mim fru[G]mos.
+
 [G]Cine-i născut în fe[C]bruarie, hai [D]sus, hai [D7]sus, hai [G]sus.
 [G]Cine-i născut în fe[C]bruarie, hai [D]sus, hai [D7]sus, hai [G]sus.
+
 ...și tot așa,la rand, toate lunile anului...
+
 [G]Cine-i născut din [C]flori, hai [D]sus, hai [D7]sus, hai [G]sus.
 [G]Cine-i născut din [C]flori, hai [D]sus, hai [D7]sus, hai [G]sus.
+
 [G]Cine s-a renăscut [C]vreodat, hai [D]sus, hai [D7]sus, hai [G]sus.
 [G]Cine s-a renăscut [C]vreodat, hai [D]sus, hai [D7]sus, hai [G]sus.
+
 [G]Și cine-o să se nască [C]iar, hai [D]sus, hai [D7]sus, hai [G]sus.
 [G]Și cine-o să se nască [C]iar, hai [D]sus, hai [D7]sus, hai [G]sus.
 ```
@@ -8039,7 +8097,7 @@ Erai cu altul pe felie
 Mi-ai spus atunci ca sunt tip bine
 Și ai dansat numai cu mine.
 
-R:
+Refren:
 Felia mea, iubita mea, tu ești toată viața mea
 Felia mea iubita mea mor și nu te pot uita.
 
@@ -8091,8 +8149,7 @@ Ce-a venit ca să-mi ceară
 Să-și aprind-o țigară
 M-a văzut lăcrimând...
 
-Refren:
-
+Refren 1:
 Femei, femei, (asa...)
 E plină lumea de nebune, (da' cum.
 Cine v-a adus pe lume, (cine?)
@@ -8111,8 +8168,7 @@ gaboru' a zis râzând)
 "Wai, decât să-ți fie rău mai bine
 să-ți fie bine!" (al dracu' băi)
 
-Refren:
-
+Refren 2:
 Femei, femei, (ia zi bă ce)
 E plină lumea de nebune, (ei nu
 mai spune, frate)
@@ -8130,8 +8186,7 @@ Nu știți decât să vă-mbătați! (ia
 stai să te prind o dată beat să
 vezi tu care-i treaba...)
 
-Refren:
-
+Refren 3:
 Bărbați, bărbați,
 E plină lumea de ratați,
 De supărați și de-ncordați,
@@ -8165,7 +8220,7 @@ La școală când mergeam
                Am   E     Am
 Păream un mic hoinar.
 
-R:
+Refren:
  A7       Dm                  Am
 Hei, unde e gașca de altă-dată?
                         E
@@ -8280,11 +8335,13 @@ Versurile (aici modificate) însa sunt cât se poate de brutale:
 [F]I-un cadavru [G]ța[C]păn
 [C]Și un roi de [G]muș[C]te
 [F]Se înfrupta [G]zdra[C]văn
+
 Refren:
 [F]Bu[C]hu
 [F]Bu[C]hu
 [G]Cancer[C]u
 [G]Cancer[C]u (Sida, Sida-alte voci ca un ecou-)
+
 [C]Din cadavrul [G]ne[C]gru
 [F]Iese-un vierme [G]gal[C]băn
 [C]Și privind la [G]ste[C]le
@@ -8312,15 +8369,18 @@ Sursa: Cărticica Karban, p. 231
 Și Jean frizerul o [C]iubea,
 Jana a murit tubercu[D]loasa
 Și Jean la capul ei plân[G]gea.
+
 Refren:
 [No chord]Nu mai plânge Jane,[G]
 Plânsul e de [C]forma,
 Jeana nu e [D]moartă,
 Jeana se trans[G]forma.
+
 [No chord]Atârnata de-un cearceafu,[G]
 În sufrage[C]rie,
 Cădeau microbii de [D]ftizie,
 Cădeau încet, [G]treptat, treptatu.
+
 [No chord]Veni și ziua îngropării,[G]
 Veni și ziua cu-ngro[C]patu,
 Plangeau și caii de la [D]dricu,
@@ -8456,6 +8516,7 @@ Refren:
 C-o să mi [G]scoată un [Em]ochi și-o să-mi [C]spargă și [D]capul.
 Însa [G]eu, însa [Em]eu nu l-am [C]ascul[D]tat
 Și m-am [G]dus hei m-am [Em]dus să [C]beau un co[D]niac
+
 Refren
 ```
 
@@ -8531,14 +8592,13 @@ Dăm la maxim difuzoarele
 Toată lumea cântă-n cor cu noi
 La show...
 
-E Cm#
 Refren:
+E Cm#
 S-o facem lată
 Încă o dată
 Să bem cu toții
         B
 Până-n zori.
-
 S-o facem lată
 Încă o dată
 Să-ncerci de toate
@@ -8635,15 +8695,22 @@ Bău[E]tura e la [Am]noi!
 [Am]Când îl [Dm]ai îti [E]pare foarte [Am]mic
 [Dm]Când nu-l [Am]ai nu [E]valorezi ni[Am]mic.
 
-Refren 1 + 2
+Refren 1
+Refren 2
 
 [Am]Feri[Dm]cirea [E]n-o poți cumpă[Am]ra
 [Dm]Nici cu [Am]bani și [E]nici cu altce[Am]va
 [Am]Cânt și [Dm]nimeni [E]nu mă va o[Am]pri
 [Dm]Să dau [Am]glas tă[E]cerii ini[Am]mii.
 
-Refren x3+
+Refren 1 x3
 
+Outro:
+/Mai săraci, mai săraci,
+Mai săraci suntem ca voi
+Și ce dacă,
+Noi tot am venit la voi!/ x2
+Hei!
 ```
 
 #### Suzana
@@ -8691,8 +8758,9 @@ Refren x3
 
 **Ukulele:** Am 2000 · E7 1202 · Dm 2210 · E 4442
 
+Intro: `Am` (I)
+
 ```text
-Intro:  Am(I)
 [Am(I)]Stau într-o taverna, bag ca într-o cisterna
 [E(I)]Și mi-e rău de [Am(I)]mor
 [Am(I)]Frate, fă-mi un bine, sprijine-mă bine
@@ -8709,6 +8777,7 @@ Intro:  Am(I)
 [Dm(I)]Nu înțeleg ni[Am(I)]mic
 [Am(I)]Mese îmbâcsite, [Dm(I)]fete îmbătrânite
 [E(I)]Vreau acum să-ți [Am(I)]zic
+
 Refren:
 [Am]Trăiască [E7]berea în care ne-am năs[Am]cut
 Trăiască be[E7]rea ca tare ne-a du[Am]rut
@@ -8716,10 +8785,12 @@ Foaie verde și-o la[Dm]lea
 Fie pâinea cât de [Am]rea
 Chiar aici în tara [E]ta
 Tot ți-o fura ci[Am]neva
+
 [Am(I)]La o lumânare, un ziarist cu stare
 [E(I)]Pare inspi[Am(I)]rat
 [Am(I)]Se uita la mine, mâine o să scrie
 [E(I)]Că m-am îmbă[Am(I)]tat
+
 [Am(I)]Un doctor în istorie zace fără glorie
 [Dm(I)]Ca un cerșe[Am(I)]tor
 [Am(I)]Doamne, vin îndată căci [Dm(I)]te-am văzut aseară
@@ -8741,7 +8812,6 @@ Tot ți-o fura ci[Am]neva
 [C]După [Am]ce-am bă[F]ut un [G]rom.. ^ ^ ^
 
 Refren:
-
 /Un kil de [C]rom,   [Am]  [F]  [G]/ x2
 /Un kil de [C]rom sha[Am]rarara-[F]nanana[G]na../ x2
 
@@ -8962,9 +9032,11 @@ Să dove[C]desc putina forță
 Dar ce-am [G]făcut Și ce-a urmat,
 Pe mine [F]foarte
 [G]M-a mi[C]rat.
+
 Refren:
 Habar n-[F]aveam ca [G]pot
 Cât poate [C]Colț-ul 38.
+
 Cu vesta [G]anti-glonț pe ea
 Tot sân[F]gera,
 Tot lacrimă,
@@ -8983,7 +9055,8 @@ Amenin[C]ta ca o să tragă
 Dar ce-am [G]făcut și ce-a ieșit,
 Pe mine [F]foarte
 [G]M-a ui[C]mit.
-Refren:
+
+Refren
 ```
 
 #### Absurda ninsoare
@@ -9010,7 +9083,7 @@ Sunt legată de destin
 Ca o pasăre de noapte, stau ascunsă
 La întuneric mă înclin.
 
-R:
+Refren:
    G              D       G      D
 MĂ îngroapă absurda ninsoare
          D             G
@@ -9038,9 +9111,9 @@ E târziu să te întorci.
 
 **Ukulele:** Am 2000 · E 4442 · Dm 2210
 
-```text
 V Șeicaru
 
+```text
 1.
  Am          E            Am
 Actorul a ieșit în stradă
@@ -9051,7 +9124,7 @@ Era în haine de paradă
 E                     Am
 Ca Voievod peste un neam.
 
-R:
+Refren:
  Dm         Am     Dm         Am
 O, biet actor, o, biet artist
      Dm      Am      E              Am
@@ -9099,7 +9172,7 @@ Cu păr lung cu fața albă ca o floare de crin
 Ochii ei adânci și negri de curând m-au vrăjit
 I-am chemat în faptul serii dar sunt de neregăsit.
 
-R:
+Refren:
  C         Am       D          G
 Alo, alo , alo ...
 
@@ -9180,8 +9253,9 @@ Sursa: Caiet cabană RO, p. 108
 
 **Ukulele:** A 2100 · D 2220 · E7 1202 · C 0003 · E 4442
 
-```text
 Eugen Ionescu, Poesis
+
+```text
 1.
 A         D
 Aiurit și aburit
@@ -9191,7 +9265,7 @@ Cum eram eu mă iubeam
 În strachină nătâng
                  E7
 Împlântam piciorul stâng.
-R:
+Refren:
      D                 A
 Dar printre nori alergam ușor
                D
@@ -9227,6 +9301,7 @@ Ce l-a dus spre-un trăi lipsit de inter[Dm]dicții.
 Și în mocirla l-a lăsat
 Un alt be[E7]țiv în zdren[E]țe, ca toți [E7]pră[Am]pă[E7]di[Am]ții.
 [E7]Vai, ce păcat!
+
 Refren:
 [Am]Oh, demon [Dm]alcool,
 N-am amintiri, mi-e [E7]capul gol.
@@ -9239,6 +9314,7 @@ N-am amintiri, mi-e [E7]capul gol.
 [Dm]N-am amintiri, mi-e [E7]capul gol.
 [Am]Lipsit [Dm]de control,
 [E7]Sclav la demo[Am]nul [E7]al[Am]cool
+
 Înc-un [Am]vin ori gin,
 El bea ce putea,
 Spirt, țuică, sus pa[E]harul,
@@ -9372,7 +9448,6 @@ Numai unul din doi
 Va plăti amintirii
 Numai unul din noi
 Va ajunge la țărm.
-
 Numai unul din doi
 Va plăti amintirii
 Aripi smulse din trup
@@ -9434,7 +9509,7 @@ SĂ-ți dau îmbrățișarea mai vrei sau nu mai vrei
          B7             Em
 Și eu să cad în focul îmbrățișării tale.
 
-R:
+Refren:
 La margini te chem să fugim undeva
 CĂ Și sufletul meu e o mahala.
 
@@ -9477,7 +9552,7 @@ Hai, Manole, pune zid
 SĂ nu pot să-l mai deschid
 Hai îmbracă-mă în zid, zid greu.
 
-R:
+Refren:
  C
 Turla-mi soarbe capu-n ea
      Dm          Am
@@ -9532,7 +9607,7 @@ Eu din zid abia vă mai aud.
 [Am]  Orbecăind pe copci de [Dm]gheață
 [G]  Ca un stingher spre alt stin[C]ghe[E]er.
 
-R:
+Refren:
 [Am]  Primă[Dm]vară, care-ai [G]fost
 Nu ve[C]ni, n-ai nici un [Am]rost
 Poți să [Dm]pleci suntem [E]reci
@@ -9567,9 +9642,9 @@ Iarnă ni-i pe [Am]veci.  [E]
 
 **Ukulele:** C 0003 · G 0232 · Am 2000 · F 2010
 
-```text
 Valeriu Sterian
 
+```text
 1.
         C                G       Am
 Lasă-ți ochiul să privească în voie
@@ -9578,7 +9653,7 @@ Tot ce mâine ai putea să nu mai vezi
 Și ascultă ecoul durerii
 Coborât peste noi cu prea multe dovezi.
 
-R:
+Refren:
       F    C         G              Am
 Caută azi să te bucuri pentru toate
        F   C             G             C
@@ -9618,7 +9693,7 @@ Doar [C]umbre care-[B]ncet [Em]dispar.  ^
 [Am]  Deloc nu mi-e [Adim7]somn și-n [Adim/F#]loc să adorm[Em]
 În[C]cerc, cu [B]gândul, să te-a[Em]jung  ^
 
-Bridge
+Bridge:
 Se înseni[C]nează, [B]cerul, de[Em]parte  ^
 Ceata [C]dispare, [B]ruptă în fâ[Em]șii  ^
 Străzile-s [C]pustii, [B]dacă tu
@@ -9664,7 +9739,7 @@ Notă: Sună mai bine la poziții înalte. În strofe se pot ciupi corzile sau s
 [C]  Dar eu sunt [Em]flacără într-un [G7]cer străve[C]ziu
 /Ca [Dm]păsările [F]mort voi cântă[G7]ri mai greu decât [C]viu./ x2
 
-R:
+Refren:
 [C]  O[G7]chiul ar[C]zând
 [Dm]se hrănește din [F]cea[G7]ră
 [C]  Și face un [Em]strop de rouă fier[G]binte  ^
@@ -9703,6 +9778,7 @@ Refren:
 [G]Și vreau pe [D]veci [C]împre[D]ună să [G]fim
 [G]Azi te [D]ador, [C]azi te do[D]resc
 [G]Și spun cu [D]drag [C]lumii-ntregi [D]ca iu[G]besc.
+
 Refren
 ```
 
@@ -9714,8 +9790,9 @@ Refren
 
 **Ukulele:** C 0003 · F 2010 · G 0232 · B 4322
 
-```text
 G.ȚĂrnea /N.Alifantis
+
+```text
 1.
 C
 Prea multe păsări cardinale
@@ -9732,7 +9809,7 @@ LĂsând păpuși fără adresă
        G
 Pentru serbările din zori.
 
-R:
+Refren:
 E frumos, e prea frumos la tine-n suflet
 E târziu, e prea târziu la mine-n gând
 Împărtășim, împărtășim aceeași taină
@@ -9853,9 +9930,9 @@ Refren
 
 **Ukulele:** Am 2000 · Dm 2210 · E7 1202 · Em 0432 · B7 2322
 
-```text
 V.Șeicaru
 
+```text
 1.
    Am
 N-am venit de prea departe
@@ -9875,7 +9952,7 @@ Doar un gând să ne recheme
           B7           Em
 Voi fi iarăși lângă voi.
 
-R:
+Refren:
 Până când și până unde
 Se întâlnește stea cu stea?
 Un bilet de tren ascunde
@@ -9918,9 +9995,11 @@ Tot mai [Am]rău
 Cău[G]tând prin maha[F]lale
 Unde cei în zdrențe [C]dorm
 Un cul[G]cuș, un colț [F]de iarbă, un [C]subsol.
+
 Refren:
 [C]Lai la [Am]lai, lai la [G]lai la lai la lai, lai la [Am]lai,
 Lai la [F]lai la la la la [G]lai la la la la [C]lai.
+
 [C]Am venit să-mi iau o slujba
 Cu sa[Am]lariu în bacșiș,
 Dar nu [G]sunt oferte,
@@ -9929,12 +10008,15 @@ Doar un vino-ncoa-n ureche
 Cinstit vă [Am]spun
 Une[G]ori, când eram [F]singur,
 La ele aler[C]gam [G]lai la lai [F]la la [C]la la
-Refren:
+
+Refren
+
 [C]Zac c-un sloi de gheață în palton
 Cu ochii larg deschiși și [Am]sunt dus
 Unde [G]iarna nu te-atinge
 Chiar [C]atât de rău, nu p[Am]rea rău.
 Și [C]sunt dus
+
 [C]Un boxer sta prin gunoaie
 El ce luptă [Am]o iubea
 Și [G]prin gând îi umbla iară
@@ -9943,7 +10025,8 @@ Căderile multe la podea
 [C]Pân'ce urla pus pe [Am]plâns
 Uite [Am]plec eu, uite [C]plec eu
 Dar ră[F]mâne pumnul [C]strâns lai lai [G]lai lai [F]lai lai [C]lai lai
-Refren:
+
+Refren
 ```
 
 #### Cabana
@@ -10001,6 +10084,7 @@ O cabană in munți și părerea de rău
 Dulcea mea unde ești ? Unde e chipul tău ?
 Dintr-o casă de lemn într-un tron de ciment
 Și zăpezile-n munți care-aleargă absent
+
 Refren
 ```
 
@@ -10012,8 +10096,9 @@ Refren
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · Em 0432 · Am 2000 · D7 2223 · B7 2322
 
-```text
 V.Socaciu
+
+```text
 1.
       G            C           D            Em
 Prin lumină ascultați caii liberi fără șei
@@ -10030,7 +10115,7 @@ Caii sunt ca un colind
       Am        Em        D7
 Caii sunt nemuritori.
 
-R:
+Refren:
  G             C       G               Am       D7
 Prin lumină ascultați caii liberi fără șei
 Și de rouă rourați trec ușor ca niște zei.
@@ -10076,7 +10161,6 @@ De[C]seară să nu m-[F]aștepți
 De[G]seară n-am să [C]vin
 [C]Pentru două [F]vorbe
 [G]  La o cană cu [C]vin
-
 De[C]seară să [F]nu m-aștepți
 O, [G]nu, n-am să [C]vin
 [C]Pentr-un "Bună [F]seara"
@@ -10136,7 +10220,6 @@ M-am gândit să-i cer un număr
 Altfel nu se mai putea.
 
 Refren:
-
 G   D  C D
 Alo,alo,alo,alo,
 G   D  C D
@@ -10178,8 +10261,10 @@ Lângă pat un bilețel
 Cu prefix de la Canada
 Și trei vorbe:"Plec la el".
 
-Refren Xn
+Refren
 ```
+
+La final, refrenul se poate repeta de mai multe ori.
 
 #### Canarul
 
@@ -10278,10 +10363,12 @@ Să plec pe păduri cântând.
 [C]Vei pătrunde [D]iar în lumea [G]viselor [Em]mi-[C]nu-[D7]na-[D]ta,
 [C]Te voi apa[D]ra de [G]orice nor
 [Em]Trecător [C]iar visul va [D]fi sonor [D7]și tehni[G]color.
-Refren:
+
+Refren 1:
 [G]Doar tu cu mine aș [Em]vrea să fim,
 [C]Doar tu cu mine aș [D]vrea să fim,
 [C]Doar tu cu [D]mine aș vrea să [G]fim.
+
 [G]Nu e nimeni [Em]lângă noi,
 [C]Nu vorbi în [D7]șoapta,
 [G]Aici e scara [Em]către cer,
@@ -10293,7 +10380,7 @@ Refren:
 [C]Vor cânta în [D]cor privighe[G]torile [Em]o [C]mi-[D7]nu-[D]ne,
 [C]Flori vor fi me[D]reu în [G]calea ta
 [Em]Nu uita, [C]pe toate le [D]poți avea [D7]de vei spune [G]da.
-Refren:
+Refren 2:
 [G]Dacă tu nu [Em]mă-ntelegi,
 [C]Cine să-nțe[D7]leagă?
 [G]Te voi iubi cât [Em]voi trăi
@@ -10302,10 +10389,12 @@ Refren:
 [C]Zece la pur[D7]tare,
 [G]Te rog în viata [Em]să îmi fii
 [C]Semn de excla[D]mare.
+
 [C]Voi compune [D]pentru tine [G]cântece [Em]mi-[C]nu-[D7]na-[D]te,
 [C]Flori vor fi [D]mereu în [G]calea ta,
 [Em]Nu uita, [C]pe toate le [D]poți avea [D7]de vei spune [G]da.
-Refren:
+
+Refren 2
 ```
 
 #### Cântec bătrânesc
@@ -10341,9 +10430,9 @@ Ca și floarea câmpului, astăzi este pa mâini nu-i.
 
 **Ukulele:** G 0232 · B7 2322 · Em 0432 · C 0003 · D 2220
 
-```text
 Lucian Blaga
 
+```text
 1.
     G      B7          Em
 Pietre-n cale mereu pietre
@@ -10352,7 +10441,7 @@ Nimeni în beznă nu mă-ndreaptă
 Pân' la tine nici o piatră
 Nu mai vrea să-mi fie treaptă.
 
-R:
+Refren:
    Em             C
 Lung e drumul, ceasul lung
       D                G
@@ -10385,11 +10474,13 @@ Dumnezeul pietrelor.
 [Am]Hohotiți dar n-aveți știre [E]voi ce strâmb căl[Am]cați.
 [Am]Face el cum face rață [Dm]și e cara[Am]ghios,
 [Am]Dar ce cârduri mari de rate [E]trec în sus și-n [Am]jos.
+
 Refren:
 [Dm]O Charlie [Am]Chaplin, [Dm]înger vaga[Am]bond
 [Dm]Hai bătrâne [Am]vino [E]de sub ori[Am]zont.
 [Dm]O Charlie [Am]Chaplin, [Dm]hohot inter[Am]zis
 [Dm]Redeschide [Am]teatrul [E]ce ni l-au în[Am]chis.
+
 [Am]Nu mai sunt de loc parale, [Dm]casierii [Am]triști
 [Am]Astăzi dau autografe [E]nu bani la ar[Am]tiști.
 [Am]S-au născut prea mulți pragmatici, [Dm]muzică nu [Am]pot
@@ -10398,7 +10489,9 @@ Refren:
 [Am]Mi te-a redus în minte [E]ca un luptă[Am]tor.
 [Am]Ca ai fost al celor celor simplii [Dm]și al lor [Am]rămâi
 [Am]Peste toată lumea veche [E]hohotul din[Am]tâi.
+
 Refren
+
 [Am]Lautarii împrumuta [Dm]bani pentru [Am]sacâz,
 [Am]Cifra noastră de afaceri [E]hohotul de [Am]râs.
 [Am]Facem Banca Mondiala [Dm]și bagam în [Am]ea
@@ -10407,6 +10500,7 @@ Refren
 [Am]Căci tu ești curajul nostru [E]de a spune [Am]nu.
 [Am]Învârtește-te prin cosmos [Dm]spune ce-i de [Am]spus,
 [Am]Între-atâtea stele moarte [E]tu planetă [Am]râs.
+
 Refren
 ```
 
@@ -10435,7 +10529,7 @@ Iar în plus sunt norme care nu-mi dau voie să te opresc
        C       Am        F           G
 Și să-ți vorbesc, să-ți destăinuiesc cât de doresc.
 
-R:
+Refren:
           F                  G        C
 Când văd părul tău, mi-aduc aminte de liceu
       Am           F
@@ -10464,8 +10558,9 @@ Nu se știe dacă o să apuc să-ți vorbesc să petrec cu tine
 SĂ-ți vorbesc e greu dar pot să cânt e normal, e bine
 Iată-mi purtătorul de cuvânt: cântec pentru tine.
 
-R:
-...
+Refren
+
+Outro:
 Niciodată, câteodată, soțul tău, uneori.
 ```
 
@@ -10678,7 +10773,6 @@ Si-am luat secunda mea care m-astepta
 Hai li hai li hai lo
 
 Refren:
-
 Muntii si ei se trezesc оntr-o zi
 Simple si verzi câmpii
 Tu ia-ti secunda fi vesnic prin ea
@@ -10722,6 +10816,7 @@ Hai [Am]li hai [G]li hai [C]lo
 Hai [Am]li hai [G]li hai [C]lo
 Și-am [Dm]luat secunda [Am]mea care [E]m-aștep[Am]ta
 Hai [Dm]li hai [E]li hai [Am]lo
+
 Refren:
 [F]Munții și ei se tre[C]zesc într-o zi
 [F]Simple și verzi [Am]câmpii
@@ -10737,9 +10832,9 @@ Refren:
 
 **Ukulele:** Em 0432 · D 2220 · C 0003 · B7 2322
 
-```text
 V.Șeicaru
 
+```text
 1.
      Em                       D
 În sertarul gol de fluturi cine încearcă să reînvie
@@ -10749,7 +10844,7 @@ Cu petale și săruturi ochii tăi, copilărie?
 Vârstă risipită-n păsări, înstelată păpădie
 Cine-mi vine la răstimpuri cine oare, cine știe?
 
-R:
+Refren:
   C                        Em          B7      Em
 Hai, veniți, se întorc cireșii cu caleștile la scări
 Mai bogați ca niciodată mai frumoși ca niște zări.
@@ -10788,7 +10883,7 @@ Veneam din țară-n țară spre a mea
 Și undeva, nici nu mai știu precis
 Un vameș îmi ucise poza ta
 Iubirea e un lucru interzis.
-R:
+Refren:
       Am                               Dm
 E un cireș, e un cireș, cireș sublim
         G                 (E)         Am
@@ -10835,7 +10930,7 @@ După [F]cum îi pri^vește î[C]naltul ^
 /Doi co[Gm]paci prin să^rutul de [Dm]sus  ^
 Aple[A7]cându-se ^unul spre [Dm]al^tul./ x2
 
-R x2:
+Refren x2:
 [Dm]Spune-mi pă^dure cu ^frunza [A7]rară
 [A7]Unde-i iu^birea de ^astă [Dm]vară?
 [Dm]Nu știe ^iarna să ^se în[Gm]dure
@@ -10920,6 +11015,7 @@ Să-nflor[C]esc la poarta [G]ta
 [C]Despre tine despre [D]noi
 [G]Și o floare ți-am tri[Em]mis
 [C]Să rămânem amân[D]doi
+
 Refren:
 [C]Cine [D]oare
 [G]Mi te-a [Em]scos în cale?
@@ -10937,10 +11033,12 @@ Cine [D]poarta toată [G]vină? [Em]
 [G]Nu mă-ntre[Em]ba pe mine?
 Oh oh [C]oh
 Poate [D]tu doar tu Co[G]rina. [Em]
+
 [G]Știi, dac-ai sta să mă aș[Em]tepți
 [C]Am să vin să te ră[D]pesc
 [G]Și, departe-am să te [Em]duc
 [C]Un castel să-ți constru[D]iesc.
+
 Refren
 ```
 
@@ -10974,7 +11072,6 @@ Mă trezesc, singur, din nou cu tine în
 gând
 
 Refren:
-
 C      G    C        Dm
 Albă apari și chipul tău
 Dm         C            Dm    G
@@ -11026,7 +11123,7 @@ tine în gând
 **Ukulele:** C 0003 · Em 0432 · Am 2000 · G 0232 · F 2010
 
 ```text
-R:
+Refren:
 Dacă ai ghi[C]ci
 Tot ce-ți pot do[Em]ri
 Eu ți-aș prinde în [Am]păr
@@ -11108,6 +11205,7 @@ Refren:
 [F]Dacă mă vei pă[G]răsi
 [C]Poate am grasit [Am]ceva
 [F]Poate nu e vină [G]mea
+
 Refren:
 De [C]ce, de [Am]ce
 De [F]ce nu ești [G]lângă mine
@@ -11137,6 +11235,7 @@ De [C]ce.
 [Am]Greu ca pietre[G]le de moară,
 [C]Iară moartea [G]mă învie
 [Am]Cu flori mari [G]de insomnie.
+
 Refren:
 [C]Hai, dă-mi calul [G]să ajung
 [Am]Unde-am fost [G]odată prunc,
@@ -11146,6 +11245,7 @@ Refren:
 [Am]Să mă duc și-[G]apoi,
 [C]Voi veni la [G]tine
 [Am]Frate, [G]îna[C]poi.
+
 [C]Doru-n mine [G]taie lemne
 [Am]Și mereu îmi [G]face semne
 [C]Să urc iarăși [G]la pridvoare
@@ -11154,7 +11254,8 @@ Refren:
 [Am]Unde taica-[G]meu ca mire
 [C]A pus mâna [G]pe himeră
 [Am]Cu lumea la [G]butoniera.
-Refren:
+
+Refren
 ```
 
 #### Delir
@@ -11165,8 +11266,9 @@ Sursa: Caiet cabană RO, p. 53
 
 **Ukulele:** Am 2000 · Dm 2210 · G 0232 · C 0003 · E 4442
 
-```text
 Ana Blandiana
+
+```text
 1.
       Am                 Dm
 Trăim fiecare c-o dragoste-n noi
@@ -11181,7 +11283,7 @@ Eu ard pentru tine, iar tu pentru alta.
     Dm                         E
 Eu ard pentru tine, iar tu pentru alta.
 
-R:
+Refren:
       Am           Dm
 Și ce ne rămâne să facem
      G                    C
@@ -11285,7 +11387,6 @@ Ca de-un [G]drog și [A]de-o po[D]veste
 
 ```text
 Refren x2:
-
  D                       A
 Din prea mult sau prea puțin
 G                       D
@@ -11325,6 +11426,7 @@ De benzină sau de-o bere
 Dar mi-e dor prea dor de ochii tăi
 
 Prerefren
+
 Refren
 
 Iar dacă am pe frunte semnul meu
@@ -11334,6 +11436,7 @@ Sau a vieții sau a sorții
 Mi se face dor, prea dor de ochii tăi
 
 Prerefren
+
 Refren x2
 ```
 
@@ -11364,7 +11467,6 @@ G
 S-o aud netam-nesam:
 
 Refren:
-
 Am
 Ba că vorbesc,
 Em
@@ -11410,6 +11512,7 @@ Refren
 [Em]Care a ră[C]mas far-adă[G]post.
 [Em]Voi plă[Am]ti [Em]dar va [G]ști
 [Em]Ca nimic nu [C]mă mai poate-[G]opri.
+
 Refren:
 [Em]Da, calea-i [A7]larga,
 [Em]Lumea-i [G]albă
@@ -11427,11 +11530,13 @@ Cu[Am]reaua,
 [Am]Până-n gât,
 [Em]Plus ca mai [C]vrea, i-auzi, ia,
 [G]Să-mi iau cana[Am]peaua!
+
 [Em]Intri[Am]gat, [Em]timo[G]rat,
 [Em]Geamul de la [C]usa a cră[G]pat,
 [Em]De ne[Am]caz, [Em]când am [G]tras,
 [Em]Clanța-n mâna [C]dreapta mi-a ră[G]mas.
-Refren:
+
+Refren
 ```
 
 #### Dintre sute de catarge
@@ -11517,6 +11622,7 @@ Aripi ca zborul să-l înveți.
 [Am]Un vițel [Dm]cu ochi [E]triști plân[Am]gând
 [Am]Sus dea[E7]supra [Am]rându[E7]nica
 [Am]Lesne [Dm]cerul [E]săge[Am]tând.
+
 Refren:
 [G]Aripi într-o [Am]rotire
 [G]Aripi în zbor [C]râzând
@@ -11524,10 +11630,12 @@ Refren:
 [E]Și-al nopții cirip [Am]râd
 [E]Donna donna [Am]donna [G]donna donna [C]don,
 [E]Donna donna [Am]donna [E]dona dona [Am]don.
+
 [Am]Nu bo[E7]ci stri[Am]ga ță[E7]ranul
 [Am]Ce te [Dm]duce la [E]aba[Am]tor
 [Am]Nu ori[E7]cine-i [Am]rându[E7]nica
 [Am]Într-un [Dm]liber și [E]mândru [Am]zbor.
+
 [Am]Tu nu [E7]știi [Am]de ce vi[E7]țeii
 [Am]Căsăpiți [Dm]pierd într-[E]una [Am]vieți
 [Am]De ce [E7]n-ai ca [Am]rându[E7]nica
@@ -11599,21 +11707,24 @@ Notă: Blues cu strofe de lungime liberă. Pe `A` se ține tot ritmul melodiei; 
 [F#m]Și cu mare te-am iubit
 [Bm]Flori și spini iubito [F#m]aveai
 [Em]Dar în mine soare răsă[D]reai, răsă[F#m]reai
-Refren:
+
+Refren 1:
 [Em]De va mai [A]fii vreo [D]dată pentru [Fm]noi
 [Em]Dragos[A]tea tot cu [D]patru [D7]foi
 [G]Spune-mi iu[A]bito de [D]știi prin ce [Bm]noroc
 [Gm]Timpul poate [D]fii oprit în [G]loc
+
 [D]Și mereu îndrăgostit
 [F#m]Tot azurul ți-am sorbit
 [Bm]Nopți întregi sub stele [F#m]ades
 [Em]Florile din par ți-le-am cu[D]les, le-am cu[F#m]les
-Refren:
+Refren 2:
 [D]Noaptea florilor de tei
 [F#m]O mai țin în pumnii mei
 [Bm]Tu și eu cândva tot în [F#m]doi
 [Em]Să străbatem drumul îna[D]poi, îna[F#m]poi
-Refren
+
+Refren 2
 ```
 
 #### Dragostea e o salata
@@ -11669,10 +11780,12 @@ Un culcuș de [G]fier
 [G]Curge roua grea
 Curge [C]sacadat
 Pe armura [G]mea
+
 Refren 1:
 [C]Stau [Em]printre [Am]flori
 [D]Și aștept [C]iar [Em]să [Am]cobo[G]ri
 [G]Na, na, na, [C]na, na, [G]na,
+
 [G]Și să-mi spui din nou
 [G]Șoapte din ecou
 Și pri[C]virea ta
@@ -11686,6 +11799,7 @@ Refren 2:
 [D]Pene moi [C]și [Em]vom [Am]zbu[G]ra
 [C]Vom zbura por[G]niți în pripă
 [C]Aducând pe[G]ste aripa
+
 [C]Cărți de aur [G]și scântei
 [C]Și [Em]flori [Am]de [G]tei
 [C]Aur [Em]și scân[Am]tei
@@ -11730,21 +11844,25 @@ C       Em/B    Am     G
 [A]Di ce beu io [D]câteodată
 Casa mândrii [G]nu-i stricata
 [A]Ba mai tare [D]radicata.
+
 Refren:
 [D]Zi zi mai [G]Vasâli
 Ru[A]peți-sar ar[D]cu-n trii
 Și grumazu [G]ceterii
 [A]Ca mijlocul [D]mândruții.
+
 [D]Daaai
 [G]De-aia beu io [D]cât'un pic...
 [A]De-aia beu io [D]cât'un pic
 Casa mândrii [G]nu i-o stric
 [A]Ba mai tare [D]i-o rădic.
+
 [D]Daaai
 [G]Am o mândra [D]cât un miez...
 [A]Am o mândra [D]cât un miez
 Când o tipi în [G]pat o pierzi
 [A]Când o tipi în [D]pat o pierzi.
+
 [D]Daaai
 [G]Și-amu beu, c-[D]amu mie bine...
 [A]Și-amu beu, c-[D]amu mie bine
@@ -11790,7 +11908,7 @@ Notă: Strofele se repetă o dată, în aceeași ordine.
 **Ukulele:** Dm7 2213 · G7 0212 · Cmaj7 0002 · Fmaj7 2413 · Dm/B 2210 · E7 1202 · E+5 1003 · Am 2000
 
 ```text
-Intro:Solo
+Intro: Solo
 [Solo]A venit a venit [Dm7]toamna
 [G7]Acoperă-mi inima [Cmaj7]cu ceva
 [Fmaj7]Cu umbra unui [Dm/B]copac sau mai bine
@@ -11961,7 +12079,7 @@ Ciorchini de [C]sare fața [G7]i-au spă[C]lat [G7]
 [C]  Cristale [Em]reci țes în [Am]fum [F]
 Coperta-n [C]aur pe-un [G7]sicriu de [C]scrum.  [G7]
 
-Refren(x2):
+Refren x2:
 [C]Cearcăn, cearcăn, [Em]piaptănă
 Ochii [Am]ei, mă-n[F]cearcănă, aaa[C]a,
 na na na [G7]na na na, na na na[C]na na na, na na na[G7]na na na
@@ -11986,7 +12104,7 @@ Stam obosit dus pe gânduri și nici nu știu ce gândeam
 Parcă era frig afară, norii pe cer alergau
 Nu știu era zi cu soare sau norii ploaie cerneau.
 
-R:
+Refren:
         Am              E
 Pe drum trecea o fetiță
        Dm              A
@@ -12022,9 +12140,11 @@ Ea vine-odată cu fata ce-aduce soarele-n piept.
 [D]Am zărit trecând o [Em]floare
 [Em]Chipul ei m-a ferme[D]cat
 [D]Într-un fel foarte ciu^dat
+
 Refren 1:
 [Em]Și din vraja ei di[C]vina
 Ochii [D]mei n-o să-și re[G]vină
+
 [Em]Ce mai face nu știu [D]zău
 [D]Dorul ei m-apasă [Em]rău
 [Em]S-o găsesc am încer[D]cat
@@ -12032,6 +12152,7 @@ Ochii [D]mei n-o să-și re[G]vină
 Refren 2:
 [Em]De ce oare nu se-a[C]rată
 Fata [D]asta minu[G]nată
+
 [Em]Toamna-ascultă a mea [D]șoapta
 [D]Fa s-o mai zăresc o[Em]dată
 [Em]Să încerc să îi vor[D]besc
@@ -12039,6 +12160,7 @@ Fata [D]asta minu[G]nată
 Refren 3:
 [Em]Și dacă nu m-o [C]iubi
 Ca un [D]fum m-oi ri[G]sipi
+
 [Em]Frunza cadă vântu-a[D]die
 [D]Peste-aceasta melo[Em]die
 Refren 4:
@@ -12142,24 +12264,28 @@ Când ne-a lo[G]vit sub cer deschis un fel de [C]moarte
 Și-am tot că[Dm]zut din vis în vis
 Până la [Am]marele abis
 Unde nici gân[E]dul nu e-n stare să te [Am]poarte
+
 [Am]Și-n clipa aceea se năștea
 Din jocul [Dm]nostru prima stea
 Înlăn[G]țuindu-ne cu dor până [C]departe
 Copii ui[Dm]tați de capul lor
 Cât de u[Am]șor pluteau în zbor
 Fără să [E]credem ca iubirea nu ne [Am]vrea [A7]
+
 Refren:
 [Dm]Fostele iubiri, [Am]simple amintiri
 [E]Stranse-ntr-un album
 [Am]Mă-sotesc [A7]și-acum prin lume
 [Dm]Dar pustiu ar fi [Am]dacă într-o zi
 [E]Fără iubire lângă tine m-aș [Am]trezi.
+
 [Am]Nici nu mai știu pe unde ești
 Cum te-ai nu[Dm]mit cum te numești
 Și pentru [G]cine mai suspini în aștep[C]tare
 Sunt pline [Dm]viețile de spini
 Și-ai scăpă[Am]tat printre lumini
 Deși pe ni[E]meni n-am iubit așa de [Am]tare.
+
 [Am]Au fost odată două stări
 Care-nălțau din [Dm]joacă scări
 Să dea o fuga [G]peste zări până la [C]soare
@@ -12230,11 +12356,13 @@ Fă[A]ră să spui nimic nici un cu[A7]vânt
 Vreau [A]să mă simt la tine ca a[A7]casă
 Să [Dm]n-aud frunzele cum zboară-n [A]vânt,
 Cum zboară-n [Dm]vânt.
+
 Refren:
 [Dm]Iubi[C]to-n [Am]noaptea asta-mpără[Dm]tească
 Nu[A]mai tăcerea las-o să vor[Dm]bească
 [Dm]Iubi[C]to-n [Am]noaptea asta-mpără[Dm]tească
 Nu[A]mai tăcerea las-o să vor[Dm]bească
+
 În[Dm]văluită-n straie de culcare
 A[A]șează-mi-te alăturea c-un [A7]ghem,
 Și [A]deapănă mereu fără-nce[A7]tare
@@ -12244,6 +12372,7 @@ Ur[A]gia toamnei care bân[A7]tuie
 Și [A]nu mă întreba în noaptea [A7]asta
 De [Dm]ce mă înspăimântă frun[A]zele,
 Frun[Dm]zele.
+
 Refren
 ```
 
@@ -12285,14 +12414,16 @@ Refren 2:
 [Dm]  Decât inima [Am]mea râzând
 Și-n [E]ea mă lovi că[Am]zând.
 
-Refren 1 + 2
+Refren 1
+Refren 2
 
 [Am]Ieri iubita mi-a [E]spus târziu:
 [Am]Vezi tu codrul [E]cel veșnic viu,
 [Dm]Vara noastră se [Am]va sfârși
 Când [E]galben de tot va [Am]fi.
 
-Refren 1 + 2
+Refren 1
+Refren 2
 ```
 
 #### Gara
@@ -12317,7 +12448,7 @@ Nu mai vine trenul vostru
 Ce bine știu
 Și pe linia ferată este pustiu.
 
-R:
+Refren:
     C            Em
 Gara-i moartă demult
      Am           Em
@@ -12465,6 +12596,7 @@ Refren x3
 Pentru [C]convorbiri pentru [F]cina
 La [C]Hanul [G]lui Ma[C]nuc,
 La [F]Hanul [G]lui Ma[C]nuc.
+
 Refren:
 [C]Nu sînt tră[F]suri,
 Nu [G]poți să [C]pleci,
@@ -12472,18 +12604,23 @@ Nu [G]poți să [C]pleci,
 [C]Nu sînt tră[F]suri,
 N-ai [G]cum să [C]pleci,
 [F]Secolul [G]e două[C]zeci.
+
 [C]Diseară să fi [F]pregatita,
 Di[C]seară am să te [G]duc
 Pentru o [C]cafea turceasca și-o cla[F]tita,
 La [C]Hanul [G]lui Ma[C]nuc,
 La [F]Hanul [G]lui Ma[C]nuc.
+
 Refren
+
 [C]Nu vin haiducii, [F]sînt ospatarii
 [C]Dulce iubito, eu [G]sînt
 Gândul [C]meu afla-l tu [F]și tîlharii,
 La [C]Hanul [G]lui Ma[C]nuc,
 La [F]Hanul [G]lui Ma[C]nuc.
+
 Refren
+
 [C]Haide frumoaso, [F]haide străino,
 [C]Dragostea mea fără [G]leac
 [C]Vino cu mine, su[F]râzi și vino,
@@ -12537,19 +12674,23 @@ Ca-n [C]gară mă aș[D]teaptă iubita [G]mea
 [G]Ca ochii mei sunt [F#]când senini când [Bm]verzi
 [Bm]Ca port noroi sau [Em]port ninsori pe [Bm]tâmpla
 [G]Ai să ierți alt[F#]fel ai să mă [Bm]pierzi
+
 [Bm]Văd lumea prin lu[Em]nete mări[Bm]toare
 [G]Și văd grădini cu [F#]arme mari de [Bm]foc
 [Bm]Sub mâna mea [Em]deja planetă [Bm]moare
 [G]Și în urechea [F#]continentu[Bm]lui
+
 Refren:
 Ai să mă [G]ierți în fiecare [D]noapte
 [Em]Și-am să te mint în fie[F#]care zi
 Și cât pu[G]tea va sufletul să-mi [D]rabde
 [Em]Cu cât îți voi [F#]greși ne vom [Bm]iubi
+
 [Bm]Ai să mă ierți [Em]că sunt labili[Bm]tate
 [G]Ca trec peste ext[F#]reme fulge[Bm]rând
 [Bm]Ai să mă ierți prea [Em]blânda mea de [Bm]toate
 [G]Eu sunt nemuri[F#]torul tău de [Bm]rând
+
 [Bm]Ai să mă ierți că [Em]nu pot fără [Bm]tine
 [G]Și n-ai să poți [F#]și n-ai să [Bm]poți
 [Bm]Mie pierzându-te-[Em]mi va fi mai [Bm]bine
@@ -12566,9 +12707,10 @@ Notă: Sună mai bine cu `G` baré, în poziția a 3-a (355433).
 
 **Ukulele:** F 2010 · Am 2000 · Dm 2210 · E 4442 · Em 0432 · G 0232 · C 0003
 
-```text
 A.PĂunescu, V.Șeicaru
-R:
+
+```text
+Refren:
 F                          Am
 Îmbracă-te-n alb prea frumoasă mireasă
     Dm                       E
@@ -12631,7 +12773,7 @@ Ce păcat că morții i-am fost dat ca soț.
 [G7]M-aș urca pâ[C]nă ce timpul
 [G7]Printre noi nu [C]s-ar mai cerne.
 
-R:
+Refren:
 [F]  Împre[G]ună [F]totu-i prea fru[C]mos
 [F]  Împre[G]ună [F]vântul e pu[C]fos
 [Am]   Împre[G]ună [F]sun[C]tem [G]de-a[C]cum
@@ -12666,11 +12808,13 @@ R:
 [D]E gata, un șuier, un repede zvon
 [E]Și simt că se misca cu noi, salutare,
 [D]Trec umbre grăbite pe [E]lângă [A]vagon.
+
 Refren 1:
 [B7]E clipa când glasul [E]durerilor tace,
 [A]Duc mâna la frunte și [B7]ochii mi-i strâng
 [A]Și-n suflet, deodată, [E]un gol mi se face,
 [G]Dă-i, băiete drumul, că-mi vine să [E]plâng!
+
 [A]Acum, pe de lături, încep să rămână
 [D]Semnale, macazuri, vagoane și fum.
 [E]Trec umbre de oameni cu steaguri în mână
@@ -12684,6 +12828,7 @@ Refren 2:
 [A]Biserici și case, [B7]deodată, apun.
 [A]În fata le cade o [E]verde cortina
 [G]Și trenul aleargă, aleargă [E]nebun.
+
 [A]Se schimba decorul, priveliști sure,
 [D]Un șes peste care trec umbre de nori,
 [E]Un drum singuratic, un colț de pădure,
@@ -12848,11 +12993,13 @@ Doamnelor și domnilor
 [Em]Și se-arată ades pe ploaie [A]zvon de mâțe goale pusca
 [D]Prin Orient după vâ[Em]nat
 [Riff]Prin Orient după vânat
+
 Refren:
 [Bm]Râdeți voi, [G]râdeți voi [A]vechi amici [D]din Bizanț
 Râdeți voi [G]dar priviți [A]diligența zace-n [D]șanț
 [Bm]Chiar și calul [G]abia [A]mai respira de-un [D]sfant
 Iar sub noi, [G]ce belea, [A]bicicleta n-are [D]lanț
+
 [Em]Alte zvonuri vând comploturi [A]cu savante țevi de pusca
 [D]Slugi mărunte și mai [Em]mari
 [Riff]Slugi mărunte și mai mari
@@ -12865,7 +13012,9 @@ Iar sub noi, [G]ce belea, [A]bicicleta n-are [D]lanț
 [Em]Chipul zeului banană [A]ce va fi expus în gară
 [D]Și apoi sanctifi[Em]cat
 [Riff]Și apoi sanctificat
-Refren:
+
+Refren
+
 [Em]Poate nu-i exact decorul, [A]poate-mpărăția-i tristă
 [D]Însa plină de u[Em]mor
 [Riff]Însa plină de umor
@@ -12912,7 +13061,7 @@ Ai mâna rece și ai vocea mută
 Ochii de gheață tâmpla ta căruntă
 În loc de-adio lungi păreri de rău.
 
-R:
+Refren:
    D                    A
 N-ai tu iubire să mă lecuiască
 De-atâta foc mi-e inima de jar
@@ -12998,7 +13147,6 @@ Comerțul ambulant cu munți se poartă
 Dar unde ai să-l pui, iubita mea
 
 Refren:
-
      F        G        C  Am
 Din marele bazar cu amănunte
 F                G             C
@@ -13053,7 +13201,7 @@ Solar e tâlcul ce tu știi oricând
        G            C   E
 Atâtor lucruri să-mprumuți.
 
-R:
+Refren:
     Am        Dm            G
 Iubito, îmbogățește-mi cântărețul
 Mută-ți cu mâna ta în suflet lacul
@@ -13098,7 +13246,7 @@ Soarele zâmbește
 Iar privirea lui îmbrățișează
 Jocul de copil.
 
-R:
+Refren:
 Na, na, na ,na ,na ,na
 
 2.
@@ -13121,8 +13269,9 @@ Cerul și pământul.
 
 **Ukulele:** Am 2000 · Dm 2210 · G 0232 · C 0003 · E 4442
 
-```text
 A.PĂunescu
+
+```text
 1.
 Am              Dm
 Se află litere și farduri
@@ -13136,7 +13285,7 @@ Dosare-nchise, triste garduri
 SĂrută-mi tâmpla albă, hai
 Și-apoi scufundă-te și du-te
 În orizontul altui grai.
-R:
+Refren:
 Dm G
 Nici nu pot nimic să-ți spun
        C              Am
@@ -13187,11 +13336,13 @@ Noi bietul cuplu pârjolit.
 [G]Și nu doresc nimic să-ți [Am]cer
 Dar roagă-ți nașii să mă [B7]lase
 Să-ți cânt la nunta leru-i ler.
+
 Refren:
 [Am]Dreptul să colind îl [G]cer
 [Am]Dalbe flori, și leru-i [B7]ler
 [Am]Pentru ea doar pentru [G]ea
 [Am]Maritata [Em]mea.
+
 [Em]Am drum în fata și în urmă
 [G]Din când în când mai mor prin [Am]munți
 Dar am venit să-ți cânt co[B7]lindul
@@ -13200,7 +13351,9 @@ Preafericitei tale nunți
 [G]Nu am pretenții de me[Am]sean
 Un strop de vin și-un strop de [B7]pâine
 Și-am să-ți colind nepământean.
+
 Refren
+
 [Em]Colindător fără de casă
 [G]Colindător fără no[Am]roc
 Un strop de vin și-un strop de [B7]pâine
@@ -13213,6 +13366,7 @@ Ca florile nu mai sunt [B7]dalbe
 [G]Colind și voi mai co[Am]linda
 La toate nunțile din [B7]lume
 Afară doar de nunta mea.
+
 Refren
 ```
 
@@ -13240,7 +13394,7 @@ Lungi umbre pe zăpadă
 În palmă sânul tău avea
 Conturul de grenadă.
 
-R:
+Refren:
    A              D      A             B7       E
 Am venit să plec înapoi stă războiul între noi
    A               D       A               B7   E      A
@@ -13277,7 +13431,6 @@ Eu vreau să mă cunun cu moartea.
 **Ukulele:** C 0003 · Dm 2210 · G 0232 · Am 2000 · F 2010
 
 ```text
-V.Socaciu
 1.
 C                    Dm
 Mi-e dor să mai merg la un ceai, la un ceai
@@ -13287,8 +13440,10 @@ SĂ fiu liceanul bălai
 SĂ n-am decât bani de tramvai, de tramvai
           F                  G
 Mi-e dor să mai merg la un ceai.
+
+Refren:
 C   G     F     C     Dm      G
-R:
+
 2.
 SĂ fiu iarăși puștiul rebel
 Fumând un chiștoc de camel
@@ -13484,6 +13639,7 @@ Refren x2
 [D]Pe masă nervoasa o [E]carte
 [A]Pe ea avea semnul de [Bm]moarte
 [A]Dar parcă viata [E]prindea
+
 Refren:
 [Fm#]Cu ochii fă[A]cea [E]noapte
 [Fm#]Cu mijlocul [D]vrea [E]fapte
@@ -13496,6 +13652,7 @@ De [Fm#]vrea ea ridică
 Un [A]val, o [E]da
 [A]Catastro[E]fal da da
 [A]Intrave[E]nal da da da
+
 [A]Mi-am zis ca fie ce-o [Bm]fi
 [D]Patima ei să m-[E]atingă
 [A]În mână avea o se[Bm]ringa
@@ -13560,7 +13717,7 @@ Voi valuri ștergeți orice urmă
          C             G      D
 Ce cu spumă stă la țărm.
 
-R:
+Refren:
 G        Em
 Marea, doar marea
      C         D
@@ -13737,7 +13894,7 @@ Ninge peste moartea unui alpinist
 Ninge peste astre, ninge și sfârșește
 Inima ce-mi bate azi în pieptul trist.
 
-R:
+Refren:
    Am           E
 Ninge sfânt și păgân,
   Dm             C
@@ -13800,6 +13957,7 @@ Stânca grea și dură viața i-a răpit
 Duhurile văii casa i-au făcut
 Giulgiu-i de zăpadă pe care-a iubit-o
 Vântul îl jelește ca la început.
+
 Refren
 
 Voi cei ce astăzi dormiți în munte
@@ -13883,7 +14041,7 @@ Ce-a doi[D]nit [Am]cântec cu [C]șu[G]ier[D]  [G]  [D]  [G]
 [G]Pentru zile[D]le (zilele) [Am]ce-au fost [C]trecu[G]te[D]  [G]  [D]  [G]
 [G]Pentru nopți[D]le (nopțile) [Am]negre și [C]slu[G]te.[D]  [G]  [D]  [G]
 
-Bridge (instrumental):
+Bridge 1:
 [G]  [D]  [Am]  ^
 [Em]  [D]  [Em]  [D]
 [G]  [D]  [Am]  ^
@@ -13894,7 +14052,7 @@ Bridge (instrumental):
 [G]Pentru zile[D]le (zilele) [Am]ce au să [C]vi[G]e[D]  [G]  [D]  [G]
 [G]Pentru nopți[D]le (nopțile) [Am]cu iaso[C]mi[G]e.[D]  [G]  [D]  [G]
 
-Bridge:
+Bridge 2:
 [G]Freamătul [D]ape[Am]lo^or
 Și [Em]foșnetul [D]codri[Em]lo[D]or
 [G]În el se [D]întâl[Am]ne^esc
@@ -13955,7 +14113,6 @@ A[C]bia mai ține lumea ale [E7]sale
 Ne[Dm]bunii negrii [E]caută o [Am]cale
 
 Refren:
-
 Și te iu[Dm]besc cu [G]milă și cu [C]groază
 Căci ce-i al [Dm]tău mi se cuvine [E7]mie
 Ca [F]un nebun de [E]alb ce captu[Am]rează
@@ -14007,13 +14164,16 @@ Două [G]lacrimi s-au pre[Em]lins
 [C]Am să deschid și vom gu[D]stă
 Îmbrăți[G]șați șampa[E]nia
 [C]Și-ai să-mi spui că mă iubești în șoapte
-Refren
+
+Refren:
 [C]Noapte de iu[D]bire [C]nu te uit nici[Em]când
 [C]Noapte de feri[D]cire, [G]mi te-aduce-n [Em]gând
+
 [G]Când m-am trezit în [C]zori tu dor[D]meai
 [C]Pe chipul tău am ză[D]rit
 Iubirea [G]nopții ce-a fu[Em]git
 [C]Și cred că tu pe [D]mine mă vi[G]sai
+
 [G]Și rătăcind pe [C]drumuri am ple[D]cat
 [C]Tu ai rămas în urmă [D]mea
 Cu tine [G]toată dragos[Em]tea
@@ -14029,7 +14189,7 @@ Cu tine [G]toată dragos[Em]tea
 **Ukulele:** Am 2000 · E 4442 · C 0003 · G 0232 · Em 0432
 
 ```text
-R:
+Refren:
 [Am]Doam[E]ne, vino [Am]Doam[E]ne
 Să [C]vezi ce-a [G]mai ră[Em]mas din [Am]oameni.  ^
 
@@ -14078,16 +14238,19 @@ De [Am]cei ce vă a[G]cuză de-a[C]colo [G]din mor[Am]mânt.
 [D]Pe unde tre[E]cură toți.
 [A]E un schit [E]părăginit
 [D]Și de îngeri [E]ocoloit.
+
 Refren:
 [A]Doamne de m-aș [E]naște iar
 [D]N-aș mai vie[E]țui-n zadar.
 [A]As avea inima [E]trează
 [D]Și-aș muri stră[E]puns de-o rază
+
 [A]Eu în mine-s [E]prizonier
 [D]N-am lumină [E]și n-am cer.
 [A]Geaba cerc să [E]mă despere
 [D]Din cămașa de-[E]ntunerec.
-Refren:
+
+Refren
 ```
 
 #### Nu am mai fost acasă demult
@@ -14098,8 +14261,9 @@ Sursa: Caiet cabană RO, p. 108
 
 **Ukulele:** C 0003 · C7 0001 · F 2010 · Am 2000 · Dm 2210 · G 0232 · G7 0212
 
-```text
 Mircea Micu, Poesis
+
+```text
 1.
 C       C7            F Am    Dm
 Nu am mai fost acasă demult
@@ -14113,7 +14277,7 @@ Strada îmi mitraliază auzul
 Scrâșnetul tramvaielor mi se pare un dric
 Vorbele-mi sunt gloanțe ascunse
 Dar ochii mi-au rămas de copil.
-R:
+Refren:
 C7          F       G
 Ochii mi-au rămas, doar ochii
                 F    G7           C
@@ -14247,11 +14411,13 @@ Notă: Ciupitură cu bass alternativ.
 [G]Vine el, vine ca un [F]accele[C]rat.
 [G]Nu, nu mă plâng prin [F]câte-am [C]trecut,
 [G]Se putea și mai rău, [F]dar cine-a [C]știut?
+
 Refren:
 [G]Oameni buni, [F]oricât dați în [C]dar,
 O [G]inimă de piatra nu [F]mai bate [C]iar.
 [G]Oameni buni, de [F]n-oi mai fi [C]viu,
 [G]Aflu eu taină ce doar [F]morții-o [C]știu.
+
 [G]Sincer, cinstit, dar și [F]treaz și deș[C]tept,
 [G]Când la usa îți bat, nu [F]pomană aș[C]tept.
 [G]Sunt un suflet hai-hui, [F]căutând adă[C]post,
@@ -14260,7 +14426,9 @@ O [G]inimă de piatra nu [F]mai bate [C]iar.
 [G]Și soarele-l scot din [F]norii cei [C]gri.
 [G]În trupuri torn vlaga și [F]adio du[C]reri,
 [G]Iar visele tale nu mai [F]sunt doar pă[C]reri.
+
 Refren
+
 [G]Am dat ce-am primit, pân' [F]n-am mai avut [C]ce,
 [G]Am luat ce mi-ați dat și [F]n-am spus de [C]ce.
 [G]Știi, te iubesc și [F]etcete[C]ra,
@@ -14269,11 +14437,14 @@ Refren
 [G]Îți vine și plată, după [F]orice [C]câștig.
 [G]Cum orice plăcere se [F]termina [C]prost,
 [G]Plătește cât face, să [F]plângi n-are [C]rost.
+
 Refren
+
 [G]Astăzi sau mâine, [F]foarte cu[C]rând,
 [G]Mă duc într-o vale, un [F]cântec să-ți [C]cânt.
 [G]O să-l cânt, o să-l strig, [F]ascultă-l și [C]tu.
 [G]Ecou-mi va spune de-am [F]dreptate sau [C]nu.
+
 Refren
 ```
 
@@ -14285,9 +14456,9 @@ Refren
 
 **Ukulele:** Am 2000 · E 4442 · Dm 2210 · C 0003 · E7 1202
 
-```text
 A.PĂunescu V.Socaciu
 
+```text
 1.
   Am            E  Dm         C
 Ninge fără milă cu vinovăție
@@ -14300,7 +14471,7 @@ Vom pleca departe unde avem de mers
 Ninge să despartă gheață și iubire
 Oarbe felinare trec spre univers..
 
-R:
+Refren:
   Am           E
 Ninge sfânt și păgân
    Dm              C
@@ -14341,6 +14512,7 @@ Ninge ca la moartea ultimului an.
 [Dm]Vom pleca de[E]parte, [Dm]unde avem de [Am]mers
 [Am]Ninge să des[C]partă, [Dm]gheață și iu[Am]bire
 [Dm]Oarbe feli[E]nare [Dm]trec spre uni[Am]vers.
+
 Refren:
 [Am]Ninge sf[Dm]ânt, [C]și pă[E]gân
 [Dm*]Numai [F*]ochii [G]ne [F]ră[Am]mân
@@ -14348,6 +14520,7 @@ Refren:
 [Am]Ca în [Dm]rest, [C]noi ne-am [E]stins
 [Dm*]Și-am [F*]ajuns [G]de-a[F]tâta [Am]nins
 [E]Niște oameni de [Am]ză[E]pa[Am]dă.
+
 [Am]Ninge peste [C]buze, [Dm]ninge peste [Am]pleoape
 [Dm]Ninge peste [E]îngeri, [Dm]ninge peste [Am]vai
 [Am]Ninge peste [C]clopot, [Dm]ninge peste [Am]ape
@@ -14356,7 +14529,8 @@ Refren:
 [Dm]Ninge fanto[E]matic [Dm]și baco[Am]vian
 [Am]Ninge că sunt [C]rece, [Dm]ninge că ești [Am]dusă
 [Dm]Ninge ca la [E]moartea [Dm]ultimului [Am]an.
-Refren 2X
+
+Refren x2
 ```
 
 Ciupitură pentru strofe și refren:
@@ -14500,7 +14674,7 @@ Piei în munții tăi căprioară
 Nu mai râvnesc să-ți sărut buzele
         C      Am            Em
 Azi e a treia oară.
-R:
+Refren:
  Em     G   Am B7     Em
 Fiecare zi are amurg
 Fiecare zi are și zori
@@ -14540,8 +14714,7 @@ G
 D             G
 Și nu m-or mâncat lupii.
 
-Refren X2:
-
+Refren x2:
 G          C
 Hai țurai și țurai!
 G          D
@@ -14550,12 +14723,12 @@ Hai țurai și țurai!
 Că nici lupii nu-s nebuni x2
 Să mănânce oameni buni. x2
 
-Refren X2
+Refren x2
 
 Coborâi din deal în vale x2
 Mă-ntâlnii cu doru-n cale. x2
 
-Refren X2
+Refren x2
 
 Doru' prinse-a mă-ntreba x2
 Doru' ți-i de cineva? x2
@@ -14565,22 +14738,22 @@ Refren x2
 Eu la dor am prins a-i spune x2
 Măi dorule, măi nebune! x2
 
-Refren X2
+Refren x2
 
 M-ai văzut-ai om frumos x2
 Să nu fie păcătos? x2
 
-Refren X2
+Refren x2
 
 Mai văzut-ai om de treabă x2
 Să nu-i fie lumea dragă? x2
 
-Refren X2
+Refren x2
 
 Fost-am omul pădurii x2
 Și nu m-or mâncat lupii x2
 
-Refren X2
+Refren x2
 ```
 
 #### Oprește-mă la tine
@@ -14619,8 +14792,11 @@ Sărută-mă domestic sau crâncen ca un drog
 Mai fierbe niște lapte, mai fă-mi o mămăligă,
 Oprește-mă la tine, oprește-mă, te rog.
 
+Refren
+
+Outro:
          Bm             G          D          A
-Refren+ Aprinde încalțămintea, ce drumului o cere
+        Aprinde încalțămintea, ce drumului o cere
 Bm              G       D          A
 Cu gânduri innodate și pumnul pe toiag
 Și din tulpina albă a boiului de miere
@@ -14644,12 +14820,14 @@ Vrem o[F]alta [G]ordine de [C]zi
 Se tot [F]vinde pielea unui [C]urs
 [C]Dar înaintam solemn acest a[Am]pel
 Dar î[F]nain[G]tam acest re[C]curs.
+
 Refren:
 [C]Viața [F]noastră unde [C]e? (Vocea a două: Unde e?)
 [C]Viața [F]noastră [G]ce-ați făcut cu [C]ea? (Vocea a două: Ce-ați făcut cu
 ea?)
 [C]Viața [F]noastră unde [C]e?
 [C]Viața [F]noastră [G]ce-ați făcut cu [C]ea?
+
 [C]În cuprinsul tablei noastre de va[Am]lori
 Peste [F]aur și argint și dia[C]mant
 [C]Pentru noi ca simpli muri[Am]tori
@@ -14658,12 +14836,16 @@ Viața-i [F]lucrul cel [G]mai impor[C]tant.
 Viața [F]noastră-i e un ban de [C]schimb
 [C]Pe pământ noi oamenii o ducem [Am]prost
 Și [F]murim absurd [G]și la ne[C]timp.
+
 Refren
+
 [C]Dacă-i bal atunci să fie totuși [Am]bal
 Protes[F]tam în modul cel mai [C]crud
 [C]Nu vrem milă sau concediu medi[Am]cal
 Vrem să [F]ne înscriem [G]la cu[C]vânt.
+
 Refren
+
 [C]Haideți să uităm să viețuim [Am]urât
 Mai [F]avem pe lume ce iu[C]bi
 [C]Și sătui de surogate până-n [Am]gât
@@ -14802,7 +14984,7 @@ Pân' la cer vă urcați
                    A
 Pe spinări de noi sclavi.
 
-R:
+Refren 1:
              D       G
 Pe pământ avem de toate
         A       D
@@ -14847,7 +15029,7 @@ Cum sunt bine legați
 Condamnatul de laț
 Și biciușca de cal
 
-R:
+Refren 2:
 Și ruină și cetate
 Genii mari și frunți tembele
 Vânt stă și vânt ce bate
@@ -14881,7 +15063,6 @@ Nu le mai ajunge că se mișcă
 Toată ziua filme pe pereți.
 
 Refren x2:
-
 Em           F#        Bm
 Totuși, cine îi încurajează
    Em        F#        Bm
@@ -14973,9 +15154,9 @@ Că te-n^torci pe pat de [C]flori.  ^/ x2
 
 **Ukulele:** G 0232 · D 2220 · C 0003
 
-```text
 Ducu Bertzi
 
+```text
 1.
 Pe [G]cine și [D]câte cărări
 las în [C]urmă nu-mi [D]pasă
@@ -14986,7 +15167,7 @@ că [C]drumul se în[D]fundă
 Voi [G]merge spre [D]zare
 și [C]n-are decât să se as[D]cundă.  ^
 
-R:
+Refren:
 Cânt [C]fără să-mi [D]pese
 că-i [G]cineva să m-as[C]culte
 [G]  Îmi place doar [D]toamna
@@ -15053,7 +15234,6 @@ Niște filozofii,
 Zicea el, privește:
 
 Refren:
-
 C               F
 Ceac-pac, iată una de mare cla
  C              F
@@ -15064,7 +15244,6 @@ Au-au zâmbește ca o himeră
 Și merge, mamă-doamne,
  G
 Ca o carnasieră.
-
 C              F
 Șic, șic, domnișoara e șic, ascultă,
  C            F
@@ -15090,13 +15269,7 @@ să,
 să,
 Amice, privește.
 
-Refren +
-
-Șic, șic, domnișoara e șic, ascultă,
-Nu zic, însa are-un voinic în urmă,
-Eu vin cu un sfat omenos:
-Decât pentru mândre, mai bine
-Să mori sănătos!
+Refren
 ```
 
 #### Pe corso (II)
@@ -15191,23 +15364,28 @@ Miș[C]cându-mă des[G]tul de greu
 Se aș[Em]terne tăcut
 Fir cu [C]fir, ceas de ceas
 Al di[G]stantelor [D]glas
+
 [G]Te mai văd doar în gând
 Te să[Em]rut doar în gând
 Ne des[C]parte-un destin
 Parc-aș [G]fi un stră[D]in
+
 Refren:
 [Am]Ale inimii bă[Am7]tăi
 Vraja [G]ochilor [D]tai
 Gura [Am]ta și-al tău să[Am7]rut
 Toate [G]simt că le-am pier[D]dut
+
 [G]Clipele care-au [C]fost
 Astăzi [G]nu mai au [D]rost
 Simt că [Am]e la sfâr[G]șit
 Visul [Am]ce l-am tr[D]ăit
+
 [G]Tot ce nu poate fi
 Vom pri[Em]cepe-ntr-o zi
 Prea fru[C]mos și prea greu
 Ca să [G]țină me[D]reu
+
 [G]Aș fi vrut să te am
 Ceas [Em]de ceas, an de an
 Dulce [C]floare de roze
@@ -15235,7 +15413,7 @@ Ea-i mai mult plecată, e-adevărat
                  G
 Și-acasă când stă, stă mai mult sub pat.
 
-R:
+Refren 1:
       C                  Am
 UȘa e veche, broasca-i nouă
          G
@@ -15257,7 +15435,7 @@ Dar încap toți prietenii mei în ea
 Stau în picioare se așează pe jos
 În rest sunt cuminți și vorbesc frumos.
 
-R:
+Refren 2:
 AȘa că vino sus dacă plouă
 Piața Romană Nr.9.
 ```
@@ -15356,7 +15534,7 @@ Notă: Pe discul Pasărea Colibri se cântă din `D`; există transcrieri și di
 **Ukulele:** C 0003 · Am 2000 · Em 0432 · Dm 2210 · G 0232 · E 4442
 
 ```text
-R:
+Refren:
 Plo[C]ua infernal  ^
 [Am]  și noi ne iubeam  ^ prin man[Em]sarde.  ^  [Am]  ^
 Prin [C]cerul ferestrei,  ^  prin [Am]cerul oval  ^
@@ -15445,7 +15623,7 @@ Dincolo de șoapte
 F            G
 Strigă către cer:
 
-Refren1 x2:
+Refren 1 x2:
  F    G                        Am
 Prietene, timpul tău nu s-a sfârșit
  F     G                   Am
@@ -15466,8 +15644,9 @@ Mâine poate alții vom fi
 Și mai mult ne vom iubi
 În piscuri, munți.
 
-Refren1 x2
-Refren2:
+Refren 1 x2
+
+Refren 2:
       G    A                   Bm
 Prietene, scoate-ți mâna din noroi,
 Prietene, nu călca albele ploi,
@@ -15483,9 +15662,9 @@ Prietene, haide vino lângă noi.
 
 **Ukulele:** Am 2000 · Em 0432 · F 2010 · C 0003 · G 0232
 
-```text
 A. PĂunescu, M. Vintilă
 
+```text
 1.
       Am            Em     F        C         G
 Pe când lumea fierbe, noi mai mari, mai mici
@@ -15494,7 +15673,7 @@ Pe când lumea fierbe, noi mai mari, mai mici
 Vrem o altă limbă toți ar învăța
 Lupul părul schimbă dar năravul, ba.
 
-R:
+Refren:
   C      G          C
 Hai la moșu' cu proverbe
             F                   C
@@ -15503,7 +15682,6 @@ Dai un ban dar știi că fierbe
 Fierbe-n sus și fierbe-jos
          F       C    G
 Hai la moșu' cu proverbe.
-
 Hai la moșu' cu proverbe
 Pentru-n nume și trei verbe
 Iar proverbul dureros
@@ -15540,7 +15718,7 @@ Sursa: Caiet cabană RO, p. 63
 Puș[Em]toaico,  ^  tu ai sânge de [Am]viperă  ^
 Puș[B7]toaico,  ^  îți spun adio și te [Em]las.
 
-R:
+Refren:
 [Em]  Da, da, tu, [Am]tu   ^  mi-ai înșelat simță[Em]mintele
 [Em]  da, da, tu, [B7]tu,  ^  mi-ai rănit ini[Em]ma.
 
@@ -15565,7 +15743,7 @@ Echilibrul e frânt
 Și nu știu de ce sunt cât mai sunt
 În grădina cu lujerul frânt.
 
-R:
+Refren:
 Între noi sunt și vârste și legi
 Și dreptul ce-l ai să mă negi
 Dar ca oameni și vii și întregi
@@ -15641,8 +15819,7 @@ Exemplificată pentru `C` și `G7` (singurele acorduri din melodie).
 
 **Ukulele:** Dm 2210 · C 0003 · Bb 3211 · A 2100 · D 2220
 
-Refren:
-Se fluieră următoarea progresie de acorduri `Dm` `C` `Bb` `A`
+Notă: Refrenul se fluieră.
 
 ```text
 [D]Singur, singur, singur, [C]singur
@@ -15650,16 +15827,22 @@ Se fluieră următoarea progresie de acorduri `Dm` `C` `Bb` `A`
 [C]Doarme și [Dm]hangiul
 Străzile-s [C]deșarte
 [Bb]Singur, [A]singur
+
+Refren:
+Dm C Bb A
+
 [D]Plouă, plouă, plouă, [C]plouă
 Vreme de [Dm]beție
 Și s-[C]asculți, s-asculți [Dm]pustiul
 Ce melanco[C]lie
 [Bb]Plouă, [A]plouă
+
 [D]Nimeni, nimeni, nimeni, [C]nimeni
 Cu atât mai [Dm]bine
 Și de-[C]atâta, de-atâta [Dm]vreme
 Nu știe de [C]mine
 [Bb]Nimeni, [A]nimeni
+
 [D]Singur, singur, singur, [C]singur
 Vreme de [Dm]beție
 I-[C]auzi cum mai [Dm]plouă
@@ -15675,8 +15858,9 @@ Ce melanco[C]lie
 
 **Ukulele:** Dm 2210 · G7 0212 · D 2220 · G 0232
 
+Intro: X1 X2 X3 `A7`
+
 ```text
-X1 X2 X3 A7
 1.
 Ce surpriză, ce surpriză că tu ai sunat
        Dm  G7      D    G
@@ -15687,7 +15871,7 @@ Ce să facă, doar învață, repetă neîncetat
 A uitat demult de-ai ei prieteni
 Te așteaptă și suspină ca un plop însingurat
 Deși nu e nimeni vinovat.
-R:
+Refren:
 N-o să-și creadă ochilor când o să te vadă
 Va plînge sigur și te va îmbrățișa
 N-am să-i spun nimic, e mare să-nțeleagă
@@ -15712,9 +15896,9 @@ Neobosită-ntruna doar învață
 
 **Ukulele:** G 0232 · Am 2000 · D7 2223 · B 4322 · C 0003 · Bm 4222
 
-```text
 V.Șeicaru
 
+```text
 1.
 G               Am
 Și vine vremea câteodată
@@ -15730,7 +15914,7 @@ Cu gândul că vei revedea
 Același tren de odinioară
 Din care ai plecat cândva.
 
-R:
+Refren:
     G       Bm      C             G
 Etern pasager, mai vine un tren
     Am           D7          G
@@ -15767,11 +15951,13 @@ Sclipind la ultimul vagon.
 [G]Cu gândul ca vei reve[C]dea
 [E]Același tren de-odini[F]oară
 [F]Din care ai plecat [G]cândva
+
 Refren:
 [C]Etern pasa[Em]ger, mai [F]vine un [C]tren
 [Dm]Adio mai [G]trece un [C]tren
 [C]Iubirea me[Em]reu, [F]aleargă spre [C]noi
 [Dm]C-o floare și-o [G]gară în ^doi
+
 [C]Va mai pleca un tren și [Dm]iată
 [G]Un vis pe care-l credeam [C]stins
 [E]Ne luminează viața [F]toată
@@ -15780,7 +15966,8 @@ Refren:
 [G]Uitată pe un vechi pe[C]ron
 [E]Și alergând să prindem [F]scara
 [F]Sclipind la ultimul [G]vagon
-Refren:
+
+Refren
 ```
 
 Notă: Măsura 3/4. Ciupitură:
@@ -15917,7 +16104,7 @@ Până ce din nervii noștri vor ști
          Dm          G
 Duminică la noi acasă.
 
-R:
+Refren:
    C          F             C
 O, oare te vindecă de zare
      Dm            G              C         G
@@ -15959,15 +16146,16 @@ Vrednici măcar de-o întrebare.
 
 **Ukulele:** Am 2000 · Dm 2210 · E 4442
 
-```text
 Ducu Bertzi
+
+```text
 1.
     Am                Dm               Am
 SĂracă inima me’'
      Dm         Am           E          Am
 Fost-am la doftor cu ie'.
 
-R:
+Refren:
     Dm          Am
 Hai hai, inimă hai,
      E            Am
@@ -16014,7 +16202,7 @@ Noi mai pe din gios om mere.
 [Dm]Fost-am [Am]la dof[E]tor cu [Am]ie'
 [Dm]Fost-am [E]la dof[Am]tor cu ^ie'
 
-Refren
+Refren:
 [Dm]Ai ^hai, i[Am]rima ^hai,
 [E]La mul^te re[Am]le mă ^dai
 [Dm]Hai ^hai, i[Am]rima ^hai,
@@ -16098,7 +16286,7 @@ Două lumine
       Em           D          Em       D
 Pe noptiera ta pâlpâind pe-nserate.
 
-R:
+Refren:
     G               Em
 Ah, e uitarea o ușă ce-o-ncui
        Am                D
@@ -16291,14 +16479,16 @@ Refren 2:
 [Am]Înfioară [E]noaptea [Am]rătăcind per[E]deaua
 [Am]Trec la [E]rând duminici [Am]fără nici un ^rost
 
-Refren 1 + /Refren 2/ x2
+Refren 1
+Refren 2 x2
 
 [Am]Gândul meu în[E]toarce [Am]amintiri ui[E]tate
 [Am]Hai înspre [E]duminici [Am]să plecăm în ^doi
 [Am]Va veni și [E]ziua [Am]cea dintâi din [E]toate
 [Am]Inventată [E]parcă [Am]numai pentru ^noi
 
-Refren 1 + /Refren 2/ x2
+Refren 1
+Refren 2 x2
 ```
 
 #### Strada Popa Nan
@@ -16388,7 +16578,7 @@ Refren:
 [Dm]Mâna vai, pe ^strune-mi moare
 [E]  și pe tine ^nu te doare.
 
-Refren x 2
+Refren x2
 
 3.
 [Am]Vine vara, ^iarna vine,
@@ -16433,7 +16623,7 @@ SĂ fim dintre acei ce știu să rabde
      E                      A
 Cum norii trec și râurile curg.
 
-R:
+Refren:
   C G     Am      C    G    Dm      G
 Mmm ...
   C G     Am     Dm     C   Am      Dm        G
@@ -16506,17 +16696,20 @@ Cine te mai scaldă-n ploi de [E]stele
 Cine-ți șterge uneori lacrimă tăcerii din cuv[Am]ânt
 [A7]Cine-ți mai clădește-n zori din nisipul somnului cas[Dm]tele
 Dacă-i [Am]vânt pe pă[E]mânt și lacrimi nu mai [Am]sunt
+
 Refren:
 [A7]Mai [Dm]știi [G]vara cu miros de [C]alge
 Și pierdutele ca[E]targe de la țărmul unei [Am]mari
 [A7]Mai [Dm]știi și [G]acel tango re[C]toric
 Prin decorul aleg[E]oric dintr-un vis fără ur[Am]mări
+
 [Am]Cine-ți mai aduce vesti,
 Cine-ți mai rămâne lângă [E]nume?
 Cine afla unde ești după noaptea visului stin[Am]gher
 [Am]Cine-ți cheamă din povești vara unui loc uitat de [Dm]lume
 Dacă-n [Am]cer e doar [E]ger și totuși eu mai [Am]sper
-Refren:
+
+Refren
 ```
 
 #### Târg de sclavi
@@ -16570,7 +16763,7 @@ Mi-este tare teamă de frunzele moarte
 Teamă de pajiștile de rouă pline,
 Îndat-am s-adorm, dacă nu mă trezești
 Inima-mi rece-o voi lăsa lângă tine.
-R:
+Refren:
 Dm       G            Dm
 Ce sună departe așa, dragostea?
                                Dm     A   Dm    A
@@ -16650,7 +16843,7 @@ Notă: `D` și `D4` se cântă unul după altul, două într-o singură măsură
 [G]Și pe orice drum [Em]ca un vers postum
 [C]Vine frunza în în[D]tâmpinare. ^ ooo
 
-R:
+Refren:
 [G]Și-am să-ți scriu scrisori
 [Em]Pe tulpini de flori
 [C]De lumina stele[D]lor pătrunse
@@ -16753,7 +16946,7 @@ Motoarele lumii sunt stinse
 Rețele pe căi au căzut
 Un mare pustiu pe cuprins e
 Trezește-le tu cu-n sărut.
-R:
+Refren:
 Am         Dm
 Și totuși există iubire,
    E                 Am
@@ -16837,7 +17030,6 @@ Mă furișez în taină mare
 Cum șerpii pieile își lasă / x2
 
 Refren x2:
-
    F         C
 Să fie iarnă și zăpadă
  G             Am
@@ -16932,7 +17124,7 @@ SĂ plecăm în munți unde-s numai punți
 Am        B7          Em
 Unde merg și vulturii pe jos.
 
-R:
+Refren:
 Am     Em
 Ce a fost a fost
    B7       Em
@@ -17166,31 +17358,37 @@ Să redevii ființă.
 [Em]Cu milă și tristă mi[C]rare
 [D]Voi duce-o cu mine me[G]reu
 Voi [B7]duce-o cu mine me[Em]reu
+
 [Em]Și-apoi într-o zi oare[C]care
 [D]În care-mi va fi cel mai [G]greu[B7]
 [Em]Voi pune-o în vechi calen[C]dare
 [D]Duminica trupui [G]meu
 [B7]Duminica trupui [Em]meu
+
 Refren:
 [D]Fiori prin mine [G]umbla
 [Am]Și nu am tre[Em]buință
 [D]Te rog pe tine [G]umbra
 Să [B7]redevii fi[Em]ință.
+
 [Em]Flămând de iubirea în[C]treaga
 [D]Pe vremi cu amurg moho[G]rât[B7]
 [Em]Când zorile noaptea-și dez[C]leagă
 [D]Mă satur c-o umbră și-[G]atât
 [B7]Mă satur c-o umbră și-[Em]atât
+
 [Em]Și sufletul meu te mai [C]roagă
 [D]Magnetic catarg cobo[G]rât[B7]
 [Em]Tu, umbra tacuta și [C]dragă
 [D]Așează-ți fularul la [G]gât
 [B7]Așează-ți fularul la [Em]gât
+
 [Em]O umbră se-nchide în [C]mine
 [D]O umbră prin mine [G]trecu[B7]
 [Em]I-atâta de RĂU că e [C]BINE
 [D]I-atât de MULT dacă e [G]NU
 [B7]I-atât de MULT dacă e [Em]NU
+
 [Em]Bacovia-și iese din [C]sine
 [D]Și râde în A și în [G]U[B7]
 [Em]O umbră în viata mă [C]tine
@@ -17326,7 +17524,7 @@ Cu [E]traiul lor cel fără [Am]vină
 Chiar [F]dacă eu știam c-as[Am]cunde
 Și [F]fantezie și lu[E]mină.
 
-R:
+Refren:
 Dar unde dragoste nu [Dm]e nimic nu [G]e
 Nici soare [C]nu-i nici viață [Am]nu-i
 Iar eu mă simt al [Dm]ni[E]mă[Am]nui
@@ -17366,11 +17564,13 @@ Să [F]le transforme în tre[E]cut.
 [C]Și tot ce [G]e bucu[C]rie
 [C]Să-mparta [F]lumina cu [C]voi
 [G]Să-mparta lu[F]mina cu [C]voi
+
 Refren:
 [F]Viata e [C]tot [G]viata e [C]tot
 [G]Tot ce ne-a [F]fost dăr[C]uit
 [F]Toți să tră[C]im [G]toți să iu[C]bim
 [G]Viata la [F]plus infi[C]nit
+
 [C]În mână iu[G]birii cu[C]rate
 [C]Mireasma de [F]floare sun[C]tem
 [C]Și strune [G]îngemă[C]nate
@@ -17381,7 +17581,9 @@ Refren:
 [C]Iubirea mea [G]va a[C]șează
 [C]Pe frunte [F]cununa de [C]flori,
 [G]Pe frunte cu[F]nuna de [C]flori.
+
 Refren
+
 [C]Prieteni va [G]fac azi ur[C]are
 [C]La bine să [F]fiți și la [C]greu
 [C]Și să iu[G]biți fie[C]care
@@ -17392,7 +17594,8 @@ Refren
 [C]Mulți ani, mulți [G]ani să trăi[C]ască
 [C]Trăiască iu[F]birea în [C]veci
 [G]Trăiască iu[F]birea în [C]veci
-Refren 2X
+
+Refren x2
 ```
 
 #### Vânare de vânt
@@ -17411,7 +17614,7 @@ Be[C]fore she [F]sleeps in the [G7]sand  ^
 Yes, and [C]how many [F]times must the [G7]cannonballs [C]fly
 Be[C]fore they're [F]forever [G7]banned.  ^
 
-Refren engleza:
+Refren 1:
 The [F]answer, my [G7]friend, is [C]blowin' in the [Am]wind,
 The [F]answer is [G7]blowin' in the [C]wind.  ^
 
@@ -17422,7 +17625,7 @@ Pân-a[C]jung pe ni[F]sip pentru [G7]somn?  ^
 Câte [C]bombe vor [F]mai sfârte[G7]ca vieți în[C]tregi,
 Pân'să [C]le inter[F]zicem pe [G7]veci?  ^
 
-Refren româna:
+Refren 2:
 Răs[F]punsul, pri[G7]eteni, e vâ[C]nare de [Am]vânt,
 Răs[F]punsu-i vâ[G7]nare de [C]vânt.  ^
 
@@ -17433,7 +17636,7 @@ Până [C]liberi per[F]mis li-i a [G7]fi?  ^
 De [C]câte ori [F]omul [G7]vede un [C]rău,
 Și [C]tace, întor[F]când capul [G7]său?
 
-Refren româna
+Refren 2
 
 De [C]câte ori [F]omul în [G7]sus va pri[C]vi,
 Până [C]cerul să-l [F]vadă de-a[G7]juns?  ^
@@ -17442,9 +17645,9 @@ Că s-a[C]udă al [F]gurilor [G7]plâns?  ^
 Câți mai [C]au de mu[F]rit că s-af[G7]lăm în sfâr[C]șit,
 Că [C]oameni prea [F]mulți au mu[G7]rit?  ^
 
-Refren româna
-Refren engleza
-Refren româna
+Refren 2
+Refren 1
+Refren 2
 ```
 
 #### Vara promisă
@@ -17546,9 +17749,10 @@ Refren
 
 **Ukulele:** A 2100 · D 2220 · E 4442
 
-```text
 Anda CĂlugăreanu
-R:
+
+```text
+Refren:
 A
 Verde crud, verde crud
    D           A
@@ -17600,6 +17804,7 @@ Refren:
 [A]Sub al [A7]vremu[D]rilor joc.
 
 Refren
+
 [G]Dintr-un fluier de răchită
 [D]Primavara, [G]prima[D]vara
 [G]O copilă poposită la [D]fântâna te-ngână
@@ -17640,11 +17845,13 @@ N-am [D]nimic de făcut și tot stau și iar stau.
 [G]Minimum de e[D]fort
 Ca viața [A7]grea să o su[D]port.
 [No Chord]Stai drept și fă-i fata, e-o atât de complicată viata.
+
 Refren:
 La di da di [D]da da, la di da di [A]da da,
 Cum scăpam o[A7]dată de complicată [D]via[A]ta? [D]
 Viața-i [D]încarcata, viața-i compli[A]cată,
 Trebuie-usura[A7]ta prea complicată [D]via[A]ta. [D]
+
 [G]Renunta la luptă și [D]chin,
 Și te [A7]complica mai pu[D]țin.
 Și [A]plec la plimbare, n-am nimica de mâncare,
@@ -17653,7 +17860,9 @@ Găuri în [A]tălpi, pun picioru-n pământ,
 La [D]muncă nu merg, ca nici slujbe nu sunt.
 [G]Impozitul creste [D]iar,
 Ce viata [A7]complicată [D]am!
+
 Refren
+
 La di da di [D]da da, viața-i încar[A]cata,
 La di da di [A7]da da, viața-i [D]compli[A]cată, [D]
 Cum scăpam [D]odată, de complicată [A]viata?
@@ -17709,7 +17918,9 @@ Doar un hoț de cârciumar (hoț d
 cârciumar! ha-ha!)
 Care are marfă proastă Și-o ne
 Ce se ține c-un jandar'.
+
 Refren
+
 Când te duci pe drumul mare
 La plimbare
 Este praf de nu te vezi:
@@ -17721,7 +17932,9 @@ De țânțari subțiri la glas, (sss! tz
 
 Înzestrați la cap c-o sculă Minusculă,
 Cu pretenție de nas... (o-ho-hopa!)
+
 Refren
+
 Când se ia cate-o măsură, Lumea-njură
 Pe agentul sanitar
 Și-l întreabă fără noimă:
@@ -17752,7 +17965,9 @@ natură
 ie ...
 Să mă duceti cu alai !
 e
+
 Refren
+
 Meargă pictorii la țară (da!) Ca să piară
 vastă
 De căldură și de praf ! (așa le trebuie!)
@@ -17769,6 +17984,7 @@ Cu trăsuri, femei cochete (ee!)
 rtă
 (hei!)
 -tz-tz-tz!)
+
 Refren
 ```
 
@@ -17781,7 +17997,7 @@ Refren
 **Ukulele:** G 0232 · C 0003 · D 2220 · A 2100 · E 4442 · C9 0201
 
 ```text
-Intro: 2X
+Intro x2:
 [G]La, ra-ra-ru, la-p-ta,
 La, ri-ra-ra-ra,
 [C]La, ri-li-lu-li-p-ți
@@ -17884,7 +18100,6 @@ Notă: Cu acorduri barate sună mai aproape de original: `G` 355433, `C` 335553,
 [E]Important e ^cât și cum gân[A]desc.  ^
 
 Refren:
-
 /[D]Lume, ^lume, [G]soră [D]lume,/ x2
 [G]De ce ești rea, [D]rea de gură,
 [A]De ce ne pri^vești cu [D]ură?  ^
@@ -18012,15 +18227,18 @@ Fill
 Și rându[A]nelele-au ple[D]cat
 Pustii sunt [Bm]lanuri și câm[G]pii
 Pustii sunt [A]horele din [D]sat.
+
 Refren:
 [D]Tra la la [Bm]la la la la la la la [G]la la la la la la la
 [A]La la la la la la la [D]la
 [D]Tra la la [Bm]la la la la la la la [G]la la la la la la la
 [A]La la la la la la la [D]la
+
 [D]Când vio[Bm]rica va-nflo[G]ri
 Și rându[A]nica va so[D]si
 Atunci va [Bm]creste iar, în [G]bolți
 Frunza bu[A]tucilor de [D]vii.
+
 [D]Iar când cu [Bm]flori și fân co[G]sit
 Va trece [A]vara pe câm[D]pii,
 În aur [Bm]lanurile-or [G]fi
@@ -18188,6 +18406,8 @@ Refren x2
 **Chitară:** G 320003 · D xx0232 · C x32010 · Am x02210 · B7 x21202 · Em 022000
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Am 2000 · B7 2322 · Em 0432
+
+Intro:
 
 ```tab
 ||--3--2--0-------0---------2---------0--3--2-----3---||
@@ -18538,16 +18758,16 @@ E fum și este scrum și simt că-nebunesc
 
 **Ukulele:** C 0003 · G 0232 · F 2010 · D 2220 · A 2100
 
-```text
 Compact
 
+```text
 1.
 [C]  În [G]seara asta [F]mare  [G]
 [C]  Cu [G]toții vom cân[F]ta[G]a
 [C]  Va [G]fi o sărbă[F]toare  [G]
 [C]  Ce [G]n-o putem ui[F]ta[G]a
 
-R:
+Refren:
 [C]  Ee[G]e, ee[F]e e[G]e
 [C]  Ee[G]e, ee[F]e e[G]e
 
@@ -18563,7 +18783,7 @@ Pe [D]care [A]cu adevă[G]ra[A]at
 Să-l [D]simți a[A]proape de [G]tine  [A]
 Când [D]viața [A]greu te va-ncer[G]ca[A]a.
 
-R:
+Refren:
 [D]  Ee[A]e, ee[G]e e[A]e
 [D]  Ee[A]e, ee[G]e e[A]e
 ```
@@ -18614,43 +18834,52 @@ Riff 1        Riff 2         Riff3         Turnaround
 -0-----0-0---|--5-----7-5---|-5-----9-8-7-|-4-4-5-5-6-6-7-7-|-4-5-6-7-2-2-2-2-
 -x-----x-x---|--x-----x-x---|-x-----x-x-x-|-----------------|---------0-0-0-0-
 Slide          Slide         Slide
-Intro: Riff 1, Riff 2, Riff 1
 ```
+
+Intro: Riff 1, Riff 2, Riff 1
 
 ```text
 Păi pa Maria or gasâtu'[Riff 1]
 Dup-o săptămână[Riff 2]
 Era în fântâna[Riff 1]
 Cu galeata-n mana[Riff 3 + Turnaround]
+
 Refren:
 Păi cu galeata-n mâna,[Riff 1]
 Păi cu galeata-n mâna,[Riff 2]
 Păi cu galeata-n mâna,[Riff 1]
 Păi cu galeata-n mâna.[Riff 3 + Turnaround]
+
 Păi pa Vasile l-or gasâtu'[Riff 1]
 Tocma dup-un an[Riff 2]
 Era la volan[Riff 1]
 Înghețat buștean[Riff 3 + Turnaround]
+
 Păi pe Grigore l-o gasâtu'[Riff 1]
 Dup-un an jumate[Riff 2]
 Zâmbea ferisitu'[Riff 1]
 Cu cuțâtu-n spate.[Riff 3 + Turnaround]
+
 Păi pe Timofte l-o gasâtu'[Riff 1]
 Dup-un an s-o vară,[Riff 2]
 În chioșcu de fanfara,[Riff 1]
 Atârnat de-o sfoara.[Riff 3 + Turnaround]
+
 Păi pe Dumitru l-o gasâtu'[Riff 1]
 Într-un mod cam drastic,[Riff 2]
 Într-un sac de plastic,[Riff 1]
 Și zâmbea sarcastic.[Riff 3 + Turnaround]
+
 Păi pe Florica or gasâtu'[Riff 1]
 În baia de electroliza,[Riff 2]
 Păi, cu păru' ravasâtu',[Riff 1]
 Și degetele-n priză.[Riff 3 + Turnaround]
+
 Păi pe Mihaiu l-o gasâtu'[Riff 1]
 Într-un an bisect,[Riff 2]
 Se credea deștept,[Riff 1]
 Cu o ranga-n piept.[Riff 3 + Turnaround]
+
 Păi pe Gheorghita l-o gasâtu'[Riff 1]
 în August 30.[Riff 2]
 Era jos în beci,[Riff 1]
@@ -18768,9 +18997,11 @@ Zboară-n zări [D]nebun
 Zboară peste [A]noi
 Nu se n-toarce µ[D]napoi
 (x2 - a două oară cu vocea crescendo)
+
 Refren:
 [D]La la la la la [G]lala lala la [D]la
 Nah nah nah [A]nană na na na na na [D]na  (x2)
+
 [D]Dorul, ce [G]ți-e menit
 [D]Doar [E]tu l-ai au[E7]zit
 [D]Nor e, și [Gm]stea e, și [D]pasăre-n [A]zbor
@@ -18779,6 +19010,7 @@ Numai tu îl știi
 [D]Cum nu e [E]steaua-n [E7]cer
 [D]El se în[Gm]dreaptă, spre [D]oameni, în [A]zbor
 Prin văzduhuri plu[D]tind
+
 Bridge
 Refren
 ```
@@ -18856,7 +19088,7 @@ Bm         G            A            G            Bm
 A
 spun...
 
-Refren:
+Refren 1:
       G      D        Em          A      G      D
 Ești așa frumoasă și dacă m-ai iubi, aș atinge luna
     Em           A
@@ -18871,12 +19103,12 @@ Amintirea ta,
 În fiecare zi mi-e dor de tine și mă-ntreb de ce nu am știut să-ți
 spun...
 
-Refren
+Refren 1
 
 În fiecare zi mi-e dor de tine și mă-ntreb de ce nu am putut să-ți
 spun...
 
-Refren:
+Refren 2:
 Ești așa frumoasă și dacă m-ai iubi, aș atinge luna și ne-am iubi o
 viață într-o zi
 Esti așa frumoasă și dacă m-ai iubi, aș atinge luna
@@ -19004,8 +19236,7 @@ O nebunie și-am ajuns,
              D Em  B7
 Eroul noptii încolțit
 
-Refren:
-
+Refren 1:
 D   A G   Bm    A               Bm
 Hăituit, mereu, viața mea ca un trofeu
 D   A G   Bm      A               Bm
@@ -19024,8 +19255,7 @@ Din noptile în care se sting,
 Un gând în minte mi-a rămas,
 Disperarea s-o înving.
 
-Refren:
-
+Refren 2:
 Hăituit, mereu, viața mea ca un trofeu,
 Hăituit, târziu, nu contează mort sau
 viu.
@@ -19057,7 +19287,7 @@ Frumoasă-i luna în amurgul serii,
 Dar grele-s clipele durerii
      Am          E        Am
 Atunci când tu adio îmi șoptești.
-R:
+Refren:
     Am      Dm          G
 Îmi pare rău, iubirea mea
           C            Am
@@ -19085,32 +19315,39 @@ Eu nu te-am dat nicicând uitării
 [Am]Ca-n poiana [Em]lui Sim[Am]ion
 [Am]Hora mare în [C]crâng s-a-n[G]cins
 [Am]Și tot satul [Em]a cu[Am]prins.
+
 [Am]S-a pornit de cu [C]zori un [G]zvon,
 [Am]Ca-n ograda [Em]lui Si[Am]mion
 [Am]Se întrec flă[C]căii-n [G]joc
 [Am]Și cu fetele [Em]la mij[Am]loc.
+
 Refren:
 [G]Sună clopotul: [C]ding, dang, ding, dang,
 [G]Clopoțeii: [Am]ding, deng, ding
 [G]Și tălăngile: [C]clin, clan, clin, clan,
 [Em]Eu oițele [Am]mi-le str[Em]âng
 [G]Și-am să plec și [Em]eu în cr[Am]âng.
+
 [Am]S-a pornit de cu [C]zori un [G]zvon,
 [Am]Că l-au dat jos [Em]de pe [Am]tron.
 [Am]Pe călăul [C]cel u[G]rât,
 [Am]L-au scurtat cam [Em]pân'la [Am]gât.
+
 [Am]Am pornit de cu [C]zori la [G]joc
 [Am]Și acum ne învâr[Em]tim în [Am]loc
 [Am]Și de atâta [C]învâr[G]tit
 [Am]Gropi adânci am [Em]bătu[Am]cit.
+
 [Am]De vom mai ju[C]ca o [G]zi
 [Am]Gropile s-or [Em]adân[Am]ci
 [Am]Și de-o fi să mai ju[C]cam un [G]an,
 [Am]Vom rămâne fără-[Em]un golo[Am]gan.
+
 [Am]Și-am plecat de cu [C]zori la [G]joc
 [Am]Și acum ne învâr[Em]tim în [Am]loc.
 [Am]Bate Ioane pasul [C]mai cu [G]foc,
 [Am]Să ne fie ^cu noroc!
+
 [Am]Și de-atâta [C]învâr[G]tit,
 [Am]Gropile s-au [Em]adân[Am]cit
 [Am]Și acum să [C]vezi be[G]lele;
@@ -19125,9 +19362,11 @@ Refren:
 
 **Ukulele:** Am 2000 · Am7 0000 · Dm 2210 · E7 1202 · E 4442 · G 0232
 
+Intro:
+
 ```tab
 Am     Am7        Dm        E7
-Intro:   e---0--0-----3--0--0----1--1--1---0--0--0-------
+e---0--0-----3--0--0----1--1--1---0--0--0-------
 b---1--0h1---1--1--0h1--3--3--3---3--3--3-------
 g---2--2-----2--2--2----2--2--2---1--1--1-------
 d---2--2-----2--2--2----0--0--0---2--2--2-------
@@ -19144,11 +19383,13 @@ Tu și [E7]eu eram în [Am]stare
 Să îm[E7]părțim aceeași ți[Am]gară
 [Am]Și ultimul plic de [Dm]cafeaa[E7]aaaa[Am]aaaa
 [Am]Îți amintești ce bine [E]era...?
+
 Refren:
 [Am]Jumătate [Am7]tu, [Am]jumătate [Dm]eu
 Cre[E]deam că vom [G]fi împre[Dm]ună me[Am]reu
 [Am]Jumătate [Am7]tu, [Am]jumătate [Dm]eu
 Eram doar al [E]tău, erai sufletul [Am]meu
+
 [Am]Îți amintești ce simplu [Dm]era....? Ce [E7]simplu [Am]era
 [Am]Și totul era de la [Dm]sine
 Tot [E7]raul de acum era [Am]bine
@@ -19156,6 +19397,7 @@ Tot [E7]raul de acum era [Am]bine
 [Am]Să te iei în piept și cu Dumne[Dm]zeu
 [Am]Pentru dragos[Dm]tea t[E7]aaaaa[Am]aaa
 [Am]Îți amintești ce simplu [E]era...?
+
 [Am]Îți amintești ce bine [Dm]era?
 Să pri[sE7]vim din balcon un răsă[Am]rit de soare
 [Am]Îți amintești cum tă[Dm]ceam?
@@ -19176,8 +19418,9 @@ Notă: Pentru tonalitatea originală, capo în poziția a 2-a.
 
 **Ukulele:** Em 0432 · B7 2322 · G 0232 · D 2220 · E 4442 · A 2100 · E7 1202
 
-Intro (opțional și inexact)
-Gtr I
+Notă: Introducerea este opțională, iar tabulatura este aproximativă. Gtr I.
+
+Intro:
 
 ```tab
 |-^7----3--5--7---5--7-------------------------^0--|
@@ -19255,8 +19498,9 @@ Notă: Măsura 4/4; acordaj standard.
 
 **Ukulele:** Bm 4222 · A 2100 · G 0232 · B 4322
 
+Intro x2: `Bm` `A` `G` `A`
+
 ```text
-Intro:  Bm A G A x2
 [Bm]Îmi spui ca totul e bine, [A]ca totu-i firesc
 [G]Încet m-apropii de tine, [A]nu știu cum ai vrea să-ți vorbesc
 [Bm]Aștept în camera goală, [A]un semn de la tine acum
@@ -19295,12 +19539,14 @@ G|---4/5--4--2--0--2--------|
 
 **Ukulele:** F 2010 · G 0232 · Am 2000
 
+Intro: `F` `G` `F` `G` `Am`
+
 ```text
-Intro: F G F G Am
 [F]Aș vrea să știi că [G]uneori când ești de[Am]parte
 [F]Aștept un tren ce [G]poate nu va mai [Am]veni
 [F]Și amintirile sunt [G]pagini într-o [Am]carte
 [F]Cu pașii goi pe [G]străzile pus[Am]tii
+
 Refren:
 [F]Unde am greșit
 Tu [Am]poate știi mai bine
@@ -19312,10 +19558,12 @@ De [Am]chipul tău sunt pline
 [F]Stai, [G]nu ple[Am]ca
 (Mai stai, o clipă doar mai stai)
 [F]Stai, [G]nu ple[Am]ca
+
 [F]Aș vrea să știi că [G]uneori mi-e dor de [Am]tine
 [F]Și depărtarea [G]nu mă va putea [Am]opri
 [F]În urmă ta rămân po[G]vești cu rău și [Am]bine
 [F]Și pașii goi pe [G]străzile pus[Am]tii
+
 Refren
 ```
 
@@ -19371,7 +19619,8 @@ Ce [C]mult [G]o [Am]să [Em]mă [D]doară
 Din acea [C]seara
 Ultima [Am]oară
 Când ne-am [G]văzut
-Refren 2x:
+
+Refren x2:
 [G]Mi-e dor de [C]ochii tăi
 Ce-au fost [G]atât de rai
 Și m-au [Em]făcut să cred
@@ -19380,6 +19629,7 @@ Mi-e dor de [C]ochii tăi
 Ce-au fost [G]atât de rai
 Și m-au [Em]mințit frumos
 De la-[D]nceput
+
 [G]Îl mai am și-acum
 Bi[C]le[G]tul [Am]tău [Em]aca[D]să
 Lăsat pe [C]masă
@@ -19388,8 +19638,11 @@ Lăsat pe [C]masă
 Fata fru[C]moasă
 Chiar de [Am]nu-ți pasă
 Ce simt [G]acum
-Refren 2x
+
+Refren x2
+
 Solo
+
 [G]Nu regret nimic
 Din [C]ce-am [G]tră[Am]it [Em]cu [D]tine
 Ceva din [C]mine
@@ -19398,7 +19651,8 @@ Ca [C]to[G]tul [Am]mer[Em]ge [D]bine
 Atât cât [C]tine
 Și nu știu [Am]cine
 Din noi doi a [G]greșit
-Refren 2x
+
+Refren x2
 ```
 
 #### Mica țiganiadă
@@ -19619,8 +19873,9 @@ Au trecut ani, dar au trecut ani
 
 **Ukulele:** C 0003 · Dm 2210 · F 2010 · G 0232 · Am 2000
 
+Intro: `C` `F` `G` `C`
+
 ```text
-Intro: C F G C
 [C]De vrei să [Dm]știi cum pot [F]trăi fără de [G]tine
 [C]De vrei să [Dm]știi ce rost mai [F]are viața [G]mea
 [C]Pot să-ți răs[Dm]pund că mă des[F]curc destul de [G]bine
@@ -19629,6 +19884,7 @@ Intro: C F G C
 [C]Te-am cău[Dm]tat acolo [F]unde nu [G]erai
 [C]Ți-am poves[Dm]tit câte în [F]luna și în [G]stele
 [C]Te-am înțe[Dm]les cu mult mai [F]mult decât do[G]reai.
+
 Refren:
 Și [Am]poate [F]ar fi fost mai [G]bine să te [C]iert
 Și [Am]poate [F]ar fi fost mai [G]bine să te [C]cert
@@ -19640,11 +19896,14 @@ Dar nu-mi mai [C]pasă
 [F]Nu-mi mai [G]pasă de [C]tine
 Nu-mi mai [C]pasă, [F]nu
 Nu-mi mai [G]pasă de [C]noi
+
 [C]Nu mai tră[Dm]iesc o noapte [F]plină de hi[G]mere
 [C]Nu mă mai [Dm]mint ca as [F]conta în viața [G]ta
 [C]M-am sătu[Dm]rat de gustul [F]lacrimilor [G]mele
 [C]Și n-am gă[Dm]sit fe[F]meia ce mă [G]cauta.
+
 Refren
+
 Solo
 Dar nu-mi mai [C]pasă
 etc...(fade ouț)
@@ -19705,6 +19964,7 @@ Cu iu[D]bire, [E7]câmpia din [A]voi
 De la [D]păsări, [E7]curajul în [A]zbor
 [D]Oameni, [F#]oameni, cau[Bm]tati
 [E7]Foc de [D]soare, [A]străluci[D]tor
+
 Bridge:
 [D]Fir de aur, se [D7]întalta, către [G]soare , mereu
 Fir de [Em]aur, vis de [E7]aur, cântul [A]vostru și al meu
@@ -19730,17 +19990,20 @@ Cu iu[D]bire, [A]cărări[D]le.
 [E]N-aș mai putea să fiu banal, dar [C#m]știu
 [E]Ca pentru tine e prea târ[C#m]ziu
 [A]În noap[B]te, [A]în șoap[B]te.......
+
 Refren:
 Voi [E]aproape, voi fi [C#m]acolo
 Voi fi me[A]reu în urmă [B]ta
 Eu voi [E]fi în orice [C#m]zi
 Obsesia[B]
+
 [E]Din ochi te urmă[C#m]resc
 [E]Tu știi că te pri[C#m]vesc
 [E]La geamul tău aș vrea acum să [C#m]stai
 [E]Să îmi arăți tot ce [C#m]ai
 [A]În noap[B]te, [A]în șoap[B]te.......
-Refren 3X
+
+Refren x3
 ```
 
 Notă: La refren, `C#m` se prinde baré, în poziția a 4-a.
@@ -19826,6 +20089,7 @@ Nu e [C]ușor [G]nu e nici [F]greu
 [G]Să în[C]cerci acum [G]să te întorci din [F]drum
 [G]Poate că [C]eu [G]cu sufletul [F]meu
 [G]As avea a[F]tât să îți [G]spun
+
 Refren:
 Însa [C]ochii [G]tăi
 Se vor [Em]pierde în [Am]noapte
@@ -19834,6 +20098,7 @@ Lă[F]sându-mă pe [C]mine în urmă [G]lor
 Vor fi [Em]două șoa[Am]pte
 Și mi-e [F]foarte dor
 Mi-e t[G]are dor de [F]ei
+
 [G]Vreau să simt [C]caldura ta [G]când noaptea va [F]veni
 [G]Doar ste[C]lele să [G]știe ca ai so[F]sit
 [G]Părul tău va fi iar [C]ud de rouă [G]în zori de [F]zi
@@ -19848,7 +20113,7 @@ Mi-e t[G]are dor de [F]ei
 
 **Ukulele:** Em 0432 · Em7 0202 · Am 2000 · Am7 0000 · C 0003 · D 2220 · Bm 4222
 
-Intro riff:
+Intro:
 
 ```tab
 E||------------------||
@@ -19869,14 +20134,17 @@ Em Em7 Am Am7 riff
 [Em]Cu aripi [Em7]oarbe mi se [Am]zbat în [Am7]piept
 [Em]Le caut ve[Em7]șnic, fără [Am]ele mi-e [Am7]greu
 [C]Sunt urme albe peste [D]sufletul meu
+
 Refren:
 [C]Pă[Bm]sări de [Em]fum
 [C]Flă[Bm]cări în [Em]drum
 [C]Pă[Bm]sări de [Em]fum...
+
 [Em]Mi-aduc tris[Em7]tețe, mi-a[Am]duc bucu[Am7]rii
 [Em]Mi-aduc lu[Em7]mina pentru [Am]o nouă [Am7]zi
 [Em]Le caut ve[Em7]șnic, fără [Am]ele mi-e [Am7]greu
 [C]Sunt urme albe peste [D]sufletul meu
+
 Refren
 ```
 
@@ -19898,7 +20166,7 @@ Te pe[Dm]trec și mă ^uit la tine
 [Am]  Parcă pierd ce^va din mine
 [B]Zău, ^  îmi e [E]greu  ^
 
-Refren1:
+Refren 1:
 Poate dacă [Am]ploaia s-ar o[Dm]pri
 Și din [G]cer n-o să mai [C]cadă [E]lacrimi
 [Am]Stele-ar răsă[Dm]ri, tu ai ve[G]ni  ^
@@ -19907,11 +20175,10 @@ Supă[Am]rat sunt Doamne [Dm]iar
 Stau în [G]cârciumă să-mi [C]'nec a[E]marul
 [Am]Beau și te aș[Dm]tept până la [G]zi  ^
 
-Refren2:
+Refren 2:
 Plouă în[Dm]cet, în[G]cet
 Plouă și-mi [Dm]es[(G)]te [Am]dor
 De ochii [Dm]tăi că[G]prui îmi e [Am]dor  ^
-
 Plouă în[Dm]cet, în[G]cet
 Plouă și-mi [Dm]es[(G)]te [Am]dor
 De ochii [Dm]tăi să [G]mor îmi e [Am]dor  ^
@@ -19923,7 +20190,8 @@ Poza [Dm]ta din ser^tar o scot
 [Am]  Nu mă uit la ^ea nu pot
 [B]Zău,  ^  îmi e [E]greu  ^
 
-Refren1 x2 + Refren2
+Refren 1 x2
+Refren 2
 ```
 
 #### Poveste
@@ -19943,14 +20211,18 @@ Ca și cum [Cm]timpul ar [D7]sta în [G]loc
 El [G]era cu [Am]doi ani mai în [C]vârstă ca [D7]ea
 [Cm]Cu același tro[D]leu, [Cm]la același li[D]ceu
 Mergeau, [Cm]dar fără să [D7]fi ști[G]ut
+
 Refren:
 [C]Se-ntâmpla [Em]oare s-[D]ajungi să îți găsești
 [C]O jumă[Em]tate cu [A]care toată [D7]viața-i să trăiești
+
 [G]Peste-un timp [Am]și-au dat mână și [C]s-au logo[D]dit
 Se [G]iubeau, [Am]erau tineri [C]și n-aveau [D7]nimic
 [Cm]Însa nu mai [D]conta, [Cm]erau doar el și [D]ea
 Într-o po[Cm]veste [D7]cum n-a mai [G]fost
+
 Refren
+
 [G]Mai târziu, [Am]nici pe ei [C]anii nu i-au ui[D]tat
 Ea [C]purta oche[Am]lari, [C]el era gri[D7]zonat
 [Cm]Ședeau lângă [D]copii, [Cm]senini ca-n prima [D]zi
@@ -19981,7 +20253,9 @@ Loviturile marcate cu ^ se execută de jos în sus. A doua bătaie e mai lentă 
 
 **Ukulele:** C 0003 · Dm 2210 · G7 0212
 
-INTRO...(aproximativ):
+Notă: Tabulatura de mai jos redă aproximativ introducerea.
+
+Intro:
 
 ```tab
 C                     Dm                       G7                     C
@@ -20008,7 +20282,7 @@ Nu-mi pasă [G7]că iubitul ^ei acum nu-i [C]un bărbat  ^
 [C]Prietenii și ^VODKA sunt [Dm]aici, ți-am ^spus
 Restul [G7]nu contează ^stăm și plângem [C]un apus  ^
 
-Refren 2x
+Refren x2
 
 Solo
 [C]Soarele se ^scurge-ncet în [Dm]mare  ^
@@ -20016,7 +20290,7 @@ Timpul [G7]s-a oprit și ^viața nu mă mai [C]doare  ^
 [C]Nu mă-intere^sează cine, [Dm]cum și ce  ^
 Totul [G7]se dărâmă-n ^jur dar noi nu [C]ne-ntrebăm de ^ce
 
-Refren 2x
+Refren x2
 ```
 
 #### Primavara - Paparuga
@@ -20067,8 +20341,6 @@ F G C F G Em F
 
 **Ukulele:** C 0003 · G 0232 · Am 2000 · F 2010 · Dm 2210
 
-Bridge și Refren se repetă după fiecare strofă numerotată.
-
 ```text
 Intro:
 [C]  Într-o [G]nu știu care [Am]seară  [F][G]
@@ -20097,20 +20369,32 @@ Sub un [G]nu știu care ^pat/ x2
 [C]  Stă pi[G]tită o pi[Am]sică  [F][G]
 [C]  Tremu[G]rând și ea de [Am]frică
 
+Bridge
+Refren
+
 3.
 [C]  Termi[G]nând de ros un [Am]os  [F][G]
 [C]  Șade-un [G]câine zdrență[Am]ros  [F][G]
 [C]  Tremu[G]rând și el fri[Am]cos
+
+Bridge
+Refren
 
 4.
 [C]  Fără [G]vreun dinte [Am]ros  [F][G]
 [C]  Șade-un [G]lup foarte ner[Am]vos  [F][G]
 [C]  Tremu[G]rând și el vâr[Am]tos
 
+Bridge
+Refren
+
 5.
 [C]  Cu pie[G]dica puștii [Am]trasă  [F][G]
 [C]  Șade [G]o vânăto[Am]reasă  [F][G]
 [C]  Tremu[G]rând cu tot cu [Am]casă
+
+Bridge
+Refren
 
 Outro:
 [C]  Miti[G]tel cât un cer[Am]cel, [F]a[G]a[C]a
@@ -20140,7 +20424,7 @@ Stinge o stea - și rămâi pe sub pleoape
  Am       Am7   Am          F   Fadd9     F
 Stinge și luna amară cu un nor
 
-Refren:
+Refren 1:
   C                         F
 Roșu aprins, colorează-mi tăcerea
    C                              F
@@ -20155,7 +20439,7 @@ Când tot ce-mi doresc e roșu aprins
 Nu vreau să te pierd în lumea de-afară
 Rămâi neschimbată - roșu nestins!
 
-Refren:
+Refren 2:
 Roșu aprins colorează-mi tăcerea
 Roșu aprins pe un surâs ce s-a stins
 Roșu aprins să-mi ascundă durerea
@@ -20193,24 +20477,29 @@ Dar să [Em]nu-mi iei [C]nicio[D]dată [G]dragostea
 [G]Să-mi împrăștie [Cadd9]trupul într-o [D]mie de zări
 Dar să [C]nu-mi iei nicio[D]dată [G]dragostea
 Dar să [Em]nu-mi iei [C]nicio[D]dată [G]dragostea
+
 Refren:
 Fiindc-atunci am să [Em]mo[D]o[C]or [Cadd9]de dorul [G]tău X2
 Fiindc-atunci am să [Em]mor de dorul [C]tău și zile[G]le
 Vor fi din [Bm]nou așa cum [Am]au mai fost       [D]
 De dorul [G]tău
+
 [G]Poți să mă torni [Cadd9]într-un pahar [D]cu apa
 [G]Sau să mă uiți pe [Cadd9]fundul marii printre [D]peștii răpitori
 [G]Să mă lași să [Cadd9]plutesc pe un val din [D]marea moartă
 [G]Sau din cer cu [Cadd9]ploaia încet să mă [D]cobori
 Dar să [C]nu-mi iei nicio[D]dată [G]dragostea
 Dar să [Em]nu-mi iei [C]nicio[D]dată [G]dragostea
+
 Refren
+
 [G]Poți să-mi iei [Cadd9]tot ce-am mai [D]scump pe lume
 [G]Să-mi iei zilele [Cadd9]nopțile sau [D]anii de vrei
 [G]Să mă lași [Cadd9]singur într-un [D]loc anume
 [G]De unde să nu pot [Cadd9]vreodată să mă [D]întorc la ai mei
 Dar să [C]nu-mi iei nicio[D]dată [G]dragostea
 Dar să [Em]nu-mi iei [C]nicio[D]dată [G]dragostea
+
 Refren
 ```
 
@@ -20270,8 +20559,9 @@ Refren
 
 **Ukulele:** D 2220 · G 0232 · B7 2322 · Em 0432 · Am 2000 · C 0003
 
+Intro: `Em` `Am` P 2123212
+
 ```text
-Em Am P 2123212
 1.
 Ce frig e-n mine astăzi
     D            G        B7
@@ -20285,7 +20575,7 @@ Cu lacrimi de zăpadă
 În mine plânge acrul
 Cu lacrimi de amar.
 
-R:
+Refren:
     Em      Am      C         B7
 Iarnă ai venit fără să mă-ntrebi
        C                    B7
@@ -20318,7 +20608,7 @@ La mine-n suflet bat.
 
 **Ukulele:** A 2100 · E/A 4442 · D/A 2220 · E/B 4442 · D 2220
 
-Intro 2X:
+Intro x2:
 
 ```tab
 E||----------------------------------------------------------------------||
@@ -20339,23 +20629,28 @@ A               E/A             D/A             E/B
 [D/A]Prea multă minte n-are acum [E/B]acela ce-mi vorbește
 [A]Prea multe umbre [E/A]se arată în decor
 [D/A]Nu cred ce-mi spun în fata, [E/B]citesc în ochii lor
-Refren:
+
+Refren 1:
 [A]Spune ce vrei, [E/A]spune ce vrei
 [D/A]Dacă singur vei putea [E/B]să înțelegi ceva
 [A]Spune ce vrei, [E/A]spune ce vrei
 [D/A]Măcar o dată în viața ta [E/B]să faci tot ce vei vrea
+
 [A]Prea mulți ar vrea să [E/A]creadă ca vor reuși
 [D/A]Prea mulți ar vrea să spere [E/B]dar atunci se vor trezi
 [A]Prea multe vise [E/A]din somnul lor adânc
 [D/A]Se-ascund din nou în noapte, [E/B]sunt umbre pe pământ
-Refren
-Refren (Variantă):
+
+Refren 1
+
+Refren 2:
 [A]Spune ce vrei, [E/A]spune ce vrei
 [D/A]Dacă singur vei putea [E/B]să înțelegi ceva
 [A]Spune ce vrei, [E/A]spune ce vrei
 [D/A]Măcar o dată în viața ta [E/B]să înțelegi ceva
 Solo
-Refren 2X
+
+Refren 1 x2
 ```
 
 Notă: Pentru tonalitatea originală, capo în poziția a 2-a; acordurile sunt date numai pentru puriști. Riff-ul din intro se repetă pe tot parcursul cântecului.
@@ -20368,7 +20663,8 @@ Notă: Pentru tonalitatea originală, capo în poziția a 2-a; acordurile sunt d
 
 **Ukulele:** Em 0432 · B7 2322 · G 0232 · Am 2000 · C 0003 · Bm 4222 · E7 1202 · D 2220 · A 2100 · C#m 1104 · F#7 3424 · E 4442
 
-Intro
+Intro:
+
 ```tab
 |-7-7--8-10-10---7-7--8-10-10---7-7--8-10-10--10h13---12-10---8--7---0--0---0------7--5--7--|
 |-8-8-10-12-12---8-8-10-12-12---8-8-10-12-12--12------12-12--10--9--10--9--10------8--7--8--|
@@ -20391,7 +20687,7 @@ Tu nu [G]știi că eu te-as^cult Tu nu știi [Am]că exist  ^
 Dar spe[Am]ranța-mi va pur^ta Pașii [Em]cu puterea ^sa
 Către [C]norul unde [B7]e fereastra [Em]ta  ^
 
-Refren:
+Refren 1:
 Spune-mi cine [G]ești Spune-mi ce do[Bm]rești
 Spune-mi dacă [E7]mă iubești  ^
 Spune-mi dacă [Am]vei veni într-o [D]zi în calea [G]mea[D]a
@@ -20402,10 +20698,11 @@ Spune-mi dacă [E7]voi afla  ^
 Intro
 Strofa 2
 Strofa 1
-Refren
+
+Refren 1
 Intro
 
-Refren (translatat)
+Refren 2:
 Spune-mi cine [A]ești Spune-mi ce do[C#m]rești
 Spune-mi dacă [F#7]mă iubești  ^
 Spune-mi dacă [Bm]vei veni într-o [E]zi în calea [A]mea[E]a
@@ -20537,6 +20834,7 @@ Refren:
 [D]Repede și [E]ieftin m-au [A]vândut.  ^
 
 Refren
+
 Strofa 3
 [D]Repede și [E]ieftin m-au [A]vândut.  ^
 ```
@@ -20578,7 +20876,7 @@ Phoenix
 [A]Îmi trezesc du^reri aprinse
 /[C]Și-mi aduc a[G]minte c-ai ple[D]cat.  ^ / x2
 
-R:
+Refren 1:
 /[C]  Te în^treb pe tine [G]soare:  ^
 [D]  "Dragos^tea murit-a [G]oare?"  ^ / x2
 
@@ -20589,7 +20887,7 @@ R:
 [A]Mai din joacă, ^mai din ceartă
 /[C]Dar mi-aduc a[G]minte c-ai ple[D]cat./ x2
 
-R:
+Refren 2:
 /[C]  Te în^treb pe tine [G]soare:  ^
 "[D]  Mă vezi ^tu pe mine [G]oare?" ^  / x2
 ```
@@ -20609,11 +20907,13 @@ Nu sunt [F]naiv, este [Fm]nativ să [C]zbori.
 [C]Primul aspect, sună con[Em7]cret
 [Am]Momentu'n care-ncep să [A]înțeleg ce m-a mișcat,
 Tine de [F]fler, e un [Fm]mister în [C]noi.
+
 Refren:
 [F]Sub privirea ta, [Fm]te voi aștepta
 [C]Îți voi aminti de [A(I)]noi  ^ [A4] [Am(I)]
 [F]Te voi cauta[Fm]=din [C]nou.
-Refren 3X
+
+Refren x3
 ```
 
 #### Țigano
@@ -20690,6 +20990,7 @@ Ne-[Am]așteaptă cu [D]flori pe [Em]masă.
 [Em]Sta mama-n pri[G]vdor,
 [Am]Singură, [Em]tristă,
 [Am]Tata-i ple[D]cat de-a[Em]casă...
+
 Refren 1:
 [Em]Nu pot să [D]cred,
 Suntem în Timi[Em]șoara,
@@ -20704,6 +21005,7 @@ Bridge:
 [C]Timișoara, [D]Timișoara,
 [C]Sunt acasă, [D]sunt cu tine,
 [C]Timișoara, [D]Timișoara, ^hei...
+
 [Em]Fug înspre a[G]pus,
 [Am]Hoți de rai, [Em]cauta
 [Am]Și-ai să le [D]afli [Em]hramul.
@@ -20715,7 +21017,7 @@ De [Am]fluier ră[D]sună [Em]anul,
 [Em]Drumul e a[G]scuns,
 [Am]Pe cărări [Em]foc
 Și [Am]fum are [D]să în[Em]dure.
-Refren2:
+Refren 2:
 [Em]Veniți cu [D]noi
 Tineri din Timi[Em]șoara,
 S-ara[G]tam ca [D]fruncea-i în Banat
@@ -20725,6 +21027,7 @@ Tineri din toată [Em]tara,
 Să cân[G]tăm și [D]să ne bucuram,
 [Am]Jalea s-o ui[Em]tăm.
 [Em]Veniți cu [D]noi... Timișoara!
+
 Refren 1
 ```
 
@@ -20757,11 +21060,13 @@ Poate că [F#m]nu mai știi că [D]sunt aici
 Bridge:
 [F#m]Dragă mea, e prea [D]târziu pentru mine
 [A]Dragă mea, de ce nu [E]vrei să mă crezi când îți spun
+
 Refren:
 [A]Trece [A4]vre[A]mea
 [E]Trece [E4]vre[E]mea
 [F#m]Trece vre[D]mea
 Și n-o poți o[A]pri  (a[D]aaaaa.....[A]aaa)
+
 [A]Departe pe mare este su[E]fletul meu
 Un [F#m]marinar mult prea de[D]mult plecat de fur[A]tuna
 Mult prea greu în[E]cercat
@@ -20769,8 +21074,10 @@ Mult prea greu în[E]cercat
 E un [F#m]destin neînceput ce [D]tainic mă cheamă
 [A]Și frunzele cad din [E]copaci
 Și e toamna...
+
 Bridge
-Refren 2X
+Refren x2
+
 [A]Doar [A4]iubi[A]rea
 [E]Doar [E4]iubi[E]rea
 [F#m]Doar iubi[D]rea
@@ -20906,8 +21213,9 @@ Doar cântul meu și un pic de noroc
 Știu, nu e mult dar e suflet curat
 Și adevărat
 
-Refren +
+Refren
 
+Outro:
 Vine o zi, vine o zi când se va sfârși.
 Nimeni nu va ști, nimeni nu va ști
 Oare când va fi...
@@ -20962,6 +21270,7 @@ Pagini [G]moarte regăsesc[Em7]
 [F]Printre oameni [Am]singur mă [G]trezesc
 [F]Printre stele [Am]singur [G]hoinăresc
 2X
+
 Refren:
 [Bb] [Fsus4]Vreau [F]să visez[C]
 [Bb] [Fsus4]Vreau [F]să plutesc[C]
@@ -20969,6 +21278,7 @@ Refren:
 [Bb] [Fsus4]Vreau [F]să plutesc [C]din nou...
 Prin nori....[G]
 Strofa 2X
+
 Refren
 ```
 
@@ -20994,7 +21304,6 @@ Dacă mi-a fost rău sau mi-a fost bine
 Judeci tu acuma dacă vrei.
 
 Refren:
-
 D
 Vreau o minune!
            Cadd9         G
@@ -21003,7 +21312,6 @@ Vreau o minune in viața mea!
 Vreau o minune!
        Cadd9         G
 Să mai pot schimba ceva!
-
         D
 Vreau o minune!
 Vreau o minune-n viața mea!
@@ -21026,8 +21334,9 @@ Anii au trecut pe lângă mine,
 Am nevoie acum de-o minune,
 Să fiu din nou așa cum am fost eu.
 
-Refren x3+
+Refren x3
 
+Outro:
 Mama nu m-a dat de mic la școală...
 ```
 
@@ -21123,6 +21432,7 @@ Notă: Măsura 3/4.
 [D]Cu băieți și ^fete
 [A7]Cânta cucul, [D]cântă
 
+Refren:
 [G]Cu-cu, ^cu-cu!
 [D]A-ha, ^a-ha!
 /[D]O di ri di! ^O di ri di di na!
@@ -21133,21 +21443,21 @@ Notă: Măsura 3/4.
 [D]Cântul lui tre^zește
 [A7]Codrul des de [D]cetini.
 
-Refren:
+Refren
 
 [D]Ne răpește ^glasul
 [A7]Pe aripă [D]vântul,
 [D]Știe cucul, ^știe
 [A7]Ce șoptește [D]cântul.
 
-Refren:
+Refren
 
 [D]Rând pe rând, alt ^cântec
 [A7]Printre ramuri [D]urcă
 [D]Și pornim cu ^toții
 [A7]Veselă ma[D]zurcă.
 
-Refren:
+Refren
 ```
 
 #### Cucule pasăre grasă
@@ -21424,7 +21734,7 @@ Al chiaro del mattin (x2)
     G
 Ci svelia la canzon e soto il sol.
 
-R:
+Refren:
 Se leviam, su leviam (x2)
 Per avere il sol basta ridere
 Su leviam, su leviam (x2)
@@ -21514,7 +21824,7 @@ Here in my dreams I can see
 The white cerry blossom of Shoba
          A   A7      D
 Where I walked with Anna Marie.
-R:
+Refren:
 D D7    G
 Anna Marie, Anna Marie
     A       A7      D
@@ -21575,7 +21885,7 @@ Yes 'n' [C]how many [F]times
 must the [G7]cannonballs [C]fly
 be[C]fore they're [F]forever [G7]banned?  ^
 
-R:
+Refren:
 The [F]answer my [G7]friend
 is [C]blowin' in the [Am]wind
 the [F]answer is [G7]blowin' in the [C]wind  ^
@@ -21616,7 +21926,7 @@ that [C]too many [F]people have [G7]died?  ^
 **Ukulele:** F 2010 · C 0003 · G 0232 · G7 0212
 
 ```text
-R:
+Refren:
 [F]  Bye bye, [C]love,
 [F]  bye bye, [C]happiness.
 [F]  Hello, [C]loneliness,
@@ -21667,7 +21977,7 @@ Fout-il vous quitter sans espoir
         F    G    C
 De vous revoir un jour.
 
-R:
+Refren:
    G     C        G
 Ce n’est qu’on au revoir mes freres
      C            F
@@ -21714,7 +22024,7 @@ Saura nous revoir.
 [Am]  Somethin' is [Dm]changin' inside you
 [G]  And don't you [C]know[G/B]
 
-CHORUS:
+Refren 1:
 [F]  Don't you [G]cry to[Am]night I still ^love you baby
 [F]  Don't you [G]cry to[Am]night  ^
 [F]  Don't you [G]cry to[C]night
@@ -21730,7 +22040,7 @@ there's a [G/B]heaven a[Am]bove you [G]baby
 [Am] I'll still be [Dm]thinkin' of you
 [G]And the times we [C]had... [G/B]Baby
 
-And CHORUS
+Refren 1
 
 [Am]  And please re[Dm]member
 [G]  That I never [C]lied[G/B]
@@ -21741,7 +22051,7 @@ And CHORUS
 [Am]  You'll feel [Dm]better tomorrow
 [Am]  Come the morning [C]light now [G/B]baby
 
-CHORUS (with ending)
+Refren 2:
 [F]  And don't you [G]cry
 [F]  Don't you ever [G]cry
 [F]  Don't you [G]cry to[E]night
@@ -21750,7 +22060,7 @@ Baby [E]maybe someday
 [F]  Don't you ever [G]cry
 [F]  Don't you [G]cry to[C]night
 
-CHORUS
+Refren 1
 ```
 
 #### Don't Think Twice, It's Alright
@@ -21812,7 +22122,7 @@ Sursa: Caiet cabană EN, p. 60
 **Ukulele:** D 2220 · Bm 4222 · G 0232 · A 2100 · A7 0100
 
 ```text
-R:
+Refren:
   D      Bm    G      A
 Dove troveremo tutto il pane,
 Per sfaneare tanta gente?
@@ -21855,7 +22165,7 @@ Just hold me tight and tell me you miss me
 While I’am alone and blue as can be
 Deram a little dream of love.
 
-R:
+Refren:
 Stars falling but I linger on dear
 Still craving your kiss
 I’m longing to linger till down dear
@@ -21887,7 +22197,7 @@ I'd [Em]rather be a ^hammer than a [G]nail
 [D7]  if I only [G]could,
 [G]  I surely [Em]would.  ^  ^  ^
 
-R:
+Refren:
 A[C]way, I'd ^rather sail a^way  ^
 Like a [G]swan [D7]  that's here and [G]gone.  ^
 A [C]man gets ^tied up to the ^ground  ^
@@ -21937,7 +22247,8 @@ of a [Am]sermon that no one will [F]hear,
 in the [Am]night when there's nobody [F]there,
 [F]  what does he [Am]care?  ^
 
-Refren 2 + 1
+Refren 2
+Refren 1
 
 3.
 [Am]Eleanor Rigby ^died in the church
@@ -21947,8 +22258,10 @@ and was [Am]buried along with her [F]name,
 from his [Am]hands as he walks from the [F]grave,
 [F]  no one was [Am]saved  ^
 
-Refren 2 (Refren 1 ca vocea a II-a)
+Refren 2
 ```
+
+La ultimul Refren 2, Refren 1 se cântă simultan ca vocea a II-a.
 
 #### Every Breath You Take
 
@@ -22037,15 +22350,9 @@ I'll be watching you
 
 **Ukulele:** Bm 4222 · Bm/A 4222 · A/C# 2100 · F6 2213 · E/G# 4442 · E/B 4442 · Am 2000 · C 0003 · G 0232 · Em 0432 · E 4442 · A 2100 · D5 2220 · E5 4442 · C5 0003 · G#5 5343 · F#5 3121 · G5 0232 · D 2220 · A5 2100 · B5 4322
 
-```text
-Intro:
-Bm Bm/A
-Bm A/C#
-Bm Bm/A Bm
-A/C# Bm Bm/A
-Bm A/C# Bm Bm/A
-Bm A/C# F6 E/G# E/B
+Intro: `Bm` `Bm/A` · `Bm` `A/C#` · `Bm` `Bm/A` `Bm` · `A/C#` `Bm` `Bm/A` · `Bm` `A/C#` `Bm` `Bm/A` · `Bm` `A/C#` `F6` `E/G#` `E/B`
 
+```text
 Am C G Em
 Am C G Em
 
@@ -22266,7 +22573,7 @@ It keeps a brother in subjection
 But maybe pressure will make Johana see
 How everybody could live as one.
 
-R:
+Refren:
           A    D  A
 Oh, gimme hope Johana (x3)
            E
@@ -22303,7 +22610,7 @@ Is there [Em]anybody [B7]going to listen [Em]to my [E7]story
 She's the [Em]kind of girl you [B7]want so much it [Em]makes you [E7]sorry
 [Am]Still you don't re[D]gret a single [G]day.  [B]
 
-R:
+Refren:
 Ah /[G]gi[Bm]irl  [Am]  [D]  / x2
 
 2.
@@ -22337,7 +22644,7 @@ That a [Em]man must break his [B7]back to earn his [Em]day of [E7]leisure?
  C
 Ev'rybody's talking about Bagism, Shagism, Dragism, Madism
 Ragism, Tagism, Thisism, Thatism, isn't it the most.
-R:
+Refren:
 C          G
 All we are saying
  F      C     G7    C
@@ -22371,7 +22678,7 @@ And [G]it's been coming [C]for some time  ^
 [C]  It'll rain a ^sunny day, I [G]know
 [G]Shining down like [C]water  ^
 
-CHORUS: /[F]  I wanna [G]know
+Refren: /[F]  I wanna [G]know
 Have you [C]ever [Em]seen the [Am]rain/ x2
 [F]  Coming [G]down on a sunny [C]day  ^
 
@@ -22383,7 +22690,7 @@ Have you [C]ever [Em]seen the [Am]rain/ x2
 [C]  Thru the circle ^fast and slow, I [G]know
 [G]And it can't stop, I [C]wonder  ^
 
-CHORUS
+Refren
 ```
 
 #### Hey Jude
@@ -22460,7 +22767,7 @@ Estoy cansada, estoy henca un lio
 Dime mi amor, que es lo que quieres de mi
 Dimelo ya y no me hagas sufrir.
 
-R:
+Refren:
 Que yo no quiero ser tu amante
 Que yo no puedo serlo mas
 Que yo no quiero ser tu amante que quiero ser algo mas.
@@ -22544,7 +22851,7 @@ this could be [E]heaven or this could be ^hell
 [Em]There were voices down ^the corridor;
 [F#]  I thought I heard them ^say:
 
-CHORUS:
+Refren:
 [G]“Welcome to the ^Hotel Cali[D]fornia  ^
 Such a [F#]lovely place (such a ^lovely place),
 such a [Bm]lovely face  ^
@@ -22570,7 +22877,7 @@ from [D]far a^way
 [Em]  Wake you up in the ^middle of the night,
 [F#]  just to hear them ^say:
 
-CHORUS
+Refren
 
 [Bm]  Mirrors on the ^ceiling,
 [F#]  the pink champagne on ^ice, and she said
@@ -22590,7 +22897,7 @@ to the [E]place I was be^fore
 [Em]  You can check out any ^time you like,
 but [F#]you can never ^leave"
 
-CHORUS
+Refren
 ```
 
 #### House of the Rising Sun
@@ -22655,7 +22962,7 @@ I’d stare a lifetime into your eyes
 So that I knew that she were there for me
 Time after time you were there for me.
 
-R:
+Refren:
   G                D
 Remember yesterday walking hand in hand
    Em                    C       G
@@ -22946,7 +23253,7 @@ Refren
 A vacation in a foreign land
 Uncle Sam does the best he can.
 
-R:
+Refren:
     Am                  C             Em
 You’re in the army now, Oh you’re in the army
 now.
@@ -23062,7 +23369,7 @@ Por [F]ti se[C]re por [F]ti se[G]re.
 [G]  Yo no [F]soy mari[C]nero soy [F]capi[G]tan
 Soy [F]capi[C]tan soy [F]capi[G]tan.
 
-R:
+Refren:
 /[C]Bam[F]ba la [G]Bamba[F]/ x2
 
 Strofa 1
@@ -23112,7 +23419,7 @@ Le roce, bianco fondo
 Di che colore sono gli ochi tuoi
 Se me lo chiedi non rispondo.
 
-R:
+Refren:
 O mare nero,
 Tu eri chiaro et transparente come me.
 ```
@@ -23136,7 +23443,7 @@ F#m       B           E
 You know it's just your foolish pride.
 
         Am  Dm   Bb  C            Dm
-CHORUS: Lay--la, you got me on my knees.
+Refren: Lay--la, you got me on my knees.
 Am  Dm   Bb  C                Dm
 Lay--la, I'm begging darling please.
 Am  Dm   Bb C              Dm
@@ -23149,14 +23456,14 @@ And your old man won't let you down
 Like a fool, I fell in love with you,
 Turned the whole world upside down
 
-CHORUS
+Refren
 
 Let's make the best of the situation
 Before I fin'lly go insane.
 Please don't say we'll never find a way
 And tell me all my loves in vain
 
-CHORUS
+Refren
 ```
 
 #### Les Champs-Elysees
@@ -23178,7 +23485,7 @@ N'importe qui et ce fut toi et je t'ai dit n'importe quoi,
       G         D        E7              A7            D
 Il suffisait de te parler, pour t'apprivoiser.
 
-R:
+Refren:
     D    F#7          Bm    G      D              A
 Aux Champs-Elysees, aux Champs-Elysees
     D              F#7           Bm             D7
@@ -23217,7 +23524,7 @@ And [C]in my hour of [G]darkness,
 She is [Am]standing right in [F]front of me
 [C]Speaking words of [G]wisdom, Let it [F]be [C][Dm][C]
 
-Chorus 1:
+Refren 1:
 Let it [Am]be, let it [G]be, let it [F]be, let it [C]be
 [C]Whisper words of [G]wisdom, let it [F]be  [C][Dm][C]
 
@@ -23229,15 +23536,15 @@ But [C]though they may be [G]parted,
 There is [Am]still a chance that [F]they will see
 [C]There will be an [G]answer, let it [F]be  [C][Dm][C]
 
-CHORUS 2:
+Refren 2:
 Let it [Am]be, let it [G]be, let it [F]be, let it [C]be
 [C]There will be an [G]answer, let it [F]be  [C][Dm][C]
 
-Chorus 1
+Refren 1
 
 LEAD
 
-Chorus 1
+Refren 1
 
 And [C]when the night is [G]cloudy,
 There is [Am]still a light that [F]shines on me
@@ -23247,7 +23554,8 @@ I [C]wake up to the [G]sound of music,
 [Am]Mother Mary [F]comes to me
 [C]Speaking words of [G]wisdom, let it [F]be  [C][Dm][C]
 
-Chorus 2 x2 + 1
+Refren 2 x2
+Refren 1
 ```
 
 #### Living Next Door to Alice
@@ -23265,7 +23573,7 @@ When I [A]rushed to the window, and I ^looked outside
 [D]  I could hardly be^lieve my eyes.
 And the [E]big limousine rolled ^up, into [A]Alice's drive.  [E]
 
-CHORUS:
+Refren:
 Oh, I [A]don't know why she's leavin, or ^where she's gonna go
 I [D]guess she's got her reasons but I ^just dont wanna know
 cause for [E]24 years i've been ^living next door to [A]Alice  [E]
@@ -23279,7 +23587,7 @@ Now she [A]walks to the door with her ^head held high
 [D]  just for a moment ^  I caught her eye
 As the [E]big limousine pulls ^slowly out, of [A]Alice's drive  [E]
 
-CHORUS
+Refren
 
 Then [A]Sally called back and ^asked how I felt
 [D]  And she said I ^know how to help, [E]  ^  get over [A]Alice  [E]
@@ -23287,7 +23595,7 @@ She said, now [A]Alice is gone, but ^I'm still here
 [D]you know i've been waiting for ^24 years
 [E][N.C.]  And the big limousine dissapeared.
 
-CHORUS
+Refren
 
 No, I'll [E][N.C.] never get used to not [D][N.C.]livin next door to [A][N.C.]Alice
 
@@ -23491,7 +23799,7 @@ désor[Am]mais (... blue)  ^
 **Ukulele:** D 2220 · G7 0212 · Bb 3211 · C 0003 · A 2100 · A7 0100 · Dm 2210 · F 2010
 
 ```text
-R:
+Refren 1:
 D G7 Bb
 Michelle ma belle
    C              Bb        A
@@ -23509,7 +23817,7 @@ That's all I want to say
    Dm           Bb
 Until I find a way
 I will say the only words I know that you'll understand.
-R:
+Refren 2:
 Michelle ma belle
 Sont les mots qui vont tres bien ensemble
 Tres bien ensemble.
@@ -23524,7 +23832,7 @@ I want you, I want you, I want you
 I think you know by now
 I'll get to you somehow
 Until I do I'm telling you so you'll understand.
-R:
+Refren 3:
 Michelle ma belle
 Sont les mots qui vont tres bien ensemble
 Tres bien ensemble.
@@ -23597,8 +23905,8 @@ Refren
 **Ukulele:** G7 0212 · C 0003 · Am 2000 · F 2010 · G 0232 · D 2220 · A7 0100 · D7 2223 · A 2100 · Dm 2210
 
 ```text
+Refren 1:
 G7  C Am
-R:
 And here's to you Mrs. Robinson
     C           Am            F           G
 Jesus loves you more than you will know, wo, wo, wo
@@ -23629,7 +23937,7 @@ Going to the candidates debate
 Laugh about it shout about it when you've got to choose
 Any way you look at it you lose.
 
-R:
+Refren 2:
 Where have you gone Joe DiMaggio
 A nation turns its lonely eyes to you, woo woo Woo.
 What's that you say Mrs. Robinson
@@ -23650,7 +23958,7 @@ My [D]bonnie is [G]over the [D]o^cean,
 My [D]bonnie is [E]over the [A]sea,  [A7]
 My [D]bonnie is [G]over the [D]o^cean,
 O, [G]bring back my [A7]bonnie to [D]me.  ^
-R:
+Refren:
 [D]Bring ^back, [G]bring [Em]back,
 O [A7]bring back my ^bonnie to [D]me, to ^me
 [D]Bring ^back, [G]bring [Em7]back,
@@ -23740,6 +24048,7 @@ As [C]they would mingle with the [G]good people we [Am]met.  [F]
 [C]  So dry your [G]tears I [Am]say [F]yeah
 
 Refren
+
 [C]  Here little [G]darlin' [Am]don't shed no [F]tears
 [C]  No [F]woman no cry [C]  [G]
 
@@ -23758,6 +24067,7 @@ Bridge:
 [Am]Ev'ry thing's gonna [F]be alright/ x4
 
 Refren x2
+
 [C]  Here little [G]darlin' [Am]don't shed no [F]tears
 [C]  No [F]woman no cry [C]
 ```
@@ -23798,7 +24108,7 @@ for us [D]something [Dsus4]ne[C]w[Cadd9]
 for a [D]different [Dsus4]vie[C]w[Cadd9]
 [G]  And [B7]nothing else [Em]matters  ^
 
-CHORUS 1:
+Refren 1:
 [C][A][D]  Never [Dsus4]cared
 [D]for [Dsus2]what [D]they [C]do[A]o
 [D]  Never [Dsus4]cared
@@ -23807,7 +24117,7 @@ CHORUS 1:
 
 VERSE 1 + CHORUS + VERSE 2 + VERSE 3
 
-CHORUS 2:
+Refren 2:
 [C][A][D]  Never [Dsus4]cared
 [D]for [Dsus2]what [D]they [C]sa[A]ay
 [D]  Never [Dsus4]cared
@@ -23986,7 +24296,7 @@ the [D]weather it was [A]dry
 The [D]sun so hot I ^froze to death;
 Su[A]sanna, don’t you [D]cry.
 
-R:
+Refren:
 [G]Oh, Su^sanna,
 Oh [D]don’t you cry for [A]me
 Cos’ I [D]come from Ala^bama
@@ -24030,7 +24340,7 @@ Su[A]sanna don’t you [D]cry.
 But you [C]  set my mind at ^ease
 [D]  There is no doubt ^you’re in my [G]heart now.  ^
 
-R:
+Refren 1:
 [F]  Said woman [C]take it slow
 It'll [F]work itself out [Am]fine
 [F]All we need is [C]just a little [G]patience  ^
@@ -24047,7 +24357,7 @@ I’ll [G]wait, dear  ^
 but I [C]can’t speed up the ^time
 [D]  Do you know love’s ^one more thing to con[G]sider.  ^
 
-R:
+Refren 2:
 [F]  Said woman [C]take it slow
 and [F]things will be just [Am]fine
 [F]You and I'll just [C]use a little [G]patience  ^
@@ -24094,7 +24404,7 @@ VERSE:
 [Em]Women seem wicked [Am]when you're un[Em]wanted,
 [Am]Streets are un[Em]even [B7]  when you're [Em]down.
 
-CHORUS:
+Refren:
 [Em]When you're [B7]strange
 [G]Faces come out of the [B7]rain.
 When you're [B7]strange
@@ -24104,7 +24414,7 @@ All right, yeah!
 
 VERSE
 
-CHORUS X2
+Refren x2
 ```
 
 #### Phabaj (Hop hop hop)
@@ -24135,7 +24445,7 @@ Sursa: Caiet cabană EN, p. 66
 **Ukulele:** Em 0432 · D 2220 · C 0003 · B7 2322
 
 ```text
-R:
+Refren:
 Em
 Porom pom pom
                  D
@@ -24176,7 +24486,7 @@ La palma de la mano.
 [D]And I never lost one ^minute of sleepin'
 [D]Worryin' 'bout the way things ^might have been
 
-CHORUS:
+Refren:
 [A]Big wheel keep on ^turnin'
 [Bm]Proud Mary keep on ^burnin'
 [D]Rollin', ^rollin', ^rollin' on the river^
@@ -24186,7 +24496,7 @@ CHORUS:
 [D]But I never saw the ^good side of the city
 [D]'Til I hitched a ride on a ^river boat queen
 
-CHORUS
+Refren
 
 [D]If you come down to the ^river
 [D]Bet you gonna find some ^people who live
@@ -24194,7 +24504,7 @@ CHORUS
 money
 [D]People on the river are ^happy to give
 
-CHORUS
+Refren
 
 /[D]Rollin', ^rollin', ^rollin' on the river^  / x2
 ```
@@ -24221,7 +24531,7 @@ And we’re not little children
 And we know what we want
 And the future is certain
 Give us time to work it out.
-R:
+Refren:
 A            F#m
 We’re on the way to nowhere come on inside
 Taking that ride to nowhere we’ll take that ride.
@@ -24265,7 +24575,7 @@ You handed me a book
      A7       D
 I signed this way.
 
-R:
+Refren:
           G
 Roses are red, my love
              D
@@ -24356,7 +24666,7 @@ Dix-huit noeuds, 400 tonneaux
         Am        G      Am
 Je suis fier d’y etre matelot.
 
-R:
+Refren:
 Tiens bon la vague et tiens bon le vent
 Hisse et ho, Santiano
 Si Dieu veut toujours droit devant
@@ -24403,7 +24713,7 @@ Good bye my [C]friend it's hard to ^die,  ^
 pretty [C]girls are every[Dm]where,
 think of [G7]me and I`ll be [C]there.
 
-Refren1:
+Refren 1:
 We had [C]joy, we had ^fun,
 we had [Dm]seasons in the ^sun,
 but the [G]hills that we ^climbed
@@ -24420,7 +24730,7 @@ Good-bye pa[C]pa it's hard to ^die,  ^
 [Dm]  now that the ^spring is in the [C]air,
 little [C]children every[Dm]where, when you [G7]see them I'll be [C]there.
 
-Refren2 x2:
+Refren 2 x2:
 We had [C]joy, we had ^fun,
 we had [Dm]seasons in the ^sun,
 but the [G]wine and the ^song
@@ -24439,13 +24749,13 @@ and get my [G7]feet back on the [C]ground,
 with the [C]flowers every[Dm]where,
 I wish that [G7]we could both be [C]there.
 
-Refren3 x2:
+Refren 3 x2:
 We had [C]joy, we had ^fun,
 we had [Dm]seasons in the ^sun,
 but the [G]stars we could ^reach
 were just [G]starfish on the [C]beach.
 
-Refren2
+Refren 2
 
 Outro:
 All our [C]lives, we had ^fun,
@@ -24513,7 +24823,7 @@ cause you know sometimes words have two meanings.
 In a tree by the brook
 There s a songbird who sings,
 Sometimes all of our thoughts are misgiven
-CHORUS:
+Refren:
 D         Am  Em D C D
 Ooh, it makes me wonder,
 D Dsus4 D
@@ -24528,7 +24838,9 @@ And my spirit is crying for leaving.
 In my thoughts I have seen
 Rings of smoke through the trees,
 And the voices of those who stand looking.
-CHORUS
+
+Refren
+
 And its whispered that soon
 If we all call the tune
 Then the piper will lead us to reason.
@@ -24588,7 +24900,7 @@ No, I [C]won't be a^fraid,
 No, I [Am]won't be a^fraid
 Just as [F]long as you [G]stand, stand by [C]me.
 
-R:
+Refren:
 So, [C]darling, darling, ^stand by ^me,
 Oh, [Am]stand by ^me, oh, [F]stand now,
 [G]Stand by me, [C]stand by me.  ^
@@ -24625,10 +24937,10 @@ H7 E
 I will be there, I will be there.
 
                        A       F     C           G
-CHORUS1: If we`d go again, all the way from the start,
+Refren 1: If we`d go again, all the way from the start,
 I would try to change things that killed our love.
                       A    D            E             A
-CHORUS2: Your pride has built a wall so strong that I can`t get through,
+Refren 2: Your pride has built a wall so strong that I can`t get through,
      F           G               A
 is there really no chance to start once again. I`m loving you.
 
@@ -24761,7 +25073,7 @@ Solo Dios, basta.
 [F]  Life is [C]old there, ^older than the [G]trees,
 [G]Younger than the [F]mountains, ^blowing like a [C]breeze.  ^
 
-R:
+Refren:
   Country [C]road, ^  take me [G]home
 [G]  To the [Am]place ^  I be[F]long,
 [F]  West Vir[C]ginia, ^  mountain [G]momma,
@@ -24895,7 +25207,7 @@ There’s a better place for us to be
 The place in which we were born
               G     A
 So neglected and torn apart.
-R:
+Refren:
  D
 Every woman every man
            G
@@ -24955,7 +25267,7 @@ Showing the way Lighting hope in their hearts
 Once in their travels all come from afar
 
        B         G   D  A  Bm   G       D      Em    Bm
-CHORUS:This is the long for-got-ten light at the end of the world
+Refren: This is the long for-got-ten light at the end of the world
   G  D  A  Bm     G      D       Em
 Ho-ri-zon cry-ing the tears we left behind long ago
 
@@ -24976,7 +25288,7 @@ Sea be far below
 Laughing in the heat
 And a smile beneath his brow
 
-CHORUS X2
+Refren x2
 ```
 
 #### The Red River Valley
@@ -24998,7 +25310,7 @@ And it’s now that my fond heart is breaking
       B           B7       E  B7
 For they say you are going away.
 
-R:
+Refren:
 Then linger a while ere you leave us;
 Do not hasted to bid us adieu;
 But remember The Red River Valley
@@ -25084,7 +25396,7 @@ and [C]whisper'd in the [G]sounds of [Am]silence."
 I [C]think I'm gonna be ^sad, I think it's ^today ^yeah
 The [C]girl that's driving me ^mad is going [Dm]away  [G]
 
-CHORUS:
+Refren:
 [Am]She's got a ticket to [F]ride,
 [Am]She's got a ticket to [A#maj7]ri-hi-hide,
 [Am]She's got a ticket to [G]ride but she don't [C]care.  ^
@@ -25093,9 +25405,9 @@ CHORUS:
 She [C]said that living with ^me was bringing her ^down ^yeah
 [C]She would never be ^free when I was a[Dm]round.  [G]
 
-CHORUS
+Refren
 
-BRIDGE:
+Bridge:
 I [F7]don't know why she's ridin' so ^high
 She ought to [F7]think twice, she ought to do right by [G]me  ^
 Be[F7]fore she gets to saying good-^bye
@@ -25103,13 +25415,13 @@ She ought to [F7]think twice, she ought to do right by [G]me.  ^
 
 VERSE 1
 
-CHORUS
+Refren
 
-BRIDGE
+Bridge
 
 VERSE 2
 
-CHORUS
+Refren
 
 /My baby don't [C]care/ x2
 ```
@@ -25129,7 +25441,7 @@ Se pro[Dm7]menent dans la rue deux par [G7]deux
 [C]Tous les garcons et les [Am]filles de mon age
 Savent [Dm7]bien ce que c’est qu'etre he[G7]reux.
 
-CHORUS 1:
+Refren 1:
 Et les [C]yeux dans les [Am]yeux
 Et la [Dm7]main dans la [G7]main
 Ils s’en [C]vont amou[Am]reux
@@ -25140,7 +25452,7 @@ Dans les [Dm7]rues l’ame en [G7]peine’
 Oui mais [C]mois je vais [Am]seule
 Car per[Dm7]son[G7]ne ne [C]m’aime.  [(C7)]
 
-BRIDGE:
+Bridge 1:
 [F]Mes jours ^comme mes [C]nuits  (C7)
 [F]Sont en ^tout point pa[G]reils  ^
 [F]Sans joie ^et pleins d’en[C]nuis  [(C7)]
@@ -25152,9 +25464,9 @@ Font en[Dm7]samble des projets d’ave[G7]nir
 [C]Tous les garcons et les [Am]filles de mon age
 Savent [Dm7]tres bien ce que s’aimer veut [G7]dire.
 
-CHORUS 1
+Refren 1
 
-BRIDGE:
+Bridge 2:
 [F]Mes jours ^comme mes [C]nuits  (C7)
 [F]Sont en ^tout point pa[G]reils  ^
 [F]Sans joie ^et pleins d’en[C]nuis  [(C7)]
@@ -25166,7 +25478,7 @@ J’con[Dm7]naîtrai bientot ce qu’est l’a[G7]mour
 [C]Comme les garcons et les [Am]filles de mon age
 Je me [Dm7]demande quand viendra le [G7]jour.
 
-CHORUS 2:
+Refren 2:
 Ou les [C]yeux dans ses [Am]yeux
 et la [Dm7]main dans sa [G7]main
 J’aurai [C]le coeur he[Am]reux
@@ -25187,7 +25499,7 @@ J’aurai [Dm7]quel[G7]qu’un qui [C]m’aime.
 **Ukulele:** G 0232 · C 0003 · F 2010
 
 ```text
-R:
+Refren:
 G     C      F
 Well, shake it up, baby, now, (shake it up, baby)
 Twist and shout. (twist and shout)
@@ -25233,7 +25545,7 @@ I hear you talk girl
 I'll never hear you
 [E]  And never do what you [Am]say.  ^
 
-CHORUS:
+Refren:
 Look my [E]eyes are just holo[Am]grams
 Look your [E]love has drawn red from my [Am]hands
 From my [Dm7]hands you know you'll never [Am]be
@@ -25250,9 +25562,9 @@ From my [Dm7]hands you know you'll never [Am]be
 [Am]  Up in arms and [Dm7]chaste and whole
 [E]  All God's children [Am]took their toll.
 
-CHORUS
+Refren
 
-BRIDGE:
+Bridge:
 [Am]   Cup of tea, takes [Dm7]time to think, yeah
 [Am]   Time to risk a [Dm7]life, a life, a life
 [Am]  Sweet and handsome  [Dm7]... soft and porky
@@ -25265,7 +25577,7 @@ You [E]pig out 'til you've seen the [Am]light
 [E]People have got to [Am]sell
 [E]News you have to [Am]sell
 
-CHORUS x2
+Refren x2
 ```
 
 #### Unchained Melody
@@ -25285,12 +25597,12 @@ And [G]time  ^  rolls [Em]by  ^  so [C]slowly,
 [C]  And [D]time can [D7]do so [G]much.
 [G]  Are [Em]you  ^  still [D]mi^i[D7]i^ine?
 
-CHORUS:
+Refren:
 I [G]ne^ed your [D]love.  ^
 I [Em]ne^ed your [Bm]love.  ^
 God [C]spe^ed your [D]love  ^  to [G]me^e.  [G7]  ^
 
-BRIDGE:
+Bridge:
 [C]Lonely rivers [D]flow to the [C]sea, to the [D]sea.
 [C]To the open [D7]arms of the [G]sea.  [G7]
 [C]Lonely rivers [D]sigh wait for [C]me, wait for [D]me.
@@ -25298,7 +25610,7 @@ BRIDGE:
 
 VERSE
 
-CHORUS
+Refren
 ```
 
 #### What's Up
@@ -25328,7 +25640,7 @@ So I [G]wake in the morning and I ^step outside
 And I [Am]take a deep breath and I ^get real high
 and I [C]Scream at the top of my ^lungs: WHAT'S GOIN [G]ON?
 
-CHORUS:
+Refren:
 /And I said [G]Heye^yeee [Am]yeyeye
 I said [C]Hey  ^ Whats going [G]on?/ x2
 
@@ -25343,11 +25655,11 @@ I [Am]pray every single [C]day
 
 PRE-CHORUS
 
-CHORUS x2
+Refren x2
 
 INTERLUDE
 
-OUTRO:
+Outro:
 [G]  Twenty Five years and my ^life is still
 [Am]Trying to get up that ^great big hill of [C]hope
 [C]  For a desti[G]nation  ^
@@ -25412,7 +25724,7 @@ The [C]future's in the [Dm]air
 I can [Dm]feel it every[C]where
 [C]Blowing with the [Dm]wind of [Am]cha[G]ange  ^
 
-CHORUS 1:
+Refren 1:
 [C]Take [G]me to the [Dm]magic of the [G]moment
 On a [C]glory [G]night
 Where the [Dm]children of [G]tomorrow dream a[Am]way
@@ -25424,15 +25736,15 @@ Are [C]buried in the [Dm]past for[Am]e[G]ver  [C]
 
 VERSE 1
 
-CHORUS 2:
+Refren 2:
 [C]Take [G]me to the [Dm]magic of the [G]moment
 On a [C]glory [G]night
 Where the [Dm]children of [G]tomorrow share their [Am]dreams
 [F]  With you and [G]me  (you and ^me)
 
-CHORUS 1
+Refren 1
 
-BRIDGE:
+Bridge:
 The [Am]wind of change blows [G]straight
 In[G]to the face of [Am]time
 Like a [Am]stormwind that will [G]ring
@@ -25440,7 +25752,8 @@ Like a [Am]stormwind that will [G]ring
 [C] Let your balalaika [Dm]sing
 What my [Dm]guitar wants to [E7]say  ^
 
-CHORUS 2 + CHORUS 1
+Refren 2
+Refren 1
 ```
 
 #### Wish You Were Here
@@ -25471,7 +25784,7 @@ CHORUS 2 + CHORUS 1
 a [C]walk-on part in the [Am]war,
 for a [Am]lead role in a [G]cage...
 
-R:
+Refren:
 [C]  How I wish, ^  how I wish you were [D]here!
 [D]  We're just [Am]two lost souls
 Swim[Am]ming in a fishbowl, [G]  year after ^year
@@ -25495,7 +25808,7 @@ Would you [Am]stand up and [D7]walk out on [G]me?  ^
 [G]Lend me your [D]ears and I'll [Am]sing you a ^song
 And I'll [Am]try not to [D7]sing out of [G]key.  ^
 
-CHORUS:
+Refren:
 Oh I get [F]by with a little [C]help from my [G]friends  ^
 I get [F]high with a little [C]help from my [G]friends  ^
 I'm gonna [C]try with a little ^help from my [G]friends.  ^
@@ -25506,9 +25819,9 @@ Does it [Am]worry you to [D7]be a[G]lone?  ^
 [G]How do I [D]feel by the [Am]end of the ^day?
 Are you [Am]sad because you're [D7]on your [G]own?  ^
 
-CHORUS
+Refren
 
-BRIDGE:
+Bridge:
 Do you [Em]need ^any[A]body? ^  I [G]need some[F]body to [C]love  ^
 Could it [Em]be ^any[A]body? ^  I [G]want some[F]body to [C]love.  ^
 
@@ -25518,11 +25831,12 @@ Yes I'm [Am]certain that it [D7]happens all the [G]time  ^
 [G]What do you [D]see when you [Am]turn out the ^light?
 I can't [Am]tell you but I [D7]know it's [G]mine.
 
-CHORUS
+Refren
 
-BRIDGE
+Bridge
 
-CHORUS
+Refren
+
 CODA:
 Yes I get [F]by with a little ^help from my [C]friends
 With a little [C]help from my [D#]frie[F]e[G]ends.
@@ -25591,7 +25905,7 @@ And we lived beneath the waves,
 In our yellow submarine.
 
         G                D
-CHORUS: We all live in a yellow submarine,
+Refren: We all live in a yellow submarine,
            G
 Yellow submarine, yellow submarine.
 We all live in a yellow submarine,
@@ -25601,14 +25915,14 @@ And our friends are all aboard,
 Many more of them live next door.
 And the band begins to play.
 
-CHORUS
+Refren
 
 As we live a life of ease,
 Everyone of us has all we need.
 Sky of blue and sea of green,
 In our yellow submarine.
 
-CHORUS X2
+Refren x2
 ```
 
 #### Yesterday
@@ -25674,7 +25988,7 @@ And when I’m looking in your big blue eyes
 I start floating down in paradise
 You drive me crazy.
 
-R:
+Refren:
   C                D
 Heaven must have sent you down
    C                  D
@@ -25897,13 +26211,18 @@ Refren:
 [C]Miti^tel în^fășe[G]țel,
 [C]În scu^tec de ^bumbă[G]cel
 
+Refren
+
+
 [C]Vântul ^bate, ^nu-L răz[G]bate,
 [C]Neaua ^ninge, ^nu-L a[G]tinge
+
+Refren
 
 [C]Și de-a^cum pâ^nă-n ve[G]cie
 [C]Mila ^Domnu^lui să [G]fie
 
-Outro: refren
+Refren
 ```
 
 #### Blândul Păstor
@@ -26161,8 +26480,9 @@ Refren:
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
+Intro: `Dm` `G` `Dm` `G` `Dm` `C` `G`
+
 ```text
-Intro: Dm G Dm G Dm C G
           C
 Cheamă-ți gazdă slujile
 G                 C
@@ -26396,6 +26716,7 @@ De departe am venit
 În noaptea de Crăciun.
 
 Refren
+
 Si corinda nu-i mai multa
    F    G     C  G
 În sara de Crăciun,
@@ -26403,7 +26724,8 @@ Sa traiasca cine-o asculta
    F       G     C     C
 În noaptea de Crăciun.
 
-Refren 2X
+Refren x2
+
 C         C
 Corindăm, corindăm,
 C         C
@@ -26581,9 +26903,9 @@ E|--------3-----------------------------------------------|
 
 **Ukulele:** D 2220 · A 2100 · G 0232 · Em 0432
 
-```text
-Intro: D
+Intro: `D`
 
+```text
 Creș[D]tini^lor, noi [A]as^tăzi
 Un [D]praznic [A]mare-a[D]vem  ^
 /Ca [D]să-L pu[G]tem cu[D]noa[Em]ște
@@ -26926,8 +27248,9 @@ Refren:
 
 **Ukulele:** C 0003 · Am 2000 · Dm 2210 · G 0232 · D 2220
 
+Intro: `C` `Am` `Am` `C` `G`
+
 ```text
-Intro: C Am Am C G
 C                   Am
 Ninși de cerul fără de-nceput
 Dm              G
@@ -26955,7 +27278,7 @@ Se prefac în cete îngerești
 Dm              G
 Pentru singurul Domn.
 
-Refren 2X:
+Refren x2:
 C                     Am
 Când trec magii de la răsărit
 C                  Am
@@ -27268,12 +27591,14 @@ E|--------0-------------------------0---------------------|
 
 **Ukulele:** G 0232 · C 0003
 
+Notă: Refrenul se repetă după fiecare vers.
+
 ```text
 G          G  G       C
 Sub un pom mândru-nfloritu
 G          G  G       C
 Sub un pom mândru-nfloritu
-Refren (după fiecare vers):
+Refren:
 G            G     G  G
 Iarăși flori dalbe de măr
 
@@ -27401,8 +27726,9 @@ Foaie [G]verde-a ^iede[Am]ra  ^
 
 **Ukulele:** F 2010 · C 0003 · B 4322
 
+Intro: `F`
+
 ```text
-Intro F
 F            C   F
 Ce stai june supăratu
 F            B
@@ -27769,8 +28095,9 @@ Să trăia cine-o ascultă.
 
 **Ukulele:** Em 0432 · Am 2000 · B 4322
 
+Intro: `Em` `Em`
+
 ```text
-Intro Em Em
    Em    Am
 Mă luai, luai
    Em    B
@@ -28520,33 +28847,49 @@ Notă: Măsura 4/4.  La refren "s-a născut" e o singură măsură, cu 2 bătăi
 [E]  Pe stra^da din Vifla^i^im
 [E]Mere [A]Maica [E]cu Iosî^îv
 
-Refren
+Refren:
 Ii[E]sus [A]s-a năs[E]cut
 în [B]sara de Cră[E]ciu^un.
 
 [E]  Când din ^Viflaim să ^iasă^ă,
 [E]Să o[A]priră [E]la o ca^să,
 
+Refren
+
 [E]  Lângă ^poart-un tânăr ^stă^ă
 [E]Și pe [A]dânșii-i [E]întrebă^ă
+
+Refren
 
 [E]  De un^de veniți dru^me^eți?
 [E]Tocmai [A]de la [E]Nazare^et
 
+Refren
+
 [E]  Fie-ți ^milă tânăr ^bu^un
 [E]Și nu [A]ne lă[E]sa pe dru^um
+
+Refren
 
 [E]  Că a^fară-i frig și ^noapte^e
 [E]Maica [A]Sfântă [E]nu mai poa^ate
 
+Refren
+
 [E]  Tână^rul fiind mi^lo^os
 [E]Le răs[A]punse [E]bucuro^os
+
+Refren
 
 [E]  Nu de^parte de i^ma^aș
 [E]Are [A]tata [E]miei în gra^ajd
 
+Refren
+
 [E]  Iosif ^și Maica s-au ^du^us
 [E]Și la [A]grajde [E]au aju^uns
+
+Refren
 
 [E]  Și l-au ^născut pe Ii^su^us
 [E]Și l-au [A]născut [E]pe Iisu^us
@@ -28632,9 +28975,9 @@ E|--------1-----1-----1---------1-----1-----1----------------1-----1-----1------
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
-```text
-Intro: [C]
+Intro: `C`
 
+```text
 [C]Sculați, [G]sculați [C]boieri [F]mari
 
 Refren:
@@ -29125,8 +29468,9 @@ Exemplificat pentru `C`.
 
 **Ukulele:** Dm 2210 · A 2100
 
+Intro: `A` `Gm` `Dm` `Gm` `Dm`
+
 ```text
-Intro A Gm Dm Gm Dm
 Dm             Dm
 Un creștin s-a-nvrednicit
 A          Dm
@@ -29272,8 +29616,9 @@ E|--------------------------------------------|
 
 **Ukulele:** Dm 2210 · D 2220 · A 2100 · F 2010 · C 0003 · Gm 0231
 
+Intro: `F` `Gm` `Dm` `Gm` `Dm` `Gm` `A` `Dm`
+
 ```text
-Intro F Gm Dm Gm Dm Gm A Dm
 Dm        D       Dm   A
 Veniți păstori în Viflaiem,
 F         C       F    Gm
@@ -29356,8 +29701,9 @@ E|------------------------------------------------|
 
 **Ukulele:** D 2220 · G 0232 · Bm 4222 · A 2100 · F#m 2120
 
+Intro: `D`
+
 ```text
-Intro D
      D   D G      D
 Vine marea cât de mare
 Bm       Bm  G       A
@@ -30219,9 +30565,9 @@ Exemplificată pentru `G`, `C` și `D`.
 
 **Ukulele:** Am 2000 · E 4442 · Dm 2210 · G 0232 · C 0003
 
-```text
 Karma
 
+```text
 1.
    Am                  E
 Se aud colindele încet pe cale
@@ -30236,7 +30582,7 @@ Că au venit pesemne prea curând
 Că tot îmbătrânesc cu disperare
 Și că mai mor și ei din când în când.
 
-R:
+Refren:
    Dm           Am     G      C
 Ascultați (ascultați)colindă tristă
     Dm     Am   E   Am
@@ -30341,7 +30687,7 @@ Mi-a pus mama o gutuie ce se coace-ncet la geam
 AȘ mușca-o dar mă doare mă cuprinde-un fel de jind
 Iar acum că trece anul parc-o văd îmbătrânind.
 
-R:
+Refren:
  Am     E Am   E  Am   E      Am
 Galbenă gutuie dulce amăruie
    Dm         Am           E          Am
@@ -30496,7 +30842,7 @@ Potop e-napoi și-nainte,
 Te uită cum ninge Decembre...
 Nu râde ... citește-nainte.
 
-R:
+Refren:
 Na na ................
 Am Dm G Am
 Am Dm E Am
@@ -30793,10 +31139,12 @@ Refren:
 [G]Nicio[C]dată [D7]n-a lip[G]sit.
 
 Refren
+
 [G]Moș Crăciune, [C]Moș Cră[G]ciune
 [G]Înco[C]tro vrei [D7]s-o a[G]puci?
 [G]Ți-aș cânta flo[C]rile [G]dalbe
 [G]Dac-aș [C]ști că [D7]nu te [G]duci.
+
 Refren
 ```
 
@@ -30848,8 +31196,9 @@ E|--------3------------------|
 
 **Ukulele:** Em 0432 · D 2220 · C 0003 · B7 2322 · G 0232
 
-```text
 V. Șeicaru
+
+```text
 1.
  Em                 D
 Ninge iar iubito în absența ta
@@ -30860,7 +31209,7 @@ Din copilărie n-a mai nins așa
      C               B7
 Dac-ai fi cu mine am fugi pe cai.
 
-R:
+Refren:
    G                   D
 Ninge cu argintul coamelor de cai
     C               B7
@@ -31017,8 +31366,9 @@ cu o trecere în `Em`, respectiv în `G`.
 
 **Ukulele:** C 0003 · F 2010 · Dm 2210 · G 0232
 
+Intro: `C` `F` `C` `F`
+
 ```text
-Intro: C F C F
 C                        F
 Ceață, vânt, zăpadă și tăcere
 Dm                   G
@@ -31093,8 +31443,9 @@ E|--------------------------------------------------------|
 
 **Ukulele:** G 0232 · Em 0432 · C 0003 · D 2220 · F 2010 · Am 2000
 
+Intro: `G` `Em` `C` `G` `D`
+
 ```text
-Intro: G Em C G D
      G
 Vine iarăși, vine vremea de colinde și mister
      Em
@@ -31131,6 +31482,7 @@ Este vremea din tristețe să ieșim ca din tramvai
 Că e domnul singur tare, doar cu maica lângă el
       G                                      D
 Și-am înveselit tot raiul cu un zvon de clopoțel
+
 Refren
 ```
 
@@ -31199,8 +31551,9 @@ E|------------------------------------------------------------------------------
 
 **Ukulele:** Am 2000 · C 0003 · Em 0432 · Dm 2210 · F 2010 · E 4442 · G 0232
 
+Intro: `Am` `G` `C` `Dm` `E` `E`
+
 ```text
-Intro: Am G C Dm E E
 Am     C        Em    Em
 Prin nămeți cât casa
 Dm      Am      F        E
@@ -31248,7 +31601,9 @@ C                      Dm
 Părăsit, uitat într-un ungher
 Dm                     Em
 Trist, între pământ și cer
+
 Refren 2
+
 C                  Dm
 Genele-mi se-nchid lacrimi strivind
 Dm             E
@@ -31609,6 +31964,7 @@ Frosty the Snow Man had to hurry on his way,
 But he waved good-bye, saying, “Don’t you cry; I’ll be back again some day.”
 
 Refren
+
 C                                                          G
 Thumpety thump thump, thumpety thump thump, look at Frosty go.
                                                               C
@@ -31705,7 +32061,7 @@ O'er the hills we go, laughing all the way
 Bells on bob-tail ring, making spirits bright
 What fun it is to ride and sing a sleighing song tonight.
 
-R:
+Refren:
     D                                  D7
 Oh, Jingle bells, jingle bells, jingle all the way
       G            D        E             A
@@ -32503,8 +32859,9 @@ E|-------------------------------|
 
 **Ukulele:** G 0232 · D 2220 · C 0003 · Bm 4222 · Em 0432 · A 2100
 
+Intro: `G` `Em` `C` `D`
+
 ```text
-Intro:G Em C D
 G                  G                     D               D
 Rocking around the Christmas tree at the Christmas party hop
 D                    D                 G               G
@@ -32574,7 +32931,7 @@ muzica/versuri: Johnny Marks 1949 · Sursa: Colinde Karban, p. 66
 [G]They never let poor ^Rudolph (Rudolph),
 [G]Join in any reindeer [C]games (like Monopoly!).
 
-Bridge (x2):
+Bridge x2:
 [F]Then one foggy [C]Christmas Eve, [Dm]Santa [G]came to [C]say (Ho, Ho, Ho),
 [G]“Rudolph with your ^nose so bright, [D]won’t you guide my [G]sleigh tonight?”
 [C]Then how the reindeer ^loved him (loved him),
@@ -32717,6 +33074,7 @@ D               A     D
 I will stop the cavalry
 
 Refren
+
 A               D
 Wish I could be dancing now
        A           D

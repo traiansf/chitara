@@ -421,7 +421,7 @@ def song_page(s, filenames, prev_s, next_s, songs):
 
 
 def render_song_body(song):
-    """Expand only the website view; keep song['body'] intact for PDF/lists."""
+    """Render expanded song sections while preserving the original body."""
     renderer = render_converted_interactive if song["converted"] else render_pre_interactive
     tag = "div" if song["converted"] else "pre"
     cls = ' class="pf-body"' if song["converted"] else ""
@@ -437,13 +437,23 @@ def render_song_body(song):
             pending.clear()
 
     for block in expand_refrains(song["body"]):
-        if block.kind != "chorus":
+        if block.kind not in ("chorus", "section") or (
+                block.kind == "section" and not block.section):
             pending.extend(block.lines)
             continue
         flush()
-        label = "Refren" + (f" {block.key}" if block.key else "")
-        if block.count != 1:
+        label = (block.section or "refren").capitalize()
+        if block.key:
+            label += f" {block.key}"
+        if block.count and block.count != 1:
             label += f" ×{block.count}"
+        if block.kind == "section":
+            if len(block.lines) == 1 and isinstance(block.lines[0], make_pdf.ProseLine):
+                lines = [make_pdf.ProseLine(f"{label}: {block.lines[0]}")]
+            else:
+                lines = [f"{label}:", *block.lines]
+            parts.append(f'<{tag}{cls}>{renderer(lines)}</{tag}>')
+            continue
         parts.append('<section class="chorus" aria-label="' + label + '">'
                      f'<div class="chorus-label">{label}</div>'
                      f'<{tag}{cls}>{renderer(block.lines)}</{tag}></section>')

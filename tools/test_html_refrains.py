@@ -1,10 +1,11 @@
 import copy
 from pathlib import Path
+import re
 import unittest
 
 import make_pdf
 from generate_html import render_song_body, song_page, build_song_filenames
-from html_refrains import expand_refrains, lyric_key, marker
+from html_refrains import expand_refrains, lyric_key, marker, split_blocks
 
 
 def refrains(lines):
@@ -12,11 +13,11 @@ def refrains(lines):
 
 
 class RefrainTests(unittest.TestCase):
-    def test_stanzas_and_explicit_references_do_not_double(self):
+    def test_explicit_references_disable_automatic_repetition(self):
         lines = ['[C]One', '', 'Refren:', '[G]Sing', '', '[C]Two', '',
                  'Refren', '', '[C]Three']
         result = refrains(lines)
-        self.assertEqual(len(result), 3)
+        self.assertEqual(len(result), 2)
         self.assertTrue(all(b.lines == ['[G]Sing'] for b in result))
 
     def test_chorus_before_first_verse_and_last_verse(self):
@@ -50,10 +51,11 @@ class RefrainTests(unittest.TestCase):
         self.assertEqual([b.lines for b in result],
                          [['[G]Sing', '[C]Along'], ['[Dm]Sing', '[G]Along'], ['[G]Sing', '[C]Along']])
 
-    def test_already_present_chorus_with_other_chords_and_punctuation(self):
+    def test_a_matching_last_line_is_part_of_the_stanza(self):
         lines = ['Refren:', '||: [C]Cântăm! :||', '', '[C]One', '[G]Cântăm.', '',
                  '[C]Two', '', '[Dm]Cântăm']
-        self.assertEqual(len(refrains(lines)), 2)
+        self.assertEqual([b.lines for b in refrains(lines)],
+                         [['||: [C]Cântăm! :||'], ['||: [C]Cântăm! :||'], ['[Dm]Cântăm']])
 
     def test_verse_without_refrain_is_untouched(self):
         lines = ['[C]One', '', '[G]Two']
@@ -61,9 +63,10 @@ class RefrainTests(unittest.TestCase):
 
     def test_numbered_refrains_resolve_without_inventing_an_order(self):
         lines = ['Refren 1:', '[C]First', '', 'Refren 2:', '[G]Second', '',
-                 '[Am]Verse', '', 'Refren 2']
+                 '[Am]Verse', '', 'Refren 2', 'Refren 1']
         result = refrains(lines)
-        self.assertEqual([b.lines for b in result], [['[C]First'], ['[G]Second'], ['[G]Second']])
+        self.assertEqual([b.lines for b in result],
+                         [['[C]First'], ['[G]Second'], ['[G]Second'], ['[C]First']])
 
     def test_repeat_counts_are_not_refrain_numbers(self):
         for label in ['Refren x2:', 'Refren 2X:', 'Chorus 2x', 'R:']:
@@ -92,9 +95,40 @@ class RefrainTests(unittest.TestCase):
         lines = ['One', 'Refren 2 + 1']
         self.assertEqual(expand_refrains(lines)[0].lines, lines)
 
-    def test_unseparated_transcription_is_not_guessed(self):
-        lines = ['One', 'Refren:', 'Sing', 'Two', 'Refren']
-        self.assertEqual(expand_refrains(lines)[0].lines, lines)
+    def test_headings_delimit_adjacent_definitions_and_references(self):
+        lines = ['Intro:', 'C G', 'Bridge 1 x2:', 'Cross over', 'Outro:', 'Farewell',
+                 'Intro', 'Bridge 1', 'Bridge 1 x3', 'Outro']
+        self.assertEqual([(b.section, b.count, b.lines) for b in expand_refrains(lines)], [
+            ('intro', None, ['C G']), ('bridge', 2, ['Cross over']),
+            ('outro', None, ['Farewell']), ('intro', None, ['C G']),
+            ('bridge', 2, ['Cross over']), ('bridge', 3, ['Cross over']),
+            ('outro', None, ['Farewell'])])
+
+    def test_intro_reference_copies_tablature_and_its_chords(self):
+        tab = make_pdf.TabLine('E|--0--|')
+        lines = [make_pdf.ProseLine('Intro:'), tab, 'Am G', '', 'Intro x2']
+        blocks = expand_refrains(lines)
+        self.assertEqual([b.lines for b in blocks if b.section == 'intro'], [[tab], [tab]])
+        rendered = render_song_body({'converted': False, 'body': lines})
+        self.assertEqual(rendered.count('E|--0--|'), 2)
+        self.assertIn('Intro ×2:', rendered)
+
+    def test_intro_chords_in_prose_can_be_transposed_and_recalled(self):
+        songs = make_pdf.parse(str(Path(__file__).parent.parent / 'Caiet-chitara.md'))[1]
+        song = next(s for s in songs if s['title'] == 'Singur de Crăciun')
+        intro = expand_refrains(song['body'])[0].lines[0]
+        self.assertIsInstance(intro, make_pdf.ProseLine)
+        self.assertEqual(intro, '`Am` `G` `C` `Dm` `E` `E`')
+        self.assertEqual(render_song_body(song).count('<span class="prose">Intro:'), 2)
+        transposed = make_pdf.transpose_song(song, 'Bm')
+        self.assertEqual(transposed['body'][0], 'Intro: `Bm` `A` `D` `Em` `F#` `F#`')
+        self.assertEqual(render_song_body(transposed).count(
+            '<span class="prose">Intro: <span class="ch" data-chord="Bm">Bm</span>'), 2)
+
+    def test_bridge_references_do_not_disable_the_automatic_refrain(self):
+        lines = ['One', '', 'Refren:', 'Sing', '', 'Bridge:', 'Cross over', '',
+                 'Two', '', 'Bridge']
+        self.assertEqual([b.lines for b in refrains(lines)], [['Sing'], ['Sing']])
 
     def test_inline_chorus_keeps_its_native_chord_row(self):
         lines = ['One', '', 'C   G', 'CHORUS: Sing along', '', 'Two']
@@ -113,18 +147,42 @@ class RefrainTests(unittest.TestCase):
         songs = make_pdf.parse(str(Path(__file__).parent.parent / 'Caiet-chitara.md'))[1]
         by_title = {s['title']: s for s in songs}
         expected = {'Astăzi s-a născut Hristos': 4, 'Seara de Crăciun': 14,
-                    'Zoriori de ziuă': 10, 'Domn Domn să-nălțăm': 1,
+                    'Zoriori de ziuă': 10, 'Domn Domn să-nălțăm': 5,
                     'Coborât-o coborât': 15, 'Pe strada din Viflaim': 10,
+                    'Ostașii luminii colindă': 3,
                     'Iarăși flori dalbe': 20, 'Last Christmas': 6}
         for title, count in expected.items():
             with self.subTest(title=title):
                 self.assertEqual(len(refrains(by_title[title]['body'])), count)
+        ostașii = expand_refrains(by_title['Ostașii luminii colindă']['body'])
+        self.assertEqual([b.kind for b in ostașii if b.kind in ('verse', 'chorus')],
+                         ['verse', 'verse', 'chorus'] * 3)
+        domn = expand_refrains(by_title['Domn Domn să-nălțăm']['body'])
+        self.assertEqual([b.kind for b in domn if b.kind in ('verse', 'chorus')],
+                         ['chorus'] + ['verse', 'chorus'] * 4)
+        self.assertTrue(all(len(lyric_key(b.lines)) == 4 for b in domn if b.kind == 'verse'))
+        eleanor = by_title['Eleanor Rigby']
+        self.assertEqual([b.key for b in refrains(eleanor['body'])], ['1', '2', '2', '1', '2'])
+        self.assertIn('vocea a II-a', render_song_body(eleanor))
         song = by_title['Seara de Crăciun']
         before = copy.deepcopy(song)
         page = song_page(song, build_song_filenames(songs), None, None, songs)
         self.assertIn('data-song-key="Seara de Crăciun || ', page)
         self.assertIn('autoscroll.js', page)
         self.assertEqual(song, before)
+
+    def test_songbook_section_references_use_the_documented_syntax(self):
+        songs = make_pdf.parse(str(Path(__file__).parent.parent / 'Caiet-chitara.md'))[1]
+        canonical = re.compile(r'(Intro|Refren|Bridge|Outro)( \d+)?( x[1-9]\d*)?(:.*)?')
+        for song in songs:
+            blocks = [b for b in split_blocks(song['body']) if b.section]
+            definitions = {(b.section, b.key) for b in blocks if b.kind != 'reference'}
+            for block in blocks:
+                match = canonical.fullmatch(block.header)
+                self.assertIsNotNone(match, (song['title'], block.header))
+                if block.kind == 'reference':
+                    self.assertIsNone(match[4], (song['title'], block.header))
+                    self.assertIn((block.section, block.key), definitions, song['title'])
 
 
 if __name__ == '__main__':
