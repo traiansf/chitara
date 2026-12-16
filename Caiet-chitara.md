@@ -8904,7 +8904,7 @@ Notă: Măsura 2/4.
 
 ```text
  C             G
-Tu ești lumina de luni dupa-amiază,
+Tu ești lumina de luni după-amiază,
 Am                            F
 Tu ești fără doar și poate a mea,
 Dm      Am   F     C
@@ -29198,32 +29198,32 @@ E|--------------------------------------------|
 **Ukulele:** Am 2000 · C 0003 · G 0232
 
 ```text
-[Am] După ^dealul ^cel mai [C]mare
+[Am]  După ^dealul ^cel mai [C]mare
 Vele[G]rim și ^Veler, [Am]Doamne
 Răsă^rit-a ^mândrul [C]soare
 Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am] Mândru ^soare ^nu e[C]ra
+[Am]  Mândru ^soare ^nu e[C]ra
 Vele[G]rim și ^Veler, [Am]Doamne
 Ci e^ra o ^mânăs[C]tire
 Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am] Cu pă^reții ^de-ală[C]mâie
+[Am]  Cu pă^reții ^de-ală[C]mâie
 Vele[G]rim și ^Veler, [Am]Doamne
 Și cu ^ușa ^de tă[C]mâie
 Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am] Dar în^tr-însa ^cine [C]șade
+[Am]  Dar în^tr-însa ^cine [C]șade
 Vele[G]rim și ^Veler, [Am]Doamne
 Moș Cră^ciun cu ^Moș A[C]jun
 Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am] Cu bar^ba de ^ibri[C]șin
+[Am]  Cu bar^ba de ^ibri[C]șin
 Vele[G]rim și ^Veler, [Am]Doamne
 Și mus^tăți^le de [C]fân
 Vele[G]rim și ^Veler, ^Doam[Am]ne
 
-[Am] Ce ne-a^duce ^Moș Cră[C]ciun
+[Am]  Ce ne-a^duce ^Moș Cră[C]ciun
 Vele[G]rim și ^Veler, [Am]Doamne
 Tot ce ^e fru^mos și [C]bun
 Vele[G]rim și ^Veler, ^Doam[Am]ne
