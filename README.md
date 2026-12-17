@@ -86,7 +86,7 @@ din tonalitatea ei, și un PDF pentru tipărit:
 | Listă | Cântece | Site | PDF |
 |---|---|---|---|
 | [Caietul-meu.md](Caietul-meu.md) | 201 | [caietul-meu](https://traiansf.github.io/chitara/caietul-meu/) | [Caietul-meu.pdf](https://traiansf.github.io/chitara/Caietul-meu.pdf) |
-| [Colindele-mele.md](Colindele-mele.md) | 54 | [colindele-mele](https://traiansf.github.io/chitara/colindele-mele/) | [Colindele-mele.pdf](https://traiansf.github.io/chitara/Colindele-mele.pdf) |
+| [Colindele-mele.md](Colindele-mele.md) | 57 | [colindele-mele](https://traiansf.github.io/chitara/colindele-mele/) | [Colindele-mele.pdf](https://traiansf.github.io/chitara/Colindele-mele.pdf) |
 
 O listă proprie se tipărește cu
 `python3 tools/make_pdf.py --lista Lista-mea.md`, care scrie
@@ -140,7 +140,7 @@ rămân accesibile în partea de sus în timpul derulării. Butonul pornește sa
 pune pe pauză derularea. Pagina începe să avanseze când lectura trece de
 mijlocul zonei vizibile a cântecului. De acolo, derularea aduce următorul
 rând cu acordurile lui la acel reper. La reluări, pagina așteaptă până când
-lectura trece de pasajul repetat. Alege un tempo de la Largo la Presto. Valoarea inițială este
+lectura trece de pasajul repetat. Alege un tempo de la Largo la Prestissimo. Valoarea inițială este
 Andante. Pentru derulare, fiecare marcaj de acord, inclusiv `/` care
 reia acordul anterior, ocupă o măsură. Acordurile legate prin `=`
 împart o măsură, iar un vers fără marcaje primește o măsură. Site-ul

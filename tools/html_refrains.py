@@ -17,7 +17,8 @@ MARKER = re.compile(
     r"^(?P<section>refren|chorus|r(?=\s|\d|:|$)|bridge|punte|intro|outro)"
     r"\s*(?P<id>\d+(?![\dx×]))?\s*"
     r"(?P<count>(?:[x×]\s*\d+|\d+\s*[x×]))?\s*"
-    r"(?:\((?:dupa fiecare|after each) (?P<mode>vers|strofa|line|stanza)\))?"
+    r"(?:\((?:(?:dupa fiecare|after each) (?P<mode>vers|strofa|line|stanza)"
+    r"|(?P<middle>la mijlocul (?:fiecarei )?strofe|in the middle of each stanza))\))?"
     r"\s*(?P<colon>:)?\s*(?P<inline>.*)$", re.I)
 SECTION_ALIASES = {"chorus": "refren", "r": "refren", "punte": "bridge"}
 SECTION = re.compile(
@@ -54,7 +55,8 @@ def marker(line):
         return None
     inline = line.split(":", 1)[1].strip() if match['colon'] else ""
     section = SECTION_ALIASES.get(match['section'], match['section'])
-    return match['id'] or "", count, match['mode'] or "", inline, bool(match['colon']), section
+    mode = "middle" if match['middle'] else match['mode'] or ""
+    return match['id'] or "", count, mode, inline, bool(match['colon']), section
 
 
 def split_blocks(lines):
@@ -140,8 +142,11 @@ def expand_refrains(lines):
     """Return renderable blocks, leaving the parser's original list untouched.
 
     Explicit references control placement. A single refrain without references
-    defaults to repetition after each stanza. A matching line at the end of a
-    stanza is part of that stanza.
+    defaults to repetition after each stanza, or after each line, or in the
+    middle of each stanza when its heading says so (`Refren (la mijlocul
+    fiecărei strofe):`); a middle refrain written ahead of the stanzas is only
+    a definition, not sung on its own. A matching line at the end of a stanza
+    is part of that stanza.
     """
     blocks = split_blocks(lines)
     definitions = [b for b in blocks if b.section and b.kind != "reference"]
@@ -159,6 +164,7 @@ def expand_refrains(lines):
     line_mode = first.mode in ("vers", "line") if first and first.mode else any(
         re.search(r"(?:dupa fiecare vers|fiecare vers .*urmat de)", normalized(l))
         for l in lines if isinstance(l, make_pdf.ProseLine))
+    middle_mode = automatic and first is not None and first.mode == "middle"
     refrain_lyrics = lyric_key(first.lines) if first else []
     # Label exact, already-written refrains without changing their chords.
     for b in blocks:
@@ -172,10 +178,22 @@ def expand_refrains(lines):
         identity = block.section, block.key
         if block.section and block.kind != "reference":
             known[identity] = block
-            result.append(block)
+            if not (middle_mode and block is first and not any(
+                    b.kind == "verse" for b in blocks[:i])):
+                result.append(block)
         elif block.kind == "reference" and identity in known:
             definition = known[identity]
             result.append(replace(definition, count=block.count or definition.count))
+        elif block.kind == "verse" and middle_mode:
+            units = lyric_units(block.lines)
+            sung = [k for k, u in enumerate(units) if lyric_key(u)]
+            if len(sung) < 2:
+                result.append(block)
+                continue
+            split = sung[(len(sung) + 1) // 2 - 1] + 1
+            result.append(replace(block, lines=[l for u in units[:split] for l in u]))
+            result.append(first)
+            result.append(replace(block, lines=[l for u in units[split:] for l in u]))
         elif block.kind == "verse" and automatic:
             following = next((b for b in blocks[i + 1:] if b.kind != "blank"), None)
             verse_line_mode = line_mode and block.count == 1

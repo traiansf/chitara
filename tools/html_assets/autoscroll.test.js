@@ -77,7 +77,7 @@ test("tempo survives reload, is shared across lists, and is separate per song", 
   const store = new Map();
   const first = page({ store });
   assert.deepEqual(first.options.map(option => option.text),
-    ["Largo", "Adagio", "Andante", "Moderato", "Allegro", "Vivace", "Presto"]);
+    ["Largo", "Adagio", "Andante", "Moderato", "Allegro", "Vivace", "Presto", "Prestissimo"]);
   assert.equal(first.selector.value, "Andante");
   first.tempo("Allegro");
   const reload = page({ store });

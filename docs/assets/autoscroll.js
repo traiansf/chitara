@@ -3,7 +3,7 @@
   "use strict";
   const TEMPOS = {
     Largo: 50, Adagio: 65, Andante: 80, Moderato: 100,
-    Allegro: 120, Vivace: 155, Presto: 185,
+    Allegro: 120, Vivace: 155, Presto: 185, Prestissimo: 210,
   };
   const tempoNames = Object.keys(TEMPOS);
 

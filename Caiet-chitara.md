@@ -15828,9 +15828,9 @@ Exemplificată pentru `C` și `G7` (singurele acorduri din melodie).
 
 **Nicu Alifantis** · muzica/versuri: Nicu Alifantis/George Bacovia · Sursa: Cărticica Karban, p. 19
 
-**Chitară:** Dm xx0231 · C x32010 · Bb x13331 · A x02220 · D xx0232
+**Chitară:** D xx0232 · C x32010 · Dm xx0231 · Bb x13331 · A x02220
 
-**Ukulele:** Dm 2210 · C 0003 · Bb 3211 · A 2100 · D 2220
+**Ukulele:** D 2220 · C 0003 · Dm 2210 · Bb 3211 · A 2100
 
 Notă: Refrenul se fluieră.
 
@@ -15867,9 +15867,9 @@ Ce melanco[C]lie
 
 **Maria Galați** · Sursa: Caiet cabană RO, p. 105
 
-**Chitară:** Dm xx0231 · G7 320001 · D xx0232 · G 320003
+**Chitară:** A7 x02020 · Dm xx0231 · G7 320001 · D xx0232 · G 320003
 
-**Ukulele:** Dm 2210 · G7 0212 · D 2220 · G 0232
+**Ukulele:** A7 0100 · Dm 2210 · G7 0212 · D 2220 · G 0232
 
 Intro: X1 X2 X3 `A7`
 
@@ -19896,9 +19896,9 @@ Au trecut ani, dar au trecut ani
 
 **VH2** · muzica/versuri: ?/? · Sursa: Cărticica Karban, p. 160
 
-**Chitară:** C x32010 · Dm xx0231 · F 133211 · G 320003 · Am x02210
+**Chitară:** C x32010 · F 133211 · G 320003 · Dm xx0231 · Am x02210
 
-**Ukulele:** C 0003 · Dm 2210 · F 2010 · G 0232 · Am 2000
+**Ukulele:** C 0003 · F 2010 · G 0232 · Dm 2210 · Am 2000
 
 Intro: `C` `F` `G` `C`
 
@@ -20582,9 +20582,9 @@ Refren
 
 **Phoenix** · Sursa: Caiet cabană RO, p. 141 · [tabulaturi.ro](https://www.tabulaturi.ro/acorduri/phoenix/singur-832)
 
-**Chitară:** D xx0232 · G 320003 · B7 x21202 · Em 022000 · Am x02210 · C x32010
+**Chitară:** Em 022000 · Am x02210 · D xx0232 · G 320003 · B7 x21202 · C x32010
 
-**Ukulele:** D 2220 · G 0232 · B7 2322 · Em 0432 · Am 2000 · C 0003
+**Ukulele:** Em 0432 · Am 2000 · D 2220 · G 0232 · B7 2322 · C 0003
 
 Intro: `Em` `Am` P 2123212
 
@@ -26235,6 +26235,8 @@ Exemplificat pentru `E`.
 
 **Ukulele:** C 0003 · G 0232 · F 2010
 
+Notă: Măsura 2/4.
+
 ```text
 [C]Astăzi ^s-a năs^cut Hris[G]tos
 [C]Mesi^a chip ^lumi[G]nos
@@ -26247,7 +26249,6 @@ Refren:
 [C]În scu^tec de ^bumbă[G]cel
 
 Refren
-
 
 [C]Vântul ^bate, ^nu-L răz[G]bate,
 [C]Neaua ^ninge, ^nu-L a[G]tinge
@@ -26371,11 +26372,11 @@ E|--------------------------------------------------------|
 
 **Ștefan Hrușcă** · muzica/versuri: tradițional · Sursa: Colinde Karban, p. 23
 
-**Chitară:** Am x02210 · E7 020100 · F 133211 · C x32010 · Dm xx0231 · G 320003
+**Chitară:** Am x02210 · E7 020100 · F 133211 · C x32010 · Dm xx0231 · G 320003 · E 022100
 
-**Ukulele:** Am 2000 · E7 1202 · F 2010 · C 0003 · Dm 2210 · G 0232
+**Ukulele:** Am 2000 · E7 1202 · F 2010 · C 0003 · Dm 2210 · G 0232 · E 4442
 
-Notă: Măsura 4/4.
+Notă: Măsura 2/4.
 
 Transcriere: Drăgușin Daniel.
 
@@ -26385,21 +26386,21 @@ Transcriere: Drăgușin Daniel.
 [C]Am vă^zut pe ^nou năs^cutul,
 [C]Prunc Ii^sus din ^cer ve^nitul
 [Dm]Fiu Dum^neze[G]iesc,  ^
-[G]Fiu Dum[F]neze[E7]iesc.  ^
+[G]Fiu Dum[F]neze[E]iesc.  ^
 
 [Am]Ce pa[E7]lat e[Am]ra,
 [F]Unde [E7]Domnul [Am]sta  ^
 [C]Pește^ră stră^ină ^rece,
 [C]Pește^ră de ^dobi^toace
 [Dm]Pala^tul e[G]ra,  ^
-[G]Pala[F]tul e[E7]ra.  ^
+[G]Pala[F]tul e[E]ra.  ^
 
 [Am]Ce-avea [E7]de-așter[Am]nut,
 [F]Pruncul [E7]nou năs[Am]cut  ^
 [C]Ieslea ^îi e^ra cul^cușul,
 [C]Fân și ^paie ^așter^nutul
 [Dm]Micu^lui Ii[G]sus,  ^
-[G]Micu[F]lui Ii[E7]sus.  ^
+[G]Micu[F]lui Ii[E]sus.  ^
 
 [Am]Cine [E7]sta cu [Am]El
 [F]Blândul [E7]mielu[Am]şel  ^
@@ -26440,6 +26441,8 @@ Exemplificată pentru `Am`.
 
 **Ukulele:** Dm 2210 · G 0232 · Am 2000 · F 2010
 
+Notă: Măsura 2/4.
+
 ```text
 [Dm]Cel far' de-nce^put [G]Azi s-a ^pogo[Am]râ^ât
 [Dm]Și în^tru Fe[G]cioară [F]s-a să[G]lășlu[Am]it.  ^
@@ -26478,36 +26481,38 @@ Refren:
 
 **Ukulele:** C 0003 · G7 0212 · F 2010 · G 0232
 
+Notă: Măsura 2/4.
+
 ```text
-/[C]Cerul și pă^mântul/ x2
+[C]Cerul și pă^mântul, cerul ^și pământul
 [G7]În cân^tec răsu[C]nă  ^
-/[C]Îngeri și ^oameni/ x2
+/[C]Îngeri și ^oameni, în^geri și oameni
 [G7]Cântă ^împreu[C]nă.  ^
 
 Refren:
 [F]Hristos se [C]naște [G7]Domnul co^boară  ^
 [G7]Îngerii [F]cântă [C]magii îl a[G]doară
-/[C]Păstorii a^leargă ^ieslea încon^joară
+/[C]Păstorii a^leargă ieslea ^înconjoară
 [G7]Mari minuni se ^întâmpla[C]ră.  ^  / x2
 
-/[C]În Vifla^im azi/ x2
+[C]În Vifla^im azi, în ^Viflaim azi
 [G7]E ma^re minu[C]ne  ^
-/[C]Vergură cu^rată,/ x2
+[C]Vergură cu^rată, ver^gură curată
 [G7]Fiu năs^cu în lu[C]me.  ^
 
-/[C]Din răsă^rit vin,/ x2
+[C]Din răsă^rit vin, din ^răsărit vin,
 [G7]Magi cu ^bucuri[C]e  ^
-/[C]Cu dar de ^smirnă,/ x2
+[C]Cu dar de ^smirnă, cu ^dar de smirnă
 [G7]Aur ^și tămâ[C]ie.  ^
 
-/[C]Din cer cu^vântul/ x2
+[C]Din cer cu^vântul, din ^cer cuvântul
 [G7]În trup ^se ara[C]tă  ^
-/[C]Noaptea din ^lume/ x2
+[C]Noaptea din ^lume, noap^tea din lume
 [G7]Zi se ^face-nda[C]tă.  ^
 
-/[C]Hristos se ^naște/ x2
+[C]Hristos se ^naște, Hris^tos se naște
 [G7]Veniți la ^închina[C]re  ^
-/[C]Cu vesel ^suflet/ x2
+[C]Cu vesel ^suflet, cu ^vesel suflet
 [G7]Vese^lă cânta[C]re.  ^
 ```
 
@@ -26521,62 +26526,37 @@ Refren:
 
 Notă: Măsura 4/4.
 
-Intro: `Dm` `G` `Dm` `G` `Dm` `C` `G`
-
 ```text
-          C
-Cheamă-ți gazdă slujile
-G                 C
-Să-mpletească rujile
-Pân-or face de-o cunună
-      G                  C
-Și la poartă-n stâlp s-o pună.
+Cheamă-ți [C]gazdă sluji^le
+Să-mple[G]tească ruji[C]le
+Pân-or [C]face de-o cu^nună
+Și la [G]poartă-n stâlp s-o [C]pună.
 
 Refren:
-       G         C
-C-or veni corindători
-F   C      G    C
-În ajun de sărbători.
-       G         C
-C-or veni corindători
-F   C      G    C
-În ajun de sărbători.
+C-or ve[G]ni corindă[C]tori
+[F]În a[C]jun de [G]sărbă[C]tori.
+C-or ve[G]ni corindă[C]tori
+[F]În a[C]jun de [G]sărbă[C]tori.
 
-        C
-Să-ți horească, să-ți menească
-G                   C
-De ce-i rău să te ferească
-        C
-La ce-i bun să te îndemne
-G                  C
-Pune gazdă foc sub lemne.
+Să-ți ho[C]rească, să-ți me^nească
+De ce-i [G]rău să te fe[C]rească
+La ce-i [C]bun să te în^demne
+Pune [G]gazdă foc sub [C]lemne.
 
-     C
-Să vedem cum ni-i primire
-G               C
-La o sfântă pomenire
-       C
-Ce-i lăsată peste lume
-G              C
-De la Viflaim anume.
+Să ve[C]dem cum ni-i pri^mire
+La o [G]sfântă pome[C]nire
+Ce-i lă[C]sată peste ^lume
+De la [G]Viflaim a[C]nume.
 
-      C
-Să rostească, să vestească
-G              C
-Nașterea împărătească
-      C
-Din porunca cerului
-G               C
-Jos în ieslea gerului.
+Să ros[C]tească, să ves^tească
+Naște[G]rea împără[C]tească
+Din po[C]runca ceru^lui
+Jos în [G]ieslea geru[C]lui.
 
-          C
-Cheamă-ți gazdă slujile
-G                 C
-Să-mpletească rujile
-         C
-Și de grijă să ne poarte
-G                 C
-Pân’ ne-om duce departe.
+Cheamă-ți [C]gazdă sluji^le
+Să-mple[G]tească ruji[C]le
+Și de [C]grijă să ne ^poarte
+Până [G]ne-om duce de[C]parte.
 ```
 
 Notă: Lovitură arpegiată:
@@ -26829,6 +26809,8 @@ O [G]stea călătoru[C]lui./ x2
 
 **Ukulele:** C 0003 · G 0232
 
+Notă: Măsura 2/4.
+
 ```text
 [C]Colin^dița ^nu-i mai ^multă
 [C]Să tră[G]iască ^cine-as[C]cultă
@@ -26938,10 +26920,8 @@ E|--------3-----------------------------------------------|
 
 [D]Pe bolnavi i-ai ^vindecat
 [G]Pe săraci i-ai [A]aju[D]tat  ^
-[G]Creștinii din [A]acest [G]sat
-[G]Ție s-au în[A]credin[D]țat  ^
-[G]Creștinii din [A]acest [G]sat
-[G]Ție s-au în[A]credin[D]țat...  ^
+/[G]Creștinii din [A]acest [G]sat
+[G]Ție s-au în[A]credin[D]țat  ^  / x2
 ```
 
 #### Creștinilor, noi astăzi
@@ -26952,7 +26932,7 @@ E|--------3-----------------------------------------------|
 
 **Ukulele:** D 2220 · A 2100 · G 0232 · Em 0432
 
-Notă: Măsura 4/4.
+Notă: Măsura 3/4.
 
 Intro: `D`
 
@@ -27033,7 +27013,7 @@ Refren:
 [Am]  Zăstrea ^ta ș-un [G]plug de ^șier
 
 [G]  Nouă coți ^de [D]pânză ^moi
-[Am]Și iambu^ru [G]dintre ^boi
+[Am]  Și iambu^ru [G]dintre ^boi
 
 [G]  Iamburu-i ^un [D]bou fru^mos
 [Am]  De trimăs ^pă [G]holdă-n ^jos
@@ -27301,9 +27281,9 @@ Refren:
 
 **Mircea Baniciu** · Sursa: Colinde Karban, p. 100
 
-**Chitară:** C x32010 · Am x02210 · Dm xx0231 · G 320003 · D xx0232
+**Chitară:** C x32010 · Am x02210 · G 320003 · Dm xx0231 · D xx0232
 
-**Ukulele:** C 0003 · Am 2000 · Dm 2210 · G 0232 · D 2220
+**Ukulele:** C 0003 · Am 2000 · G 0232 · Dm 2210 · D 2220
 
 Notă: Măsura 4/4.
 
@@ -27385,6 +27365,8 @@ E|---------------------------------------------------|
 **Chitară:** Am x02210 · G 320003 · C x32010 · Dm xx0231
 
 **Ukulele:** Am 2000 · G 0232 · C 0003 · Dm 2210
+
+Notă: Măsura 2/4.
 
 ```text
 [Am]Dumne^zeu Prea^sfântul  ^
@@ -27754,6 +27736,8 @@ E|--------3---------3---------3--|
 
 **Ukulele:** Am 2000 · C 0003 · G 0232
 
+Notă: Măsura 2/4.
+
 ```text
 [Am]Jos în Ța^ra [C]Româ[Am]nească
 [G]Jos în Ța^ra [C]Româ[Am]nească
@@ -27870,6 +27854,8 @@ E|--------1-----1-----1---------3------------1------------------1-----1-----1---
 
 **Ukulele:** Am 2000 · G 0232 · C 0003
 
+Notă: Măsura 2/4.
+
 ```text
 [Am]La Bet^leem ^colo-n ^jos
 [G]Cerul ^arde ^lumi[Am]nos
@@ -27930,8 +27916,6 @@ Refren:
 
 [C]Lângă dorul ^singur [G]fără sărbă^toa[C]re,  ^
 [C]Vine Fiul ^dulce - [G]har și-mbrăți^șa[C]re.  ^
-
-Refren
 ```
 
 #### La poartă la Ștefan-Vodă
@@ -27941,6 +27925,8 @@ Refren
 **Chitară:** Am x02210 · Dm xx0231 · C x32010 · G 320003
 
 **Ukulele:** Am 2000 · Dm 2210 · C 0003 · G 0232
+
+Notă: Măsura 2/4.
 
 ```text
 [Am]La poartă la ^Ștefan-[Dm]Vodă
@@ -28100,6 +28086,8 @@ E|--------------------------------------------|
 **Chitară:** D xx0232 · A x02220
 
 **Ukulele:** D 2220 · A 2100
+
+Notă: Măsura 2/4.
 
 ```text
 [D]Gazde ^mari nu [A]mai dor[D]miți
@@ -28288,17 +28276,12 @@ E|--------0----------------------------------|
 
 **Ukulele:** G 0232 · C 0003 · D 2220 · F 2010
 
-Notă: Măsura 4/4.
-
-La mijlocul fiecărel strofe:
+Notă: Măsura 2/4.
 
 ```text
+Refren (la mijlocul fiecărei strofe):
 [G]măruț măr^gări[(C)]tar
-```
 
-Strofe:
-
-```text
 [G]Noi umblăm să ^colin[(C)]dăm
 [G]Noi umblăm să [C]colin[D]dăm  ^
 
@@ -28455,6 +28438,8 @@ E|--------3------------------3---------------|
 **Chitară:** Am x02210 · E 022100 · C x32010 · G 320003 · Dm xx0231
 
 **Ukulele:** Am 2000 · E 4442 · C 0003 · G 0232 · Dm 2210
+
+Notă: Măsura 2/4.
 
 ```text
 [Am]Noi în sea^ra [E]de Cră[Am]ciun
@@ -28773,61 +28758,55 @@ Exemplificat pentru `G` urmat de `C`.
 
 **Ștefan Hrușcă** · muzica/versuri: tradițional · Sursa: Colinde Karban, p. 42
 
-**Chitară:** F 133211 · C x32010 · Bb x13331
+**Chitară:** F 133211 · Bb x13331 · C x32010
 
-**Ukulele:** F 2010 · C 0003 · Bb 3211
+**Ukulele:** F 2010 · Bb 3211 · C 0003
+
+Notă: Măsura 2/4.
+
+Refren (la mijlocul fiecărei strofe):
+```text
+[F]Oi linu-i lin și [Bb]rujma[C]lin
+```
 
 ```text
 [F]Sus în Raiul [C]sfinți[F]lor
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Pe cununa [C]munți[F]lor.
 
 [F]Este-o dalbă [C]mânăs[F]tire
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Cu scaun de o[C]dihni[F]re.
 
 [F]Da acolo [C]cine [F]șede
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Da acolo [C]cine [F]șede
 
 [F]Șede, șede [C]Maica [F]Sfântă
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Nici nu râde [C]nici nu [F]cântă.
 
 [F]Cu-n pahar sfin[C]țit în [F]mână
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Tot închină [C]și sus[F]pină.
 
 [F]Vine Fiul [C]și-o întrea[F]bă
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Ce suspini măi[C]cuță [F]dragă?
 
 [F]Da eu cum [C]n-oi sus[F]pina
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Când văd cât de [C]rea-i lu[F]mea.
 
 [F]Și văd puntea [C]Raiu[F]lui
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Ca firuțu [C]păru[F]lui.
 
 [F]Și-acela-i cră[C]pat în [F]patru
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Cele patru-n [C]alte [F]patru.
 
 [F]Cele opt în [C]alte [F]opt
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Cele opt în [C]alte [F]opt.
 
 [F]Nime-n lume [C]n-o pot [F]trece
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Nime-n lume [C]n-o pot [F]trece
 
 [F]Numai trei fe[C]te fe[F]cioare
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Ele-or trece [C]în pi[F]cioare.
 
 [F]Că le-o fo cre[C]dință [F]mare
-[F]Oi linu-i lin și [Bb]rujma[C]lin
 [F]Că le-o fo cre[C]dință [F]mare
 ```
 
@@ -29131,7 +29110,7 @@ Intro: `A` `Dm` `A` `Dm`
 [A]Și-alun[A]gatul rele[Dm]lor  ^
 
 [Dm]Fă-ți de [A]grijă gazdă [Dm]bună
-[A]Să-mple[A]tești altă cu[Dm]nu^nă
+[A]Să-mple[A]tești altă cu[Dm]nună  ^
 
 [Dm]Din fi[A]ruț de măie[Dm]ran
 [A]Să-ți a[A]jungă înc-un [Dm]an  ^
@@ -29143,7 +29122,7 @@ Intro: `A` `Dm` `A` `Dm`
 [A]Lângă [A]pâine, lângă [Dm]vin  ^
 
 [Dm]Și cu [A]tot belșugu-n [Dm]casă
-[A]După [A]firea ta mi[Dm]loa^să
+[A]După [A]firea ta mi[Dm]loasă  ^
 
 [Dm]Și cu[A]rat și prime[Dm]nit
 [A]Mulță[A]mim că ne-ai pri[Dm]mit  ^
@@ -29480,9 +29459,11 @@ E|------------------------------------------------------------------------------
 
 **tradițional** · Sursa: Colinde ASCOR
 
-**Chitară:** Dm xx0231 · C x32010 · Gm 355333 · F 133211
+**Chitară:** Dm xx0231 · F 133211 · C x32010 · Gm 355333
 
-**Ukulele:** Dm 2210 · C 0003 · Gm 0231 · F 2010
+**Ukulele:** Dm 2210 · F 2010 · C 0003 · Gm 0231
+
+Notă: Măsura 2/4.
 
 ```text
 [Dm]  Trei crai ^de la ^răsă[F]rit
@@ -29561,9 +29542,9 @@ Exemplificat pentru `C`.
 
 **Ducu Bertzi** · muzica/versuri: Ducu Bertzi/Gheorghe Țărnea · Sursa: Colinde Karban, p. 96
 
-**Chitară:** Dm xx0231 · A x02220
+**Chitară:** A x02220 · Gm 355333 · Dm xx0231
 
-**Ukulele:** Dm 2210 · A 2100
+**Ukulele:** A 2100 · Gm 0231 · Dm 2210
 
 Notă: Măsura 4/4.
 
@@ -29701,7 +29682,7 @@ Vele[G]rim și ^Veler, ^Doam[Am]ne
 /[Dm]Și nouă ^ne [G]este Dom[C]nul.
 [Am]Împărat [G]pes[E]te tot o[Am]mul./ x2
 
-[Am]  Iar câți în ^El [C]nu crezu^u[G]ră
+[Am]  Iar câți în ^El [C]nu crezu[G]ră
 [Dm]Ispi[Am]tiră [E]și văzu[Am]ră
 /[Dm]Părăsiți ^de [G]Domnul fu[C]ră
 [Am]Căzând în [G]dreap[E]ta Lui [Am]mână./ x2
@@ -29711,9 +29692,9 @@ Vele[G]rim și ^Veler, ^Doam[Am]ne
 
 **Ducu Bertzi** · muzica/versuri: tradițional din Rona de Jos, Maramureș - cules de Vasile Marina · Sursa: Colinde Karban, p. 15
 
-**Chitară:** Dm xx0231 · D xx0232 · A x02220 · F 133211 · C x32010 · Gm 355333
+**Chitară:** F 133211 · Gm 355333 · Dm xx0231 · A x02220 · D xx0232 · C x32010
 
-**Ukulele:** Dm 2210 · D 2220 · A 2100 · F 2010 · C 0003 · Gm 0231
+**Ukulele:** F 2010 · Gm 0231 · Dm 2210 · A 2100 · D 2220 · C 0003
 
 Notă: Măsura 4/4.
 
@@ -31690,9 +31671,9 @@ E|------------------------------------------------------------------------------
 
 **Maria Magdalena Dănăilă** · Sursa: Colinde Karban, p. 99
 
-**Chitară:** Am x02210 · C x32010 · Em 022000 · Dm xx0231 · F 133211 · E 022100 · G 320003
+**Chitară:** Am x02210 · G 320003 · C x32010 · Dm xx0231 · E 022100 · Em 022000 · F 133211
 
-**Ukulele:** Am 2000 · C 0003 · Em 0432 · Dm 2210 · F 2010 · E 4442 · G 0232
+**Ukulele:** Am 2000 · G 0232 · C 0003 · Dm 2210 · E 4442 · Em 0432 · F 2010
 
 Notă: Măsura 4/4.
 
@@ -33028,9 +33009,9 @@ E|-------------------------------|
 
 **Brenda Lee** · muzica/versuri: Johnny Marks/Johnny Marks · Sursa: Colinde Karban, p. 65
 
-**Chitară:** G 320003 · D xx0232 · C x32010 · Bm x24432 · Em 022000 · A x02220
+**Chitară:** G 320003 · Em 022000 · C x32010 · D xx0232 · Bm x24432 · A x02220
 
-**Ukulele:** G 0232 · D 2220 · C 0003 · Bm 4222 · Em 0432 · A 2100
+**Ukulele:** G 0232 · Em 0432 · C 0003 · D 2220 · Bm 4222 · A 2100
 
 Notă: Măsura 4/4.
 
