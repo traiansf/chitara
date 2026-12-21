@@ -27712,20 +27712,17 @@ E|--------3---------3---------3--|
 **Ukulele:** Am 2000 · F 2010 · E 4442 · C 0003
 
 ```text
-[Am]Iată ^vin co[F]lin[E]dă[Am]tori,
-[C]Florile [Am]dalbe,
-[Am]Noaptea ^pe la [F]cân[E]tă[Am]tori,
-[E]Florile [Am]dalbe.
+[Am]  Iată ^vin co[F]lin[E]dă[Am]to^ori,
+[C]Flori^ile-s [Am]da^albe,
+[Am]Noaptea ^pe la [F]cân[E]tă[Am]to^ori.
 
-[Am]Și ei ^vin me[F]reu, [E]me[Am]reu,
-[C]Florile [Am]dalbe,
-[Am]Și-l a^duc pe [F]Dum[E]ne[Am]zeu,
-[E]Florile [Am]dalbe.
+[Am]  Și ei ^vin me[F]reu, [E]me[Am]re^eu,
+[C]Flori^ile-s [Am]da^albe,
+[Am]Și-l a^duc pe [F]Dum[E]ne[Am]ze^eu,
 
-[Am]Dumne^zeu a[F]de[E]vă[Am]rat,
-[C]Florile [Am]dalbe,
-[Am]Soare-n ^raze [F]lu[E]mi[Am]nat.
-/[E]Florile [Am]dalbe/ x2
+[Am]  Dumne^zeu a[F]de[E]vă[Am]ra^at,
+[C]Flori^ile-s [Am]da^albe,
+[Am]Soare-n ^raze [F]lu[E]mi[Am]na^at.
 ```
 
 #### Jos în Țara Românească
