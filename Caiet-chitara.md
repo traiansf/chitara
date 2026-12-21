@@ -28245,27 +28245,27 @@ E|--------0----------------------------------|
 **Ukulele:** C 0003 · F 2010 · G 0232
 
 ```text
-[C]Mare iarnă [F]o pi[C]catu
-[C]Florile sunt [G]dalbe
+[C]  Mare ^iar^nă [F]o pi[C]ca^tu
+[C]Flori^le ^sunt [G]dal^be ^
 [G]Oi[F]le toa[G]te-au zbie[C]ratu
-[G]Florile sunt [C]dalbe
+[G]Flori^le sunt [C]dal^be ^
 
-[C]Dumnezeu le-o [F]au[C]zitu
-[C]Florile sunt [G]dalbe
-[G]Jos la [F]ele-o [G]cobo[C]râtu
-[G]Florile sunt [C]dalbe
+[C]  Dumne^zeu ^le-o [F]au[C]zi^tu
+[C]Flori^le ^sunt [G]dal^be ^
+[G]  Jos la [F]ele-^o [G]cobo[C]râ^tu
+[G]Flori^le sunt [C]dal^be ^
 
-[C]Pe-o scară mân[F]dră de [C]flori
-[C]Florile sunt [G]dalbe
-[G]Să ne-a[F]ducă [G]pace-n [C]zori
-[G]Florile sunt [C]dalbe
+[C]  Pe-o sca^ră ^mân[F]dră de [C]flo^ri
+[C]Flori^le ^sunt [G]dal^be ^
+[G]  Să ne-a[F]du^că [G]pace-n [C]zo^ri
+[G]Flori^le sunt [C]dal^be ^
 
-[C]Pe-o scară mân[F]dră de [C]soare
-[C]Florile sunt [G]dalbe
-[G]Să ne-a[F]ducă [G]sărbă[C]toare
-[G]Florile sunt [C]dalbe
+[C]  Pe-o sca^ră mân[F]dră de [C]soa^re
+[C]Flori^le ^sunt [G]dal^be ^
+[G]  Să ne-a[F]du^că [G]sărbă[C]toa^re
+[G]Flori^le sunt [C]dal^be ^
 
-[G]Florile sunt [C]dalbe
+[G]Flori^le sunt [C]dal^be ^
 ```
 
 #### Măruț mărgăritar
