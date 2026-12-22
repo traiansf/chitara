@@ -41,9 +41,9 @@ Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagin
 
 **[Partea a III-a — Repertoriu internațional](#partea-a-iii-a--repertoriu-internațional)** (92 cântece)
 
-**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (132 cântece)
+**[Partea a IV-a — Colinde și cântece de iarnă](#partea-a-iv-a--colinde-și-cântece-de-iarnă)** (133 cântece)
 
-- [IV.1 — Colinde românești](#iv1--colinde-românești) (72 cântece)
+- [IV.1 — Colinde românești](#iv1--colinde-românești) (73 cântece)
 - [IV.2 — Colinde internaționale](#iv2--colinde-internaționale) (11 cântece)
 - [IV.3 — Cântece de iarnă românești](#iv3--cântece-de-iarnă-românești) (22 cântece)
 - [IV.4 — Cântece de iarnă internaționale](#iv4--cântece-de-iarnă-internaționale) (27 cântece)
@@ -684,6 +684,7 @@ Cântecele care există și pe tabulaturi.ro au, sub titlu, un link către pagin
 - [Sus boieri nu mai dormiți](#sus-boieri-nu-mai-dormiți)
 - [Sus la poarta Raiului](#sus-la-poarta-raiului)
 - [Sus sus sus pe lângă lună](#sus-sus-sus-pe-lângă-lună)
+- [Toaca-n cer](#toaca-n-cer)
 - [Trei crai (I)](#trei-crai-i)
 - [Trei crai (II)](#trei-crai-ii)
 - [Trei păstori](#trei-păstori)
@@ -29377,6 +29378,41 @@ E|--------1-----------------------------------------------|
           F
 ```
 
+#### Toaca-n cer
+
+**tradițional** · aranjament: P. Severin · Sursa: culegere corală de colinde, p. 147
+
+**Chitară:** G 320003 · D7 xx0212 · Em 022000 · C x32010
+
+**Ukulele:** G 0232 · D7 2223 · Em 0432 · C 0003
+
+Notă: Măsura 2/4, Allegretto. Acordurile sunt deduse din aranjamentul pe patru voci.
+
+```text
+[G]D-auzi gazdă ori n-a[D7]uzi,
+[D7]D-auzi gazdă ori n-a[G]uzi,
+[G]Toaca-n [Em]cer [C]și [D7]slujba-n [G]rai.
+
+[G]Toaca-n cer cum o bă[D7]tea,
+[D7]Slujba-n rai cum o fă[G]cea,
+[G]Toaca-n [Em]cer [C]și [D7]slujba-n [G]rai.
+
+[G]Dumnezeu cum cuvân[D7]ta,
+[D7]Maica Sfântă se ru[G]ga,
+[G]Toaca-n [Em]cer [C]și [D7]slujba-n [G]rai.
+
+[G]Îngerii ținând stâl[D7]pări
+[D7]Cântau sfintele cân[G]tări,
+[G]Toaca-n [Em]cer [C]și [D7]slujba-n [G]rai.
+
+[G]Că s-a născut pe pă[D7]mânt
+[D7]Fiul Tatălui cel [G]Sfânt,
+[G]Toaca-n [Em]cer [C]și [D7]slujba-n [G]rai.
+```
+
+Notă: În aranjamentul lui Constantin Drăgușin (aceeași culegere, p. 150), ultima
+strofă e „Pentru fiu ce s-a născut, / Domnul nost' făr' de-nceput”.
+
 #### Trei crai (I)
 
 **Ștefan Hrușcă** · muzica/versuri: tradițional · Sursa: Colinde Karban, p. 46
@@ -33732,7 +33768,7 @@ Notă: Ritm de swing.
 - **Timpuri Noi** — [Mistrețul galben](#mistrețul-galben)
 - **Titus Constantin** — [Munții mei](#munții-mei)
 - **Tradițional** — [Mi-a zis mama că mi-o da](#mi-a-zis-mama-că-mi-o-da), [Ciobănaș cu trei sute de oi](#ciobănaș-cu-trei-sute-de-oi), [Noapte sfântă](#noapte-sfântă), [O, brad frumos!](#o-brad-frumos)
-- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colinde, colinde](#colinde-colinde), [Colindița](#colindița), [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Sus la poarta Raiului](#sus-la-poarta-raiului), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
+- **tradițional** — [La mulți ani cu sănătate](#la-mulți-ani-cu-sănătate), [La Mulți Ani!](#la-mulți-ani), [Astăzi s-a născut Hristos](#astăzi-s-a-născut-hristos), [Colinde, colinde](#colinde-colinde), [Colindița](#colindița), [Colindul Sfântului Nicolae](#colindul-sfântului-nicolae), [Doi boieri bătrâniu](#doi-boieri-bătrâniu), [Domn Domn să-nălțăm](#domn-domn-să-nălțăm), [Iată, vin colindători](#iată-vin-colindători), [Jos în Țara Românească](#jos-în-țara-românească), [La Betleem colo-n jos](#la-betleem-colo-n-jos), [La căsuța unde-i neaua](#la-căsuța-unde-i-neaua), [La poartă la Ștefan-Vodă](#la-poartă-la-ștefan-vodă), [Lilioară trandafir](#lilioară-trandafir), [Mare iarnă o picatu](#mare-iarnă-o-picatu), [Noi în seara de Crăciun](#noi-în-seara-de-crăciun), [Nouă azi ne-a răsărit](#nouă-azi-ne-a-răsărit), [O, ce veste minunată! (III)](#o-ce-veste-minunată-iii), [Steaua sus răsare (I)](#steaua-sus-răsare-i), [Steaua sus răsare (II)](#steaua-sus-răsare-ii), [Sus la poarta Raiului](#sus-la-poarta-raiului), [Toaca-n cer](#toaca-n-cer), [Trei crai (II)](#trei-crai-ii), [Velerim și Veler, Doamne](#velerim-și-veler-doamne), [Moș Crăciun (I)](#moș-crăciun-i)
 - ***tradițional** — [Blândul Păstor](#blândul-păstor)
 - **tradus de la Stephen Foster** — [Suzana](#suzana)
 - **Trini Lopez** — [If I Had a Hammer](#if-i-had-a-hammer)

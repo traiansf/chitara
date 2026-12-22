@@ -1,6 +1,6 @@
 # Caiet de cântece pentru chitară
 
-Un caiet de **678 de cântece** cu acorduri — de cabană, folk românesc,
+Un caiet de **679 de cântece** cu acorduri — de cabană, folk românesc,
 repertoriu internațional și colinde — compilat din cinci culegeri tipărite și
 scanate.
 
@@ -31,13 +31,13 @@ din caiet, transpuse, fiecare cu PDF-ul ei (vezi [Liste](#liste))
 | &nbsp;&nbsp;II.2 — Ne-folk | 70 |
 | &nbsp;&nbsp;II.3 — Cântece de copii și de grădiniță | 9 |
 | Partea a III-a — Repertoriu internațional | 92 |
-| **Partea a IV-a — Colinde și cântece de iarnă** | **132** |
-| &nbsp;&nbsp;IV.1 — Colinde românești | 72 |
+| **Partea a IV-a — Colinde și cântece de iarnă** | **133** |
+| &nbsp;&nbsp;IV.1 — Colinde românești | 73 |
 | &nbsp;&nbsp;IV.2 — Colinde internaționale | 11 |
 | &nbsp;&nbsp;IV.3 — Cântece de iarnă românești | 22 |
 | &nbsp;&nbsp;IV.4 — Cântece de iarnă internaționale | 27 |
 
-189 de artiști în index, 528 de cântece atribuite. Fiecare cântec poartă
+189 de artiști în index, 529 de cântece atribuite. Fiecare cântec poartă
 digitațiile acordurilor lui, pentru chitară și pentru ukulele:
 
 ```
