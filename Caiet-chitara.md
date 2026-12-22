@@ -28764,8 +28764,8 @@ Exemplificat pentru `G` urmat de `C`.
 
 Notă: Măsura 2/4.
 
-Refren (la mijlocul fiecărei strofe):
 ```text
+Refren (la mijlocul fiecărei strofe):
 [F]Oi linu-i lin și [Bb]rujma[C]lin
 
 [F]Sus în Raiul [C]sfinți[F]lor
