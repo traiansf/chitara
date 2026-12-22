@@ -26407,14 +26407,14 @@ Transcriere: Drăgușin Daniel.
 [C]Sta Ma^ria ^Maica ^sfântă
 [C]Sta Io^sif cu ^faţa ^blândă
 [Dm]Stau şi ^se ru[G]gau  ^
-[G]Stau şi [F]se ru[E7]gau  ^
+[G]Stau şi [F]se ru[E]gau  ^
 
 [Am]Cine [E7]îi cân[Am]ta
 [F]Şi îl [E7]preamă[Am]rea  ^
 [C]Înge^rii din ^cer ve^niră
 [C]Vese^le cân^tări doi^niră
 [Dm]Domnu^lui Ii[G]sus  ^
-[G]Domnu[F]lui Ii[E7]sus  ^
+[G]Domnu[F]lui Ii[E]sus  ^
 
 [Am]Ce-ați vă[E7]zut păs[Am]tori,
 [F]Sculați [E7]până-n [Am]zori.  ^
@@ -26627,8 +26627,8 @@ Refren:
 [F]  Că și-n ^cer aveți pă^rin^te
 [Bb]  Că și-n ^cer aveți pă[C]rinte  ^
 
-[F]  După ^ce răul vă ^ba^te
-[Bb]  După ^ce răul vă [C]bate  ^
+[F]  După ^ce răul v-a ^ba^te
+[Bb]  După ^ce răul v-a [C]bate  ^
 
 [F]  Vi-ți în^toarce la drep^ta^te.
 [Bb]  Vi-ți în^toarce la drep[C]tate.  ^

@@ -1,5 +1,6 @@
 # Colinde
 
+- Cheamă-ți gazdă [C]
 - Deschide ușa, creștine [C]
 - Domn Domn să-nălțăm [C]
 - Flori de măr [C]
@@ -19,7 +20,6 @@
 - Ce-ați văzut păstori [Dm]
 - Cel făr' de-nceput [Gm]
 - Cerul și pământul [C]
-- Cheamă-ți gazdă [C]
 - Coborât-o coborât [C]
 - Colindăm, colindăm iarna (I)  [C]
 - Colinde, colinde [C]
