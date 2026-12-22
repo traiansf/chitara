@@ -28247,7 +28247,7 @@ E|--------0----------------------------------|
 ```text
 [C]  Mare ^iar^nă [F]o pi[C]ca^tu
 [C]Flori^le ^sunt [G]dal^be ^
-[G]Oi[F]le toa[G]te-au zbie[C]ratu
+[G]Oi[F]le toa[G]te-au zbie[C]ra^tu
 [G]Flori^le sunt [C]dal^be ^
 
 [C]  Dumne^zeu ^le-o [F]au[C]zi^tu
