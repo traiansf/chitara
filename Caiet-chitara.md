@@ -28767,9 +28767,7 @@ Notă: Măsura 2/4.
 Refren (la mijlocul fiecărei strofe):
 ```text
 [F]Oi linu-i lin și [Bb]rujma[C]lin
-```
 
-```text
 [F]Sus în Raiul [C]sfinți[F]lor
 [F]Pe cununa [C]munți[F]lor.
 
