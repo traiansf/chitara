@@ -28875,7 +28875,7 @@ Că ne-ați dat adăpostire.
 
 [D]De la poartă ^până-n casă
 [G]Dâre de lu[D]mină la[A]să  ^
-[Bm]Să rămâna-n [D]casă toate
+[Bm]Să rămână-n [D]casă toate
 [A]La mulți ani cu [D]sănăta^te!  ^
 ```
 
